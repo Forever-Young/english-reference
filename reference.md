@@ -58,7 +58,7 @@
 | **-ed** | после *e* только *-d*; согласная + *y* → *-ied*; удвоение согласной после короткой ударной гласной | *liked, studied, stopped, planned*, но *visited* (ударение на первом слоге) |
 | **-ing** | отбрасывается немое *e*; удвоение согласной как в *-ed*; *ie* → *ying* | *making, running, lying*, но *seeing* |
 
-В британском варианте *l* после гласной удваивается и в безударном слоге (*travelled, cancelling*), в американском — нет (*traveled, canceling*); подробнее — в [разделе 54](#us-uk-произношение-написание).
+В британском варианте *l* после гласной удваивается и в безударном слоге (*travelled, cancelling*), в американском — нет (*traveled, canceling*); подробнее — в [разделе 55](#us-uk-произношение-написание).
 
 ## 2. Present Simple или Present Continuous {#present-simple-continuous}
 
@@ -1568,6 +1568,29 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - **Not … either / neither:** *I haven't seen it either.* — Я тоже этого не видел.
 - **Сочетание отрицаний:** *not … until*: *He didn't leave until midnight.* — Он ушёл только в полночь.
 
+### Восклицания: what, how, such, so
+
+Русское «какой!» и «как!» передаётся двумя словами, и выбор зависит от того, что стоит дальше.
+
+| Конструкция | Когда | Пример и перевод |
+|---|---|---|
+| **What + a / an + прил. + сущ.** | исчисляемое в единственном числе | *What a beautiful day!* — Какой прекрасный день! *What a mess!* — Ну и бардак! |
+| **What + (прил.) + сущ.** во мн. числе или неисчисляемое | без артикля | *What lovely flowers!* — Какие чудесные цветы! *What awful weather!* — Какая ужасная погода! |
+| **How + прил. / наречие** | без существительного | *How kind of you!* — Как мило с вашей стороны! *How fast she runs!* — Как быстро она бегает! |
+| **How + подлежащее + глагол** | восхищение действием | *How you've grown!* — Как ты вырос! |
+| **Such (a) + (прил.) + сущ.** | внутри обычного предложения | *It was such a good film!* — Это был такой хороший фильм! *They're such nice people.* — Они такие милые люди. |
+| **So + прил. / наречие** | внутри обычного предложения | *It's so cold!* — Как холодно! *You're so right.* — Ты совершенно прав. |
+
+**Порядок слов не вопросительный:** *How beautiful **she is**!* — Какая она красивая! (не ~~*How beautiful is she!*~~). Вопросительный порядок в восклицании звучит устаревше или по-американски разговорно: *Boy, is it hot!* [US, разг.] — Ну и жара!
+
+**Разговорные восклицания:** *Wow! / No way! / You're kidding!* — Ничего себе! / Да ладно! / Шутишь! *That's amazing! / That's terrible!* — Потрясающе! / Ужасно! *Isn't it lovely!* [UK] — Ну разве не прелесть! (отрицательный вопрос с восклицательной интонацией).
+
+**Ловушки:**
+
+- ❌ *What beautiful day!* — с исчисляемым в единственном числе нужен артикль: ✔ *What a beautiful day!*
+- ❌ *What a terrible weather!* — *weather, advice, news, luck* неисчисляемы: ✔ *What terrible weather! What bad luck!*
+- ❌ *So a nice person* — перед существительным *such*: ✔ *such a nice person*; *so* — перед прилагательным без существительного: ✔ *so nice*.
+
 ### Типичные ошибки
 
 - *~~Where you are going?~~* → *Where are you going?*
@@ -1690,6 +1713,37 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - **go** — идти, ехать: *go home; go to bed / school / work / church / prison; go by bus; go shopping / swimming / running; go bad (испортиться); go wrong; go mad; go blind; go on; go ahead; go through; go away.* Цвета / состояния: *go red / grey / bald / bankrupt / missing / quiet.*
 - **come** — приходить: *come here; come true; come to a decision; come across (случайно встретить); come back; come up with (придумать); come out; come down with (заболеть); come in handy; come to think of it.*
 - **set** — ставить, устанавливать: *set the table; set an alarm / a record / an example / a goal / a date / a price / free; set off (отправиться, запустить); set up (основать); set out (начать); sunset.* Прошедшая форма *set — set — set*.
+
+### «Стать»: become, get, go, turn, grow, come, fall
+
+Русское «стать» и «-ться» (покраснеть, постареть, заболеть) по-английски передаётся несколькими глаголами-связками. Выбор зависит от того, какое изменение и с каким словом.
+
+| Глагол | Когда | Пример и перевод |
+|---|---|---|
+| **become** | нейтрально, письменно; с существительным — профессия, роль | *She became a doctor.* — Она стала врачом. *It became clear that…* — Стало ясно, что… |
+| **get** | разговорное «стать» с прилагательным: постепенно или неожиданно | *It's getting dark.* — Темнеет. *He got angry.* — Он рассердился. *Don't get lost.* — Не заблудись. |
+| **go** | изменение к худшему, часто необратимое; цвета | *The milk went sour.* — Молоко скисло. *He went bald.* — Он облысел. *She went red.* — Она покраснела. *go mad / deaf / bankrupt* — сойти с ума / оглохнуть / обанкротиться. |
+| **turn** | заметная смена цвета или состояния; возраст | *The leaves turned yellow.* — Листья пожелтели. *He turned forty.* — Ему исполнилось сорок. *turn into* — превратиться в. |
+| **grow** | медленное изменение, книжно | *She grew older.* — Она постарела. *The noise grew louder.* — Шум становился громче. |
+| **come** | в устойчивых сочетаниях: «сбыться», «развязаться» | *My dream came true.* — Моя мечта сбылась. *come loose / undone* — ослабнуть / развязаться. |
+| **fall** | внезапное состояние | *fall asleep / ill / in love / silent* — заснуть / заболеть / влюбиться / замолчать. |
+
+**Get или become?** С прилагательным в разговоре почти всегда *get*: *I'm getting tired* — Я начинаю уставать, а не ~~*I'm becoming tired*~~ (звучит книжно). С существительным — *become*: *become a teacher, become friends* — стать учителем, подружиться. Для профессии в разговоре часто: *He wants to be a pilot.* — Он хочет стать пилотом.
+
+**Сочетания, которые надо запомнить:**
+
+| Русское | Английское |
+|---|---|
+| заболеть | *get ill* [UK] / *get sick* [US]; *fall ill* (книжно) |
+| жениться, выйти замуж | *get married* |
+| испортиться (о еде) | *go off* [UK] / *go bad* |
+| поседеть | *go grey* [UK] / *go gray* [US] |
+| сбыться | *come true* |
+| исполниться (о возрасте) | *turn 30* |
+| замолчать | *fall silent*; разговорно *go quiet* |
+| стать лучше / хуже | *get better / worse* |
+
+**Ловушка:** ❌ *He became angry suddenly and left* — грамматически верно, но разговорно звучит *He got angry and left.* — Он рассердился и ушёл. ❌ *She became red* — ✔ *She went red* [UK] / *She turned red* — Она покраснела.
 
 ### Типичные ошибки
 
@@ -4584,7 +4638,95 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 # Часть 4. Произношение и написание {.part}
 
-## 46. Чтение и произношение {#чтение-и-произношение}
+## 46. Разговорные русские выражения: как передать мысль по-английски {#разговорные-выражения}
+
+Русские «мне не до», «не получается», «так и не», «ну вот» не имеют однозначного английского эквивалента. Здесь собраны частые случаи: сначала русская мысль, потом английские способы её сказать.
+
+### «Мне не до…» → I'm not in the mood for / I can't deal with
+
+- *I'm not in the mood for jokes.* — Мне не до шуток.
+- *I can't deal with this right now.* [разг.] — Мне сейчас не до этого.
+- *I've got too much on my plate to think about holidays.* — Мне не до отпуска, у меня завал.
+
+### «Мне хочется / неохота» → I feel like / I don't feel like
+
+- *I feel like a coffee.* — Мне хочется кофе.
+- *I don't feel like going out.* — Мне неохота никуда идти. После *feel like* — существительное или *-ing*.
+- *I could do with a holiday.* [UK] — Мне бы сейчас в отпуск.
+- *I can't be bothered.* [UK, разг.] — Мне лень. / Неохота заморачиваться.
+
+### «Не получается» → can't / doesn't work / I can't manage
+
+- *I can't get it to work.* — У меня не получается это включить / настроить.
+- *It isn't working.* — Не получается. / Не работает.
+- *I didn't manage to call him.* — Мне не удалось ему позвонить.
+- *I couldn't get through.* — Не получилось дозвониться.
+
+**Ловушка:** ❌ *It doesn't get out* — калька с «не получается». В английском говорят о самом действии: *I can't open it* — У меня не получается открыть.
+
+### «Так и не» → never / still haven't
+
+- *He never called.* — Он так и не позвонил.
+- *I still haven't finished.* — Я так и не закончил.
+- *In the end, we didn't go.* — В итоге мы так и не пошли.
+
+### «Чуть не» → nearly / almost
+
+- *I nearly missed the train.* — Я чуть не опоздал на поезд.
+- *She almost fell.* — Она чуть не упала.
+- *That was close!* — Чуть не попали! / Еле успели!
+
+### «Всё равно» → it doesn't matter / anyway / I don't mind
+
+| Русское значение | Английский | Пример и перевод |
+|---|---|---|
+| мне безразлично | *I don't mind / I don't care* | *Tea or coffee? — I don't mind.* — Чай или кофе? — Мне всё равно. (*I don't care* звучит грубее) |
+| несмотря ни на что | *anyway / still* | *It was raining, but we went anyway.* — Шёл дождь, но мы всё равно пошли. |
+| бесполезно | *it's no use / it makes no difference* | *It's no use asking him.* — Его всё равно бесполезно спрашивать. |
+
+### «Ну вот», «вот и всё», «так и быть»
+
+- *There you go.* — Ну вот. / Вот, пожалуйста.
+- *That's it.* — Вот и всё. / Вот именно.
+- *Here we go again.* — Ну вот, опять.
+- *Oh well.* — Ну что ж. / Ну ладно.
+- *Fine, have it your way.* — Ладно, так и быть, как хочешь.
+
+### «Давай», «ладно», «ну и что»
+
+- *Let's do it.* / *Come on!* — Давай! (предложение / подбадривание)
+- *Okay then. / Fair enough.* — Ладно. / Справедливо.
+- *So what?* — Ну и что?
+- *Whatever.* [разг.] — Да как скажешь. (раздражённо)
+
+### «Неудобно» и «стыдно»
+
+- *I feel awkward asking him.* — Мне неудобно его просить.
+- *I don't want to impose.* — Не хочу вас утруждать (вежливо).
+- *I'm embarrassed.* — Мне неловко / стыдно (о неловкой ситуации). *I'm ashamed of what I did.* — Мне стыдно за то, что я сделал (о моральной вине).
+- *It's a shame / What a pity.* — Жаль. (не «стыдно»!)
+
+### «Как раз», «как бы», «типа»
+
+- *That's just what I needed.* — Это как раз то, что мне было нужно.
+- *I was just about to call you.* — Я как раз собирался тебе звонить.
+- *It's kind of strange.* [разг.] — Это как-то странно.
+- *He was, like, really angry.* [разг.] — Он был типа очень зол.
+
+### «Мало ли», «на всякий случай»
+
+- *Just in case.* — На всякий случай.
+- *Take an umbrella in case it rains.* — Возьми зонт на случай дождя.
+- *You never know.* — Мало ли что.
+
+### «Ничего себе», «ещё бы», «да ну»
+
+- *Wow! / No way!* — Ничего себе! / Да ну!
+- *You bet! / Of course!* — Ещё бы!
+- *Seriously?* — Серьёзно?
+- *Tell me about it.* — И не говори.
+
+## 47. Чтение и произношение {#чтение-и-произношение}
 
 Английское написание и произношение расходятся: одна буква передаёт несколько звуков, один звук — несколько написаний. Здесь — самое необходимое: звуки, ударение, ритм, трудные для русскоязычных места. Транскрипция даётся в IPA (международный фонетический алфавит) с русской подсказкой в скобках; подсказки приблизительны, ориентируйтесь на запись.
 
@@ -4635,7 +4777,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Редукция и слабые формы
 
-Неударные слоги ослабляются до **/ə/** (шва): *about* /əˈbaʊt/, *banana* /bəˈnɑːnə/, *teacher* /ˈtiːtʃə/. Служебные слова произносятся слабо: *to* /tə/, *for* /fə/, *of* /əv/, *and* /ən/, *a* /ə/, *the* /ðə/ (перед гласной /ði/), *can* /kən/, *was* /wəz/, *have* /əv/, *them* /əm/. *I can go* /aɪ kən ˈgəʊ/ — *I can't go* /aɪ ˈkɑːnt ˈgəʊ/ (отрицание ударное и ясно слышно). Подробнее — [раздел 47](#связная-речь).
+Неударные слоги ослабляются до **/ə/** (шва): *about* /əˈbaʊt/, *banana* /bəˈnɑːnə/, *teacher* /ˈtiːtʃə/. Служебные слова произносятся слабо: *to* /tə/, *for* /fə/, *of* /əv/, *and* /ən/, *a* /ə/, *the* /ðə/ (перед гласной /ði/), *can* /kən/, *was* /wəz/, *have* /əv/, *them* /əm/. *I can go* /aɪ kən ˈgəʊ/ — *I can't go* /aɪ ˈkɑːnt ˈgəʊ/ (отрицание ударное и ясно слышно). Подробнее — [раздел 48](#связная-речь).
 
 ### Интонация
 
@@ -4712,7 +4854,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 5. Учите ударение вместе со словом.
 6. Читайте по транскрипции, пока не станет привычным.
 
-## 47. Связная речь и редукции {#связная-речь}
+## 48. Связная речь и редукции {#связная-речь}
 
 В живой речи слова сливаются, звуки выпадают и изменяются. Если читать только с экрана, на слух понимать трудно: *What do you want to do?* звучит как «Водъя-вонна ду?» /wɒdʒə ˈwɒnə duː/.
 
@@ -4786,7 +4928,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 4. **Shadowing:** повторяйте за диктором одновременно.
 5. **Минимальные пары на слух:** *ship / sheep, bit / bet, a bit of / a bitter.*
 
-## 48. Правила написания {#правила-написания}
+## 49. Правила написания {#правила-написания}
 
 ### Удвоение согласной
 
@@ -4909,7 +5051,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **existence** | *-ence* |
 | **harass** | один *r* |
 | **supersede** | *-sede* (единственное) |
-| **their / there / they're** | см. [раздел 49](#омофоны) |
+| **their / there / they're** | см. [раздел 50](#омофоны) |
 
 ### Типичные ошибки
 
@@ -4922,7 +5064,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *~~alright~~* допустимо в [US] разг., но формально *all right.*
 - *~~Mr. / Mrs.~~* — [US] с точкой, [UK] без: *Mr Smith.* *Dr, St, Ltd* без точки [UK].
 
-## 49. Омофоны и слова, которые путают при письме {#омофоны}
+## 50. Омофоны и слова, которые путают при письме {#омофоны}
 
 Омофоны звучат одинаково, но пишутся и означают разное. Многие ошибки носителей языка — именно здесь.
 
@@ -4990,7 +5132,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 # Часть 5. Числа, время, даты {.part}
 
-## 50. Числа и количества {#числа}
+## 51. Числа и количества {#числа}
 
 ### Количественные числительные
 
@@ -5025,7 +5167,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 |---|---|---|
 | **Годы** | по парам цифр | *1995* — *nineteen ninety-five*; *1805* — *eighteen oh five*; *1900* — *nineteen hundred*; *2000* — *two thousand*; *2008* — *two thousand (and) eight*; *2024* — *twenty twenty-four* / *two thousand (and) twenty-four*; *2100* — *twenty-one hundred* |
 | **Десятичные** | точка — *point*; цифры по одной | *3.14* — *three point one four*; *0.5* — *(zero / nought) point five* |
-| **Дроби** | см. [раздел 51](#порядковые) | *1/2* — *a half* |
+| **Дроби** | см. [раздел 52](#порядковые) | *1/2* — *a half* |
 
 ### Исчисляемые и неисчисляемые с числительными
 
@@ -5044,7 +5186,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Единицы измерения
 
-См. [раздел 52](#время-даты-меры). Кратко: *kilo (kg), gram (g), pound (lb), ounce (oz), litre (l) [UK] / liter [US], gallon, pint, mile, kilometre (km), yard, foot (ft) / feet, inch (in).*
+См. [раздел 53](#время-даты-меры). Кратко: *kilo (kg), gram (g), pound (lb), ounce (oz), litre (l) [UK] / liter [US], gallon, pint, mile, kilometre (km), yard, foot (ft) / feet, inch (in).*
 
 ### Валюты
 
@@ -5060,9 +5202,9 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *~~In nineteen ninety five years~~* → *in nineteen ninety-five.*
 - *~~Fourty~~* → *forty.*
 - *~~One hundred twenty~~* [UK: *one hundred and twenty*].
-- Различайте *eight, eighth; five, fifth, twelve, twelfth* ([раздел 51](#порядковые)).
+- Различайте *eight, eighth; five, fifth, twelve, twelfth* ([раздел 52](#порядковые)).
 
-## 51. Порядковые числительные, дроби и кратные {#порядковые}
+## 52. Порядковые числительные, дроби и кратные {#порядковые}
 
 ### Порядковые
 
@@ -5095,7 +5237,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Использование
 
-- **Даты:** *the fifth of May* / *May the fifth* [UK], *May 5th* [US], *5 May*. Читается: *the fifth of May; May fifth.* Подробнее — [раздел 52](#время-даты-меры).
+- **Даты:** *the fifth of May* / *May the fifth* [UK], *May 5th* [US], *5 May*. Читается: *the fifth of May; May fifth.* Подробнее — [раздел 53](#время-даты-меры).
 - **Порядок:** *the first time, the second floor* [UK: *first floor* = второй этаж по-русски; [US] *first floor* = первый этаж], *the third largest city, the 21st century.*
 - **Монархи, папы:** *Elizabeth II* — *Elizabeth the Second*; *Henry VIII* — *Henry the Eighth*.
 - **Годовщины:** *the fiftieth anniversary.*
@@ -5182,7 +5324,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *~~Twenty one~~* (без дефиса) → *twenty-one.*
 - *~~The two third of~~* → *Two-thirds of.*
 
-## 52. Время, даты, деньги и меры {#время-даты-меры}
+## 53. Время, даты, деньги и меры {#время-даты-меры}
 
 ### Часы
 
@@ -5279,7 +5421,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 # Часть 6. Региональные варианты и живая речь {.part}
 
-## 53. Американский и британский английский: грамматика и лексика {#us-uk-грамматика}
+## 54. Американский и британский английский: грамматика и лексика {#us-uk-грамматика}
 
 Американский (AmE, [US]) и британский (BrE, [UK]) варианты взаимно понятны, а различий в грамматике меньше, чем в лексике и произношении. Ниже — различия, которые чаще всего встречаются русскоязычным в учебниках, сериалах и на работе. Для изучающего главное — **выбрать один вариант и держаться его**: смешение в одном тексте считается небрежностью (но не ошибкой).
 
@@ -5462,7 +5604,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - Считать, что *British = правильный*, *American = упрощённый*: оба стандарта полноправны.
 - Слишком буквальные кальки со школьного учебника: *I shall go* в [US] звучит чопорно.
 
-## 54. Американский и британский английский: произношение и орфография {#us-uk-произношение-написание}
+## 55. Американский и британский английский: произношение и орфография {#us-uk-произношение-написание}
 
 ### Основные различия в произношении
 
@@ -5524,7 +5666,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - Диктанты: [US] *center* vs [UK] *centre* — проверяйте условия экзамена.
 - *~~learnt~~* в тексте [US] — допустимо, но воспринимается как британизм.
 
-## 55. Другие варианты: Австралия и Новая Зеландия, Канада, Ирландия, Шотландия, Индия {#другие-варианты}
+## 56. Другие варианты: Австралия и Новая Зеландия, Канада, Ирландия, Шотландия, Индия {#другие-варианты}
 
 Английский — родной или официальный язык в десятках стран. Ниже — основные варианты, которые чаще всего встречаются русскоязычным в работе, учёбе и путешествиях. Для каждого — типичные особенности: что узнавать, но не обязательно использовать.
 
@@ -5611,7 +5753,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 5. **Обращайте внимание на контекст:** *no worries / no problem / she'll be right* одинаково дружелюбны; *aye, grand, lekker* — маркеры места.
 6. **Слова из других вариантов** (*arvo, craic, lakh*) используйте только если уверены; иначе — нейтральный эквивалент.
 
-## 56. Живая речь по ситуациям {#живая-речь}
+## 57. Живая речь по ситуациям {#живая-речь}
 
 Готовые формулы для типичных ситуаций. Регистр отмечен: **[формальн.]**, **[нейтр.]**, **[разг.]**; регион — **[UK]**, **[US]**.
 
@@ -5709,6 +5851,45 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **Аптека** | *Do you have anything for a cough? / Do I need a prescription?* |
 | **Экстренный** | *Help! / Call an ambulance! / Call the police! / There's been an accident. / I've lost my passport.* Номера: [UK] *999* (или *112*), [US] *911*, [AU] *000*, общеевропейский *112* |
 
+### Жильё и аренда
+
+- *I'm looking for a flat to rent.* [UK] / *I'm looking for an apartment to rent.* [US] — Я ищу квартиру в аренду.
+- *How much is the rent?* — Сколько стоит аренда?
+- *Are bills included?* [UK] / *Are utilities included?* [US] — Коммунальные платежи включены?
+- *How much is the deposit?* — Какой залог?
+- *Is it furnished?* — Квартира с мебелью?
+- *When can I move in?* — Когда можно въехать?
+- *The boiler's broken.* [UK] / *The heating isn't working.* — Сломался котёл. / Не работает отопление.
+- *Could you send someone to fix it?* — Можете прислать кого-нибудь починить?
+- *I'm sharing a flat with two friends.* [UK] / *I have two roommates.* [US] — Я снимаю квартиру с двумя друзьями. (*flatmate* [UK], *roommate* [US]; в Великобритании *roommate* — сосед по комнате)
+
+**Слова:** *landlord / landlady* — хозяин / хозяйка квартиры; *tenant* — жилец; *lease* [US] / *tenancy agreement* [UK] — договор аренды; *ground floor* [UK] / *first floor* [US] — первый этаж; *lift* [UK] / *elevator* [US] — лифт.
+
+### Учреждения и документы
+
+- *I'd like to make an appointment.* — Я хотел бы записаться на приём.
+- *What documents do I need to bring?* — Какие документы нужно принести?
+- *Could you fill in this form?* [UK] / *Could you fill out this form?* [US] — Заполните, пожалуйста, эту форму.
+- *Sign here, please.* — Распишитесь здесь, пожалуйста.
+- *Do I need the original or will a copy do?* — Нужен оригинал или подойдёт копия?
+- *How long does it take to process?* — Сколько времени это оформляется?
+- *Take a ticket and wait for your number to be called.* — Возьмите талон и ждите, когда вызовут ваш номер.
+- *Who's last in the queue?* [UK] — В очереди обычно не спрашивают «кто последний»: просто встают в конец. *Is this the line for…?* [US] / *Is this the queue for…?* [UK] — Это очередь в…?
+
+**Слова:** *proof of address* — подтверждение адреса (счёт за коммунальные услуги, выписка из банка); *ID* — удостоверение личности; *expired* — просроченный; *to renew* — продлить; *the council* [UK] — местная администрация; *the DMV* [US] — отдел транспортных средств, где выдают права.
+
+### Если не понимаешь
+
+- *Sorry, I didn't catch that.* — Простите, я не расслышал.
+- *Could you say that again, please?* — Повторите, пожалуйста.
+- *Could you speak a bit more slowly?* — Можно помедленнее?
+- *What does "gutted" mean?* — Что значит «gutted»?
+- *How do you spell that?* — Как это пишется?
+- *How do you say … in English?* — Как по-английски …?
+- *Sorry? / Pardon?* — Простите? (переспросить). *What?* звучит резко; *Come again?* [разг.] — Что-что?
+- *So you mean…?* — То есть вы имеете в виду…? (проверить, правильно ли поняли)
+- *I'm not sure I follow.* — Я не совсем понимаю, о чём вы.
+
 ### Типичные ошибки
 
 - *~~Give me a coffee.~~* → *Could I have a coffee?*
@@ -5719,7 +5900,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - Прямое «*No*» без смягчения: *I'm afraid not. / Not really. / I'd rather not.*
 - *~~Sorry, I don't speak English good.~~* → *Sorry, my English isn't very good.*
 
-## 57. Реакции, согласие и мнение {#реакции-и-мнение}
+## 58. Реакции, согласие и мнение {#реакции-и-мнение}
 
 В живой речи большую часть времени занимают не информативные фразы, а реакции — короткие слова, которые показывают, что вы слушаете, согласны, удивлены, сомневаетесь. Без них английская речь звучит сухо.
 
@@ -5804,7 +5985,190 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - Использование *like* и *literally* в формальной речи.
 - *~~Of course!~~* на просьбу помочь — может звучать как «разумеется, это очевидно»; предпочитайте *Sure / Happy to.*
 
-## 58. Сленг, сокращения и интернет-язык {#сленг}
+## 59. Погода, место, время: разговорные формулы {#место-время-погода}
+
+Разговор о погоде — главный способ начать беседу в англоязычных странах, особенно в Великобритании. Здесь собраны формулы для погоды, мест и времени, которых нет в учебных таблицах.
+
+### Погода
+
+| Ситуация | Формулы и перевод |
+|---|---|
+| Начать разговор | *Lovely day, isn't it?* — Чудесный денёк, правда? *Bit chilly today.* [UK, разг.] — Прохладно сегодня. *Can you believe this weather?* — Ну и погодка, а? |
+| Тепло и жарко | *It's boiling!* [разг.] — Жарища! *It's really muggy.* — Очень душно. *What a scorcher!* [UK] — Ну и пекло! |
+| Холодно | *It's freezing!* — Холод собачий! *It's nippy.* [UK, разг.] — Свежо, зябко. *There's a real chill in the air.* — На улице холодает. |
+| Дождь | *It's pouring.* / *It's chucking it down.* [UK, разг.] — Льёт как из ведра. *It's drizzling.* — Моросит. *It's spitting.* [UK] — Накрапывает. |
+| Ветер, туман, снег | *It's blowing a gale.* — Ветер страшный. *It's foggy / misty.* — Туман / дымка. *It's snowing heavily.* — Валит снег. |
+| Прогноз | *What's the forecast for tomorrow?* — Какой прогноз на завтра? *It's supposed to clear up later.* — Обещают, что потом прояснится. |
+| Температура | *It's minus five.* — Минус пять. *It's in the thirties.* — Около тридцати (выше тридцати). В США — по Фаренгейту: *It's 75 out.* [US] — На улице 75 (около 24 °C). |
+
+**It's raining cats and dogs** известно всем учащимся, но в живой речи звучит старомодно. Чаще: *It's pouring (down).* — Льёт.
+
+**Погода и время:** *in the rain* — под дождём; *in the sun* — на солнце; *in this weather* — в такую погоду: *Don't go out in this weather.* — Не выходи в такую погоду.
+
+### Место: где, куда, откуда
+
+| Формула | Значение | Пример и перевод |
+|---|---|---|
+| *round the corner* [UK] / *around the corner* [US] | за углом, совсем рядом | *There's a shop just round the corner.* — Магазин прямо за углом. |
+| *down the road* | дальше по улице, неподалёку | *She lives just down the road.* — Она живёт тут, неподалёку. |
+| *across from / opposite* | напротив | *It's across from the bank.* [US] / *It's opposite the bank.* [UK] — Это напротив банка. |
+| *a stone's throw from* | в двух шагах от | *The hotel is a stone's throw from the beach.* — Отель в двух шагах от пляжа. |
+| *in the middle of nowhere* | у чёрта на куличках | *They live in the middle of nowhere.* — Они живут у чёрта на куличках. |
+| *at mine / at yours* [UK, разг.] | у меня / у тебя дома | *Let's meet at mine.* — Давай встретимся у меня. В США: *at my place*. |
+| *head for / head to* | направиться | *I'm heading home.* — Я иду домой. |
+
+**Расстояние:** *It's a ten-minute walk.* — Это десять минут пешком. *It's about five minutes by car.* — Минут пять на машине. *It's miles away!* [разг.] — Это же очень далеко! В Великобритании и США расстояния считают в милях (*mile* ≈ 1,6 км).
+
+### Время
+
+| Формула | Значение | Пример и перевод |
+|---|---|---|
+| *in a bit / in a sec* [разг.] | скоро, через минутку | *I'll be there in a bit.* — Скоро буду. |
+| *any minute now* | вот-вот | *He'll be here any minute now.* — Он будет здесь с минуты на минуту. |
+| *for ages* | целую вечность | *I haven't seen you for ages!* — Сто лет тебя не видел! |
+| *the other day* | на днях (в прошлом) | *I saw her the other day.* — Я видел её на днях. |
+| *sooner or later* | рано или поздно | *Sooner or later he'll find out.* — Рано или поздно он узнает. |
+| *at the last minute* | в последний момент | *She cancelled at the last minute.* — Она отменила в последний момент. |
+| *in no time* | в два счёта | *We'll be done in no time.* — Мы мигом закончим. |
+| *on time / in time* | вовремя (по расписанию) / успеть | *The train was on time.* — Поезд пришёл вовремя. *We got there in time for dinner.* — Мы успели к ужину. |
+| *the day after tomorrow / the day before yesterday* | послезавтра / позавчера | Одного слова нет. |
+| *a fortnight* [UK] | две недели | *See you in a fortnight.* — Увидимся через две недели. |
+
+### Договориться о встрече
+
+- *Are you free on Friday?* — Ты свободен в пятницу?
+- *What time works for you?* — Во сколько тебе удобно?
+- *How about seven?* — Как насчёт семи?
+- *Let's say half six.* [UK] — Давай в полседьмого. (*half six* = 6:30, а не 5:30, как подсказывает русское «полшестого»)
+- *I'll see you there.* — Увидимся там.
+- *Something's come up, can we reschedule?* — У меня кое-что случилось, можем перенести?
+- *I'm running late.* — Я опаздываю.
+
+### Прощания и пожелания
+
+- *Have a good one!* [US, разг.] — Всего хорошего!
+- *Take care!* — Береги себя!
+- *Catch you later!* [разг.] — До скорого!
+- *Have a nice weekend!* — Хороших выходных!
+- *Cheers, bye!* [UK, разг.] — Спасибо, пока!
+
+## 60. Город, улица и транспорт {#город-и-транспорт}
+
+Слова и фразы для улицы, дороги и транспорта. Британский и американский варианты здесь расходятся особенно сильно, поэтому они помечены: [UK] и [US]. Формулы места и расстояния — в [предыдущей главе](#место-время-погода).
+
+### Как спросить и объяснить дорогу
+
+**Спросить:**
+
+- *Excuse me, how do I get to the station?* — Простите, как пройти к вокзалу?
+- *Is this the way to the museum?* — Я правильно иду к музею?
+- *Is it far from here?* — Это далеко отсюда?
+- *Can I walk there?* — Туда можно дойти пешком?
+
+**Объяснить.** Указания дают в повелительном наклонении — это не грубо: *Go straight on, take the second left.*
+
+| Что сказать | По-английски | Комментарий |
+|---|---|---|
+| Идите прямо | *Go straight on.* [UK] / *Go straight ahead.* [US] | *Keep going* — идите дальше, не сворачивая. |
+| Поверните направо / налево | *Turn right / left.* | *Take the first right* — первый поворот направо. |
+| На светофоре | *at the traffic lights* [UK] / *at the light* [US] | *Turn left at the lights.* [UK] — На светофоре налево. |
+| На перекрёстке | *at the junction* [UK] / *at the intersection* [US] | *at the crossroads* [UK] — на перекрёстке двух дорог. |
+| На круговом движении | *at the roundabout* [UK] / *at the traffic circle, rotary* [US] | *Take the second exit at the roundabout.* — На круге второй съезд. |
+| Через два квартала | *two blocks down* [US] | В Великобритании кварталами не считают: *It's the second street on the left.* — Вторая улица налево. |
+| На углу | *on the corner of Main Street and 5th* [US] / *on the corner of Hill Road* [UK] | |
+| По левую руку | *on your left* | *You'll see the bank on your left.* — Банк будет слева. |
+| Вы не промахнётесь | *You can't miss it.* | Вы его точно увидите. |
+
+**Американские города** часто устроены сеткой, поэтому объясняют по кварталам и сторонам света: *Go three blocks north.* — Пройдите три квартала на север. *It's on 42nd and Lexington.* — Это на пересечении 42-й и Лексингтон.
+
+### Светофор, переход, перекрёсток
+
+| Что сказать | По-английски | Комментарий |
+|---|---|---|
+| Светофор | *traffic lights* [UK] (мн. число) / *traffic light, stoplight* [US] | *The lights are red.* [UK] / *The light is red.* [US] — Горит красный. |
+| Загорелся зелёный | *The lights have changed.* / *It's turned green.* | |
+| Жёлтый | *amber* [UK] / *yellow* [US] | *amber light* — жёлтый сигнал (официально в Великобритании). |
+| Проехать на красный | *to run a red light* / *to jump the lights* [UK] | *He ran a red light.* — Он проехал на красный. |
+| Пешеходный переход | *pedestrian crossing, zebra crossing* [UK] / *crosswalk* [US] | *Use the crosswalk.* [US] — Переходи по переходу. |
+| Переходить в неположенном месте | *jaywalking* [US] | В США за это штрафуют: *He got a ticket for jaywalking.* — Его оштрафовали за переход в неположенном месте. |
+| Зелёный человечек | *the green man* [UK] / *the walk signal* [US] | *Wait for the green man.* — Подожди зелёного человечка. |
+| Уступи дорогу | *Give way* [UK] / *Yield* [US] | Надписи на знаках. |
+
+**Тротуар:** *pavement* [UK] / *sidewalk* [US]. Ловушка: в США *pavement* — дорожное покрытие, проезжая часть.
+
+### Общественный транспорт
+
+| Слово | Значение | Пример и перевод |
+|---|---|---|
+| *bus stop* | остановка | *Where's the nearest bus stop?* — Где ближайшая остановка? |
+| *the Underground, the Tube* [UK] / *the subway* [US] | метро | *Let's take the Tube.* — Поехали на метро. В Великобритании *subway* — подземный переход! |
+| *platform* [UK] / *track* [US] | платформа, путь | *The train leaves from platform 4.* — Поезд отходит с четвёртой платформы. |
+| *single / return* [UK], *one-way / round-trip* [US] | билет в одну сторону / туда и обратно | *A return to Oxford, please.* — Туда и обратно до Оксфорда, пожалуйста. |
+| *travelcard, Oyster card* [UK] / *MetroCard, transit pass* [US] | проездной, транспортная карта | *Top up your Oyster.* — Пополни карту. |
+| *to tap in / tap out* | приложить карту на входе / выходе | *Don't forget to tap out.* — Не забудь приложить карту на выходе. |
+| *to change* [UK] / *to transfer* [US] | делать пересадку | *Change at Victoria.* — Пересадка на «Виктории». |
+| *the next stop* | следующая остановка | *Is this my stop?* — Мне здесь выходить? |
+| *to get on / get off* | сесть / выйти (автобус, поезд) | *Get off at the third stop.* — Выйдите на третьей остановке. В машину — *get in / get out*. |
+| *rush hour* | час пик | *Avoid the Tube at rush hour.* — Не езди на метро в час пик. |
+| *timetable* [UK] / *schedule* [US] | расписание | |
+
+**Автобус:** *bus* — городской автобус; *coach* [UK] — междугородний автобус. В Великобритании в автобусе часто благодарят водителя при выходе: *Cheers, thanks!* — Спасибо!
+
+### Такси и приложения
+
+- *Could you call me a taxi?* — Вызовите мне такси, пожалуйста.
+- *I'll get an Uber.* — Я вызову «Убер». Глагол: *to get / order / book a cab*.
+- *Where to?* — Куда едем?
+- *Can you drop me off here?* — Высадите меня здесь.
+- *Keep the change.* — Сдачи не надо.
+
+**Слова:** *taxi, cab* — такси (*cab* чаще в США); *black cab* [UK] — лондонское такси; *minicab* [UK] — такси по предварительному заказу; *taxi rank* [UK] / *taxi stand* [US] — стоянка такси; *fare* — плата за проезд; *tip* — чаевые (в США таксисту принято давать около 15–20 %).
+
+### За рулём
+
+| Слово | UK | US | Перевод |
+|---|---|---|---|
+| бензин | *petrol* | *gas, gasoline* | *We need to get petrol / gas.* — Надо заправиться. |
+| заправка | *petrol station* | *gas station* | |
+| автомагистраль | *motorway* | *highway, freeway, interstate* | |
+| парковка | *car park* | *parking lot*; многоуровневая — *parking garage* | |
+| права | *driving licence* | *driver's license* | |
+| капот / багажник | *bonnet / boot* | *hood / trunk* | |
+| пробка | *traffic jam, queue* | *traffic jam, backup* | *We got stuck in traffic.* — Мы застряли в пробке. |
+| штраф | *fine* | *ticket* | *a parking ticket* — штраф за парковку. |
+| механическая коробка | *manual* | *stick shift* | *Can you drive a manual?* — Умеешь водить на механике? |
+
+**Где ехать.** В Великобритании, Ирландии, Австралии, Новой Зеландии и Индии ездят по левой стороне: *They drive on the left.* — Там левостороннее движение. *Look right!* — Посмотрите направо! (надписи на лондонских переходах).
+
+**Полезные фразы:**
+
+- *Can I park here?* — Здесь можно парковаться?
+- *I've got a flat tyre.* [UK] / *I've got a flat tire.* [US] — У меня спустило колесо.
+- *The car broke down.* — Машина сломалась.
+- *I got pulled over.* — Меня остановила полиция.
+- *Pull over here.* — Остановись здесь (у обочины).
+
+### Пешком, на велосипеде и самокате
+
+- *It's within walking distance.* — Туда можно дойти пешком.
+- *Let's walk.* — Давай пешком.
+- *on foot* — пешком: *We went on foot.* — Мы пошли пешком. (не ~~*by foot*~~ в британской норме, хотя в США *by foot* встречается)
+- *bike* — велосипед; *to cycle* [UK] / *to bike* [US] — ездить на велосипеде.
+- *cycle lane* [UK] / *bike lane* [US] — велодорожка.
+- *e-scooter* — электросамокат; *to rent a scooter* — взять самокат напрокат.
+- *Mind the cyclists!* — Осторожно, велосипедисты!
+
+### Ситуации
+
+- *Excuse me, does this bus go to the city centre?* [UK] / *Does this bus go downtown?* [US] — Простите, этот автобус идёт в центр?
+- *How many stops is it?* — Сколько остановок?
+- *Is this seat taken?* — Здесь свободно?
+- *Could you let me know when we get there?* — Скажете мне, когда приедем?
+- *The train's been cancelled.* — Поезд отменили.
+- *We're being held at a red signal.* [UK] — Мы стоим на красном сигнале (объявление в поезде).
+- *I missed my stop.* — Я проехал свою остановку.
+
+## 61. Сленг, сокращения и интернет-язык {#сленг}
 
 Сленг меняется быстро и зависит от региона, возраста и среды; многие слова устаревают за несколько лет. Ниже — слова и сокращения, которые встречаются в сериалах, переписке и в рабочих чатах. Если вы не уверены в уместности — используйте нейтральный вариант.
 
@@ -5889,14 +6253,14 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 - **Устаревшее:** *groovy, rad, gnarly, tubular, bodacious, far out, spiffy, swell, hip, the bee's knees, 23 skidoo.*
 - **Кокни рифмованный сленг [UK]:** *apples and pears* = *stairs*, *dog and bone* = *phone*, *plates of meat* = *feet*, *butcher's* = *butcher's hook* = *look* (*have a butcher's*), *trouble and strife* = *wife*, *barnet (fair)* = *hair*, *porkies* = *pork pies* = *lies*, *rabbit* = *rabbit and pork* = *talk*, *Adam and Eve* = *believe*. Не обязательно знать, но встречается.
-- **[AU]:** *no worries, arvo, ute.* ([раздел 55](#другие-варианты))
+- **[AU]:** *no worries, arvo, ute.* ([раздел 56](#другие-варианты))
 - **[US] молодёжный:** *no cap* (правда), *cap* (ложь), *bet* (договорились), *vibe*, *rizz* (обаяние), *mid* (посредственный), *bussin'* (очень вкусный), *delulu*, *slay*, *periodt*, *understood the assignment*.
 
 ### Как пользоваться сленгом
 
 1. **Узнавайте, но не обязательно используйте.** Сленг меняется; чужой сленг в ваших устах может звучать натянуто.
 2. **Учитывайте аудиторию.** *Hey, dude* — нормально другу, неуместно в письме клиенту.
-3. **Не копируйте ругательства и грубости** без понимания силы ([раздел 59](#ругательства)).
+3. **Не копируйте ругательства и грубости** без понимания силы ([раздел 62](#ругательства)).
 4. **Следите за датировкой.** Сленг устаревает за 3–5 лет.
 5. **Обращайте внимание на регион**: *bloody* — [UK] слабое ругательство, а в [US] — звучит экзотически.
 
@@ -5907,7 +6271,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *~~I'm so literally tired.~~* — избыточно.
 - Смешение *lol* с серьёзной реакцией: *lol* — смешно, не «ладно».
 
-## 59. Ругательства и их смягчённые варианты {#ругательства}
+## 62. Ругательства и их смягчённые варианты {#ругательства}
 
 ::: {.warn}
 ⚠ В разделе приведена бранная и грубая лексика, потому что её нужно понимать в фильмах, играх, соцсетях и на улице. Вариантов смягчения здесь больше, чем самих слов: носителям важен **контекст**, а не только слово. Неносителю безопаснее не использовать сильные ругательства сам: реакция может быть неожиданно резкой, особенно на работе, в [US] в публичных местах и в присутствии детей.
