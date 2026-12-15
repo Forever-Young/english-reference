@@ -1,0 +1,37 @@
+digraph blood {
+  graph [label=<Линия ведёт от старшего поколения к младшему>, labelloc=b, fontsize=10, fontcolor="#293747", rankdir=TB, nodesep=0.3, ranksep=0.4, fontname="Arial", bgcolor="white", pad=0.2, newrank=true];
+  node  [shape=box, style="rounded", fontname="Arial", fontsize=11, color="#293747", fontcolor="#293747", margin="0.16,0.06"];
+  edge  [color="#293747", arrowhead=none];
+
+  ta [label=<<b>great-great-grandfather</b><br/>прапрадед>];
+  ba [label=<<b>great-grandfather /<br/>great-grandmother</b><br/>прадед / прабабушка>];
+  ab [label=<<b>grandfather /<br/>grandmother</b><br/>дедушка / бабушка>];
+  ta2 [label=<<b>great-uncle /<br/>great-aunt</b><br/>брат или сестра дедушки или<br/>бабушки>];
+  pa [label=<<b>father /<br/>mother</b><br/>отец / мать>];
+  ti [label=<<b>uncle /<br/>aunt</b><br/>дядя / тётя>];
+  yo [label=<<b>I</b><br/>я>, penwidth=2];
+  he [label=<<b>brother /<br/>sister</b><br/>брат / сестра>];
+  pr [label=<<b>first cousin</b><br/>двоюродный брат или сестра>];
+  pr2 [label=<<b>second cousin</b><br/>троюродный брат или сестра>];
+  hi [label=<<b>son /<br/>daughter</b><br/>сын / дочь>];
+  so [label=<<b>nephew /<br/>niece</b><br/>племянник / племянница>];
+  ni [label=<<b>grandson /<br/>granddaughter</b><br/>внук / внучка>];
+  sn [label=<<b>great-nephew /<br/>great-niece</b><br/>внучатый племянник / внучатая<br/>племянница>];
+  bn [label=<<b>great-grandson /<br/>great-granddaughter</b><br/>правнук / правнучка>];
+  tn [label=<<b>great-great-grandson</b><br/>праправнук>];
+  pti [label=<<b>my father’s cousin</b><br/>двоюродный брат отца>];
+
+  { rank=same; ab; ta2; }
+  { rank=same; pa; ti; pti; }
+  { rank=same; yo; he; pr; pr2; }
+  { rank=same; hi; so; }
+  { rank=same; ni; sn; }
+
+  ta -> ba -> ab -> pa -> yo -> hi -> ni -> bn -> tn;
+  ba -> ta2;
+  ab -> ti;
+  pa -> he;
+  ti -> pr;
+  ta2 -> pti -> pr2;
+  he -> so -> sn;
+}
