@@ -64,6 +64,10 @@
 
 ## 2. Present Simple или Present Continuous {#present-simple-continuous}
 
+::: {.drill}
+**Потренироваться:** Present Simple или Continuous, глаголы состояния — [drills.f-y.name/en/present](https://drills.f-y.name/en/present).
+:::
+
 Эта пара выглядит простой, но создаёт много ошибок, потому что в русском языке настоящее время одно: *«Я работаю»* и «сейчас, в эту минуту», и «вообще, по профессии».
 
 ### Основные значения
@@ -125,6 +129,10 @@
 - Русское «Я живу в Москве» — *I live in Moscow* (постоянно); «я сейчас живу в гостинице» — *I'm living in a hotel.*
 
 ## 3. Past Simple или Present Perfect {#past-simple-present-perfect}
+
+::: {.drill}
+**Потренироваться:** Past Simple или Present Perfect, ever, yet, already, ago — [drills.f-y.name/en/past-perfect](https://drills.f-y.name/en/past-perfect).
+:::
 
 Самая серьёзная проблема для русскоязычных: в русском нет формы, соответствующей Present Perfect, и *«Я потерял ключи»* может быть переведено двумя способами. Всё решает вопрос: **есть ли у действия связь с настоящим** и **указан ли конкретный момент в прошлом**.
 
@@ -207,6 +215,10 @@
 
 ## 4. Present Perfect Simple или Continuous {#perfect-simple-continuous}
 
+::: {.drill}
+**Потренироваться:** Present Perfect Simple или Continuous, for и since — [drills.f-y.name/en/perfect-continuous](https://drills.f-y.name/en/perfect-continuous).
+:::
+
 Обе формы связывают прошлое с настоящим, но **Simple** смотрит на результат или количество, а **Continuous** — на процесс и его длительность.
 
 ### Различие
@@ -273,6 +285,10 @@ Continuous часто объясняет видимое состояние: *You
 *Подробнее о выборе между Present Perfect и Past Simple — [раздел 3](#past-simple-present-perfect).*
 
 ## 5. Past Simple, Past Continuous и Past Perfect {#past-времена}
+
+::: {.drill}
+**Потренироваться:** Past Simple, Continuous и Past Perfect, used to и would — [drills.f-y.name/en/past](https://drills.f-y.name/en/past).
+:::
 
 Три прошедших времени работают вместе в любом рассказе. Помогает образ сцены: **Past Simple** — события, которые двигают сюжет; **Past Continuous** — фон и процессы, в которые события вклиниваются; **Past Perfect** — то, что произошло раньше уже рассказанного момента.
 
@@ -359,6 +375,10 @@ Past Perfect используют, когда нужно показать пор
 
 ## 6. Будущее: will, going to, Present Continuous и другие формы {#будущее}
 
+::: {.drill}
+**Потренироваться:** will, going to, Present Continuous о будущем, время после when и if — [drills.f-y.name/en/future](https://drills.f-y.name/en/future).
+:::
+
 В английском нет отдельной формы будущего времени: говорят о будущем разными способами, и выбор зависит от **типа знания** — решения, плана, предсказания, договорённости или расписания.
 
 ### Основной выбор
@@ -436,6 +456,10 @@ Past Perfect используют, когда нужно показать пор
 - Русское «буду + инфинитив» не всегда соответствует *will be + V-ing*: *Я буду работать завтра* → *I'll work tomorrow* (факт, решение) / *I'll be working tomorrow* (процесс в тот день).
 
 ## 7. Согласование времён и косвенная речь {#согласование-времён}
+
+::: {.drill}
+**Потренироваться:** сдвиг времён, say и tell, косвенные вопросы — [drills.f-y.name/en/reported](https://drills.f-y.name/en/reported).
+:::
 
 В английском придаточное предложение после сказуемого в прошедшем времени обычно сдвигается назад по шкале времени (*backshift*); в русском такого нет: *Он сказал, что **живёт** в Лондоне* — *He said he **lived** in London*. Это одна из ключевых тем для русскоязычных.
 
@@ -540,6 +564,10 @@ Past Perfect используют, когда нужно показать пор
 
 ## 8. Условные предложения {#условные}
 
+::: {.drill}
+**Потренироваться:** реальные, нереальные и прошлые условия — [drills.f-y.name/en/conditionals](https://drills.f-y.name/en/conditionals).
+:::
+
 Английские условные предложения делятся по степени вероятности: от закона природы до невозможного прошлого. Главное правило: **после if нет will / would** (кроме особых случаев).
 
 ### Типы условных
@@ -621,6 +649,10 @@ Past Perfect используют, когда нужно показать пор
 - Неверная запятая: в английском запятая ставится после придаточного условия, предшествующего главному (*If it rains, we'll stay*), но не нужна, если условие следует за главной частью (*We'll stay if it rains*).
 
 ## 9. Wish, if only, would rather и другие нереальные конструкции {#wish}
+
+::: {.drill}
+**Потренироваться:** wish, if only, would rather — [drills.f-y.name/en/conditionals](https://drills.f-y.name/en/conditionals).
+:::
 
 Прошедшее время в английском может означать не «раньше», а «не так, как в реальности». Этот приём называется *unreality* («нереальность»), и он важен для выражения сожаления, желания и предположения. Русскому «бы» в них соответствует прошедшее время.
 
@@ -787,6 +819,10 @@ Past Simple и Past Continuous создают дистанцию и вежлив
 
 ## 11. Модальные глаголы: способность, разрешение, обязанность {#модальные}
 
+::: {.drill}
+**Потренироваться:** must, have to, don't have to, can, be able to, should — [drills.f-y.name/en/modals](https://drills.f-y.name/en/modals).
+:::
+
 Модальные глаголы (*can, could, may, might, must, shall, should, will, would, ought to*) не принимают *-s* в 3-м лице, не имеют инфинитива и причастий, образуют вопросы и отрицания без *do* и за ними идёт инфинитив **без to** (кроме *ought to*): *She can swim. Can she swim? She can't swim.* Для недостающих форм используют заменители: *be able to, have to, be allowed to*.
 
 ### Способность: can, could, be able to
@@ -867,6 +903,10 @@ Past Simple и Past Continuous создают дистанцию и вежлив
 - Не путайте *You mustn't tell him* (запрет) и *You don't have to tell him* (необязательно).
 
 ## 12. Модальные глаголы: предположение и прошлое {#модальные-прошлое}
+
+::: {.drill}
+**Потренироваться:** must be, can't be, might; should have, must have, needn't have — [drills.f-y.name/en/modals](https://drills.f-y.name/en/modals).
+:::
 
 Модальные глаголы выражают не только долженствование, но и **степень уверенности** говорящего. А для прошлого они образуют конструкцию *modal + have + V3*.
 
@@ -1042,6 +1082,10 @@ Past Simple и Past Continuous создают дистанцию и вежлив
 
 ## 14. Инфинитив или герундий {#инфинитив-герундий}
 
+::: {.drill}
+**Потренироваться:** инфинитив или -ing после глаголов и предлогов — [drills.f-y.name/en/gerund](https://drills.f-y.name/en/gerund).
+:::
+
 Глагол после другого глагола принимает форму **to + V** (инфинитив) или **V-ing** (герундий). Выбор определяется управляющим глаголом, и его приходится учить, но есть закономерности.
 
 ### Закономерности
@@ -1135,6 +1179,10 @@ Past Simple и Past Continuous создают дистанцию и вежлив
 - Различайте *stop to do* и *stop doing*.
 
 ## 15. Причастия и *-ing*-формы {#причастия}
+
+::: {.drill}
+**Потренироваться:** bored или boring, причастные обороты, have something done — [drills.f-y.name/en/participles](https://drills.f-y.name/en/participles).
+:::
 
 Формы на *-ing* и *-ed* выполняют в английском множество функций: они образуют времена, работают как прилагательные, сокращают придаточные и называют действие. Русские деепричастия и причастия соответствуют им лишь отчасти.
 
@@ -1235,6 +1283,10 @@ Past Simple и Past Continuous создают дистанцию и вежлив
 - Притяжательное перед герундием без нужды: *~~I remember him to call.~~* → *I remember him calling.*
 
 ## 16. Пассивный залог {#пассив}
+
+::: {.drill}
+**Потренироваться:** пассив во всех временах и с модальными глаголами — [drills.f-y.name/en/passive](https://drills.f-y.name/en/passive).
+:::
 
 Английский пассив образуется очень легко: **be + V3**, а в русском языке сходная конструкция есть, но используется значительно реже. Английский предпочитает пассив там, где русский использует безличное предложение или неопределённо-личное: *«Здесь говорят по-английски»* — *English is spoken here*; *«Мне сказали»* — *I was told*.
 
@@ -1344,6 +1396,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - Избыточный пассив ухудшает стиль; английские авторитеты советуют предпочитать актив, где исполнитель очевиден.
 
 ## 17. Вопросы, отрицания и порядок слов {#порядок-слов}
+
+::: {.drill}
+**Потренироваться:** порядок слов в вопросе, вопросы к подлежащему, хвостики, so do I — [drills.f-y.name/en/questions](https://drills.f-y.name/en/questions).
+:::
 
 В английском порядок слов жёсткий: **подлежащее – сказуемое – дополнение – обстоятельство (S–V–O–A)**. Роли определяются местом, а не окончаниями, как в русском. Перестановки несут смысл: *Dog bites man* и *Man bites dog* — разные новости.
 
@@ -1766,6 +1822,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ## 19. Похожие глаголы (1): речь, знание, движение {#похожие-глаголы-1}
 
+::: {.drill}
+**Потренироваться:** say / tell, borrow / lend, bring / take, rise / raise, lie / lay — [drills.f-y.name/en/verbs](https://drills.f-y.name/en/verbs).
+:::
+
 В этом разделе — пары и группы глаголов, которые русскоязычные путают, потому что в русском один глагол соответствует нескольким английским. Для каждой группы даны схема выбора и примеры.
 
 ### Say, tell, speak, talk
@@ -1856,6 +1916,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *~~She rised her hand.~~* → *raised.*
 
 ## 20. Похожие глаголы (2): восприятие, учёба, предметы {#похожие-глаголы-2}
+
+::: {.drill}
+**Потренироваться:** look / see / watch, remember / remind, win / earn, wear / suit / fit, steal / rob — [drills.f-y.name/en/verbs](https://drills.f-y.name/en/verbs).
+:::
 
 ### Движение, учёба, бытовые действия и ощущения
 
@@ -2128,6 +2192,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ## 22. Частицы *up*, *down*, *out*, *off* {#фразовые-1}
 
+::: {.drill}
+**Потренироваться:** фразовые глаголы с up, down, out, off — [drills.f-y.name/en/phrasal](https://drills.f-y.name/en/phrasal).
+:::
+
 ### UP
 
 | Глагол | Значение | Пример и перевод |
@@ -2268,6 +2336,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *~~I went out the cinema.~~* → *I went out to the cinema.* / *I left the cinema.*
 
 ## 23. Частицы *in*, *on*, *over*, *away*, *back*, *through*, *around* {#фразовые-2}
+
+::: {.drill}
+**Потренироваться:** фразовые глаголы с on, over, away, back, after — [drills.f-y.name/en/phrasal](https://drills.f-y.name/en/phrasal).
+:::
 
 ### IN
 
@@ -2518,6 +2590,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ## 25. Артикли: a, the или без артикля {#артикли}
 
+::: {.drill}
+**Потренироваться:** a, the или без артикля — [drills.f-y.name/en/articles](https://drills.f-y.name/en/articles).
+:::
+
 В русском артиклей нет, поэтому русскоязычные ошибаются в этой теме дольше всего. Ориентируйтесь на смысл: **определён ли предмет для собеседника?**
 
 ### Основные правила
@@ -2614,6 +2690,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - Не употребляют артикль после *what kind of / sort of*: *What kind of car?*
 
 ## 26. Исчисляемые и неисчисляемые существительные {#исчисляемые}
+
+::: {.drill}
+**Потренироваться:** advice, information, news и другие неисчисляемые — [drills.f-y.name/en/countable](https://drills.f-y.name/en/countable).
+:::
 
 В английском каждое существительное либо **исчисляемое** (*countable*): *a book, two books*, либо **неисчисляемое** (*uncountable*): *water, advice*. От этого зависят артикль, число, форма глагола и количественные слова. Русский язык таких ограничений не имеет, поэтому здесь много ошибок.
 
@@ -2724,6 +2804,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *~~The police is…~~* → *The police are…* (всегда мн.).
 
 ## 27. Количество: much, many, a lot, few, little и другие {#количество}
+
+::: {.drill}
+**Потренироваться:** much и many, few и little, some и any — [drills.f-y.name/en/countable](https://drills.f-y.name/en/countable).
+:::
 
 Количественные слова (*quantifiers*) в английском зависят от того, **исчисляемо** ли существительное, и от того, **утверждение / отрицание / вопрос** перед нами.
 
@@ -3011,6 +3095,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - Пропуск подлежащего: *~~Is raining.~~* → *It's raining.*
 
 ## 30. Относительные придаточные {#относительные}
+
+::: {.drill}
+**Потренироваться:** who, which, that, whose, where, what — [drills.f-y.name/en/relative](https://drills.f-y.name/en/relative).
+:::
 
 Русское «который» — одно слово для всех падежей и родов, а в английском слово выбирают по роли и типу придаточного. Главное деление — **ограничительные (defining)** и **поясняющие (non-defining)** придаточные.
 
@@ -3325,6 +3413,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ## 33. Пары наречий и частиц: still, yet, already, anymore {#still-yet}
 
+::: {.drill}
+**Потренироваться:** still, yet, already, anymore — [drills.f-y.name/en/still-yet](https://drills.f-y.name/en/still-yet).
+:::
+
 Эти короткие слова русскоязычные путают, потому что русское «ещё» и «уже» соответствуют нескольким английским.
 
 ### Still, yet, already
@@ -3402,6 +3494,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *~~Not anymore I live there.~~* → *I don't live there any more.*
 
 ## 34. For, since, ago, during, while, in, within {#for-since}
+
+::: {.drill}
+**Потренироваться:** for, since, ago, during, while, in, within, by и until — [drills.f-y.name/en/still-yet](https://drills.f-y.name/en/still-yet).
+:::
 
 ### Срок и момент: for / since / ago
 
@@ -3482,6 +3578,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *~~In two weeks ago.~~* → *two weeks ago.*
 
 ## 35. Предлоги места и направления {#предлоги-места}
+
+::: {.drill}
+**Потренироваться:** in, on, at, to и into — [drills.f-y.name/en/prepositions](https://drills.f-y.name/en/prepositions).
+:::
 
 ### In, on, at (место)
 
@@ -3601,6 +3701,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *~~I'm waiting you.~~* → *waiting for you.*
 
 ## 36. Сочетание «глагол, прилагательное, существительное + предлог» {#глагольные-предлоги}
+
+::: {.drill}
+**Потренироваться:** предлоги после глаголов и прилагательных — [drills.f-y.name/en/prepositions](https://drills.f-y.name/en/prepositions).
+:::
 
 В английском предлог часто закреплён за словом и не совпадает с русским падежом. Эти сочетания нужно учить целиком.
 
@@ -4253,6 +4357,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 5. Группируйте по базовому глаголу: *make, do, take, have, get, give, pay, keep* ([раздел 18](#многозначные-глаголы)).
 
 ## 42. Ложные друзья переводчика {#ложные-друзья}
+
+::: {.drill}
+**Потренироваться:** ложные друзья в предложениях — [drills.f-y.name/en/false-friends](https://drills.f-y.name/en/false-friends).
+:::
 
 «Ложные друзья» — слова, похожие на русские заимствования или русские слова по звучанию, но с другим значением. Это самая частая причина недоразумений: слово узнаётся, поэтому ему доверяют.
 
@@ -4919,6 +5027,34 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **Leicester / Worcester** | /ˈlestə / ˈwʊstə/ | названия |
 | **wound** | /wuːnd/ | рана; /waʊnd/ — прошедшее от *wind* |
 
+### Как продиктовать слово по буквам {#по-буквам}
+
+Фамилию, адрес или e-mail часто просят продиктовать: *Could you spell that, please?* — Продиктуете по буквам? *How do you spell it?* — Как это пишется? Русскоязычные чаще всего путают буквы, название которых звучит как другая русская буква:
+
+| Буква | Название | Чем опасна |
+|---|---|---|
+| a | /eɪ/ «эй» | не «а» |
+| e | /iː/ «и» | легко принять за *i* |
+| i | /aɪ/ «ай» | легко принять за *y* |
+| g | /dʒiː/ «джи» | путают с *j* |
+| j | /dʒeɪ/ «джей» | путают с *g* |
+| h | /eɪtʃ/ «эйч» | |
+| r | /ɑː/ «а» [UK], /ɑːr/ «ар» [US] | |
+| w | «дабл-ю» (*double u*) | |
+| y | /waɪ/ «уай» | |
+| z | *zed* [UK], *zee* [US] | |
+
+Чтобы не перепутать, к букве добавляют слово: *B as in Bob* или *B for Bravo*. Надёжнее всего международный фонетический алфавит (*the NATO alphabet*): *Alfa, Bravo, Charlie, Delta, Echo, Foxtrot, Golf, Hotel, India, Juliett, Kilo, Lima, Mike, November, Oscar, Papa, Quebec, Romeo, Sierra, Tango, Uniform, Victor, Whiskey, X-ray, Yankee, Zulu*.
+
+Полезные уточнения при диктовке:
+
+- *double l* — две *l*; *double s* — две *s*.
+- *capital A* — заглавная *A*; *lower case* — строчные.
+- *all one word / two words / with a hyphen* — слитно / раздельно / через дефис.
+- *at* — @; *dot* — точка; *underscore* — нижнее подчёркивание; *dash* или *hyphen* — дефис.
+
+Примеры: *Belova: B for Bravo, E, L, O, V for Victor, A.* Адрес *anna_smith@post.com* диктуют так: *anna, underscore, smith, at, post, dot com*.
+
 ### Как учить произношение
 
 1. Используйте словари с аудио (Cambridge, Oxford, Longman, Merriam-Webster): слушайте [UK] и [US].
@@ -5003,6 +5139,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 5. **Минимальные пары на слух:** *ship / sheep, bit / bet, a bit of / a bitter.*
 
 ## 49. Правила написания {#правила-написания}
+
+::: {.drill}
+**Потренироваться:** удвоение согласной, немая e, y → i — [drills.f-y.name/en/spelling](https://drills.f-y.name/en/spelling).
+:::
 
 ### Удвоение согласной
 
@@ -5139,6 +5279,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *~~Mr. / Mrs.~~* — [US] с точкой, [UK] без: *Mr Smith.* *Dr, St, Ltd* без точки [UK].
 
 ## 50. Омофоны и слова, которые путают при письме {#омофоны}
+
+::: {.drill}
+**Потренироваться:** its / it's, their / there / they're, your / you're и другие омофоны — [drills.f-y.name/en/spelling](https://drills.f-y.name/en/spelling).
+:::
 
 Омофоны звучат одинаково, но пишутся и означают разное. Многие ошибки носителей языка — именно здесь.
 
@@ -5879,6 +6023,44 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **Возврат** | *I'd like to return this. / Can I get a refund? / I have the receipt.* |
 | **Касса** | *Would you like a bag? / Do you have a loyalty card? / Cash or card? / Paying by card or cash?* |
 
+### Еда и чаевые: Великобритания и США
+
+Названия приёмов пищи зависят от страны и даже от региона. Часы примерные.
+
+| Еда | Когда | Что это |
+|---|---|---|
+| *breakfast* | 7–9 | завтрак; *a full English* [UK] — яичница, бекон, сосиски, фасоль, тосты |
+| *brunch* | 10–13 по выходным | поздний завтрак, совмещённый с обедом |
+| *lunch* | 12–14 | обед, часто лёгкий: сэндвич, салат, суп |
+| *afternoon tea* [UK] | 15–17 | чай со сконами и пирожными; скорее праздничный выход, чем привычка |
+| *dinner* | 18–20 | ужин, главная еда дня |
+
+**Dinner, tea и supper.** На севере Англии и в Шотландии *dinner* часто означает обед в середине дня, а вечернюю еду называют *tea*: *What's for tea?* — Что на ужин? *Supper* — лёгкий поздний ужин или просто ужин дома.
+
+**Меню по порядку.** [UK] *starter, main (course), dessert* (разг. *pudding, afters*); [US] *appetizer, entrée, dessert*. В США *entrée* — основное блюдо, а не закуска.
+
+**В пабе** [UK] официанта обычно нет: заказывают и платят у стойки (*at the bar*), иногда называя номер столика.
+
+**Чаевые.** В США чаевые (*tip*) — обязательная часть зарплаты официанта: 15–20 % от суммы до налога. В Великобритании оставляют 10–12,5 %, но часто их уже добавили в счёт: *A discretionary service charge of 12.5% has been added.* — Добровольный сбор за обслуживание 12,5 % уже включён. Если обслуживание не понравилось, его можно попросить убрать.
+
+- *Is service included?* — Обслуживание включено?
+- *Can we split the bill?* [UK] / *Can we split the check?* [US] — Можно разделить счёт?
+- *Keep the change.* — Сдачи не надо.
+- *It's on me.* / *My treat.* — Я угощаю.
+
+### Одежда: размер, примерка, возврат
+
+Размер — *size*. Британские, американские и европейские размеры разные: женский британский 12 соответствует американскому 8 и европейскому 40; мужская обувь британского размера 8 — это американский 9 и европейский 42. Надёжнее смотреть таблицу размеров (*size chart, size guide*).
+
+- *What size are you?* — Какой у вас размер? *I'm a medium.* — У меня M. *I'm a (size) 12.* — У меня 12-й. *What size shoe do you take?* [UK] / *What's your shoe size?* — Какой размер обуви?
+- *Where are the changing rooms?* [UK] / *fitting rooms* [US] — Где примерочные?
+- *It fits.* — Подходит по размеру. *It suits you.* — Тебе идёт. Подробнее о *fit* и *suit* — в [разделе 20](#похожие-глаголы-2).
+- *It's too tight / too loose / too long.* — Тесно / свободно / длинно. *These shoes pinch.* — Туфли жмут.
+- *Do you have this in a smaller size?* — Есть на размер меньше?
+- Одни и те же вещи называются по-разному: *trousers* [UK] / *pants* [US] — брюки; *pants* [UK] — трусы; *jumper* [UK] / *sweater* — свитер; *trainers* [UK] / *sneakers* [US] — кроссовки.
+- *Keep your receipt.* — Сохраните чек. Вернуть вещь без брака, купленную в магазине, по закону обычно нельзя, но многие магазины принимают её в течение 28 или 30 дней с чеком; иногда вместо денег дают *store credit* — сумму на покупки в этом магазине. Для покупок в интернете в Великобритании есть 14 дней, чтобы отказаться.
+- *The sales* [UK] — сезонная распродажа (*the January sales*); *Black Friday* — распродажа в конце ноября.
+
 ### Транспорт, дорога, путешествия
 
 | Ситуация | Формулы |
@@ -5901,6 +6083,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **Плохая связь** | *The line is bad. / You're breaking up. / I can't hear you. / Could you repeat that?* |
 | **Завершить** | *Thanks for calling. / I'll let you go. / Talk to you soon.* |
 | **Сообщения** | *On my way. / Running late. / Be there in 5. / Let me know. / Sounds good! / No worries.* |
+| **По буквам** | *Could you spell that, please?* Названия букв и алфавит *Alfa, Bravo, Charlie* — в [разделе 47](#по-буквам). |
 
 ### Работа и деловое общение
 
