@@ -320,6 +320,20 @@ Continuous часто объясняет видимое состояние: *You
 - *While I was reading, Ann was sleeping.* — Пока я читал, Аня спала (два параллельных процесса).
 - *At eight last night I was watching TV.* — Вчера в восемь вечера я смотрел телевизор (процесс в заданный момент).
 
+### Фон или событие: выбор по ситуации {#фон-или-событие level=B1}
+
+| Ситуация | Фон, привычка, состояние | Событие |
+|---|---|---|
+| **Привычка / один раз** | *I used to walk to school.* — Раньше я ходил в школу пешком. | *That day I walked to school.* — В тот день я пошёл в школу пешком. |
+| **Знал / узнал** | *I knew the truth.* — Я знал правду. | *I found out the truth.* — Я узнал правду. |
+| **Был знаком / познакомился** | *I knew her well.* — Я хорошо её знал. | *I met her in 2010.* — Я познакомился с ней в 2010 году. |
+| **Состояние / перемена** | *I was ill.* — Я болел. | *I fell ill.* — Я заболел. |
+| **Возраст** | *I was ten.* — Мне было десять лет. | *I turned ten.* — Мне исполнилось десять лет. |
+| **Время на часах** | *It was five o'clock.* — Было пять часов. | *The clock struck five.* — Часы пробили пять. |
+| **Срок** | *I was living in Leeds when we met.* — Я жил в Лидсе, когда мы познакомились. | *I lived in Leeds for three years.* — Я прожил в Лидсе три года. |
+
+Возраст — глагол *be*, не *have*: *When I was ten, we moved.* — Когда мне было десять, мы переехали.
+
 ### Past Continuous в других значениях {level=B1}
 
 - **Вежливость и осторожность:** *I was wondering if you could help me.* — Я хотел спросить, не могли бы вы мне помочь. *I was hoping to speak to you.* — Я надеялся с вами поговорить.
@@ -1089,6 +1103,19 @@ Past Simple и Past Continuous создают дистанцию и вежлив
 
 Приказ в чистом виде (*Sit down!*) допустим между близкими, но с начальством и незнакомыми его заменяют вопросом или предложением: *Would you like to take a seat?* — Присядете? *Perhaps you could look at this.* — Может быть, вы посмотрите на это. Русскому «Подождите, пожалуйста» подходит *Could you wait a moment, please?* или нейтральное *Just a moment, please.*
 
+### Приказать без императива: No running!, You're to wait, Off to bed! {#приказ-без-императива level=B1}
+
+| Модель | Когда | Пример и перевод |
+|---|---|---|
+| **no + V-ing** | таблички, запрет детям | *No smoking.* — Не курить. *No running!* — Не бегать! |
+| **let + кто + V** | «пусть» | *Let him wait.* — Пусть подождёт. |
+| **tell + кто + to V** | передать через кого-то | *Tell her to come in.* — Пусть она войдёт. |
+| **место, время** | позвать, часто детей | *Off to bed!* — Марш в кровать! *Time to eat!* — Пора за стол! |
+| **be to + V** | официальное распоряжение | *You are to wait here.* — Вам следует ждать здесь. |
+| **you + Present / will** | всё уже решено | *You stay here and I'll call them.* — Ты остаёшься здесь, а я им позвоню. |
+| **do + императив** | настойчивое приглашение | *Do sit down!* — Садитесь же! |
+| **don't you dare + V** | угроза | *Don't you dare touch it!* — Только попробуй тронуть! |
+
 ### Типичные ошибки
 
 - *~~I want a coffee.~~* в кафе → *I'd like a coffee, please.* / *Could I have a coffee?*
@@ -1162,6 +1189,31 @@ Past Simple и Past Continuous создают дистанцию и вежлив
 После предлога всегда герундий: *interested in learning, afraid of flying, good at cooking, instead of waiting, before leaving, after eating, without saying, by working, for opening, thank you for coming, look forward to meeting*.
 
 **To как предлог:** *look forward to, be used to, get used to, object to, admit to, confess to, in addition to, be committed to, be dedicated to, with a view to* — после них V-ing, а не инфинитив: *I'm looking forward to seeing you.* — С нетерпением жду встречи. *I'm used to working late.* — Я привык работать допоздна. Проверка: поставьте после *to* существительное или местоимение — если подходит (*looking forward to it*), то это предлог.
+
+### V-ing вместо придаточного: on arriving, by cooking, for speeding {#v-ing-вместо-придаточного level=B2}
+
+::: {.drill}
+**Потренироваться:** *on arriving*, *by cooking*, *for speeding* и приказы без императива — [drills.f-y.name/en/ing-clauses](https://drills.f-y.name/en/ing-clauses).
+:::
+
+| Модель | Значение | Пример и перевод |
+|---|---|---|
+| **on + V-ing** | как только (книжн.) | *On arriving, call me.* — Как приедете, позвоните мне. |
+| **before / after + V-ing** | до, после | *Wash your hands before eating.* — Помой руки перед едой. |
+| **by + V-ing** | каким способом | *You can save money by cooking at home.* — Можно экономить, готовя дома. |
+| **for + V-ing** | за что | *He was fined for speeding.* — Его оштрафовали за превышение скорости. |
+| **without + V-ing** | не сделав | *She left without saying goodbye.* — Она ушла не попрощавшись. |
+| **instead of + V-ing** | вместо того чтобы | *Instead of arguing, let's think.* — Вместо того чтобы спорить, давайте подумаем. |
+| **once + V3** | когда уже | *Once signed, the contract can't be changed.* — Когда договор подписан, изменить его нельзя. |
+
+Условие без *if*: *Had I known, I wouldn't have come.* — Знал бы я, не пришёл бы. Достаточное условие: *Just call a day ahead.* — Достаточно позвонить за день.
+
+**Частые ошибки:**
+
+- *~~after to eat, before to leave~~* → *after eating, before leaving* — после еды, перед уходом.
+- *~~without to say~~* → *without saying* — не сказав.
+- *~~On arriving, the shop was closed.~~* → *When I arrived, the shop was closed.* — Когда я пришёл, магазин был закрыт. Приходил не магазин.
+- *I saw her crossing the street* — «я видел, как **она** переходила улицу». Если переходил я: *I saw her while I was crossing the street.*
 
 ### Цель: to, in order to, so as to, for {level=A2}
 
@@ -2906,6 +2958,8 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **another / other** | другой, ещё один | *Another cup? the other day; the other one; others* |
 
 **Every и each** требуют единственного числа глагола: *Every student has…* *Each of the boys has…* **All** и **both** — множественное: *All of them are…* *Both are…* **Either / neither** — ед. число (формально), мн. в разговоре: *Neither of them is / are coming.*
+
+**«Оба» и «по одному»:** *Both brothers live abroad.* — Оба брата живут за границей: артикль не нужен. *They got two tickets each.* — Они получили по два билета.
 
 ### Порядок слов {level=B1}
 
@@ -5530,6 +5584,17 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - **Артикль:** *the* + порядковое: *the first, the second.* Без *the* в перечислении: *First, we…; Second, …; At first…*
 - **Нумерация без порядкового:** *Chapter 3 / Room 12 / Page 10 / Flight 7* — читается кардинально: *chapter three, room twelve.*
 
+### Века и десятилетия: the 19th century, the 1800s {#века level=B1}
+
+| Запись | Читается | Перевод |
+|---|---|---|
+| *the 21st century* | *the twenty-first century* | двадцать первый век |
+| *in the 19th century* | *in the nineteenth century* | в девятнадцатом веке |
+| *the 1800s* | *the eighteen hundreds* | девятнадцатый век: годы с 1800 по 1899 |
+| *the 1990s, the '90s* | *the nineteen nineties, the nineties* | девяностые годы |
+
+Номер века на единицу больше первых цифр года: 1850 год — это *the 19th century*. *In the early / mid- / late 19th century* — в начале / в середине / в конце девятнадцатого века.
+
 ### Этажи: [UK] и [US] {level=A2}
 
 | | [UK] | [US] |
@@ -6434,6 +6499,15 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *I'm here for you.* — Я рядом.
 - *My condolences.* — Мои соболезнования.
 
+### Смириться {#смириться level=B1}
+
+- *It can't be helped.* — Ничего не поделаешь.
+- *It is what it is.* [разг.] — Что есть, то есть.
+- *That's life.* — Такова жизнь.
+- *Oh well, never mind.* — Ну что ж, ладно.
+- *I have no choice.* — У меня нет выбора.
+- *I'll just have to live with it.* — Придётся с этим смириться.
+
 :::
 
 ::: {.colloquial-section}
@@ -6558,6 +6632,8 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *Speaking of holidays…* — Раз уж заговорили об отпуске…
 - *Where were we?* — На чём мы остановились?
 - *Going back to what you said…* — Возвращаясь к тому, что ты сказал…
+
+**Закрыть неприятную тему:** *Let's drop it.* — Оставим это. *I'd rather not talk about it.* — Я предпочёл бы об этом не говорить. *That's beside the point.* — Это к делу не относится. *It's none of your business.* — Не твоё дело (грубо).
 
 ### Проверить понимание {#понимание level=B1}
 
@@ -7448,6 +7524,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **Хоть бы** | *I hope; if only* | [раздел&nbsp;9](#wish) |
 | **Хотя** | *although; though; even though* | [раздел&nbsp;37](#связующие) |
 | **Чем…, тем…** | *the more…, the better…* | [раздел&nbsp;31](#сравнения) |
+| **Что поделаешь** | *it can't be helped; oh well* | [раздел&nbsp;59](#смириться) |
 | **Чтобы** | *to; so that* | [раздел&nbsp;14](#инфинитив-герундий) |
 | **Чуть не** | *nearly; almost* | [раздел&nbsp;46](#разговорные-выражения) |
 
