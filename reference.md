@@ -159,7 +159,7 @@
 | Опыт | *I visited Rome in 2019.* — Я был в Риме в 2019. | *I've visited Rome twice.* — Я бывал в Риме дважды. |
 | Новость | *Ann broke her leg last year.* — Аня сломала ногу в прошлом году. | *Ann has broken her leg!* — Аня сломала ногу! (новость) |
 
-**Нельзя** ставить Present Perfect с точным обозначением прошлого: *yesterday, last week, in 1999, two days ago, when I was a child, at five o'clock*. Если в предложении есть такой маркер — только Past Simple. Но вопрос *When did you…?* тоже требует Past Simple: *When did you arrive?* — Когда вы приехали? (не *When have you arrived?*).
+**Нельзя** ставить Present Perfect с точным обозначением прошлого: *yesterday, last week, in 1999, two days ago, when I was a child, at five o'clock*. Если в предложении есть такой маркер — только Past Simple. Вопрос со словом *when* о прошлом тоже требует Past Simple: *When did you arrive?* — Когда вы приехали? (не *When have you arrived?*).
 
 ### Маркеры Present Perfect {level=A2}
 
@@ -197,8 +197,8 @@
 
 Если период ещё идёт, возможен Present Perfect; если уже закончился — Past Simple:
 
-- *I've been to the gym three times **this week**.* (неделя ещё не кончилась)
-- *I went to the gym three times **last week**.* (неделя закончилась)
+- *I've been to the gym three times **this week**.* — На этой неделе я был в спортзале три раза (неделя ещё не кончилась).
+- *I went to the gym three times **last week**.* — На прошлой неделе я ходил в спортзал три раза (неделя закончилась).
 - *Have you seen Tom **today**?* — Ты видел сегодня Тома? Вечером: *Did you see Tom today?* (день почти позади — допустимо и так).
 
 ### США и Великобритания {level=B2}
@@ -238,7 +238,7 @@
 | **Результат, завершённость:** *I've written the report.* — Я написал отчёт (он готов). | **Процесс, длительность:** *I've been writing the report.* — Я писал отчёт (он ещё не готов или я только что закончил). |
 | **Количество:** *I've written three emails.* — Я написал три письма. | **Длительность:** *I've been writing emails all morning.* — Всё утро пишу письма. |
 | **Опыт:** *I've seen this film.* — Я видел этот фильм. | **Недавний процесс и его следы:** *Your eyes are red. Have you been crying?* — У тебя красные глаза. Ты плакал? |
-| *How much / how many?* — *How many pages have you read?* | *How long?* — *How long have you been reading?* |
+| *How much / how many?* — *How many pages have you read?* — Сколько страниц ты прочитал? | *How long?* — *How long have you been reading?* — Сколько времени ты уже читаешь? |
 
 ### Как считать и как мерить {level=B1}
 
@@ -381,9 +381,9 @@ Past Perfect используют, когда нужно показать пор
 | **be used to + V-ing / noun** | быть привыкшим | *I'm used to getting up early.* — Я привык рано вставать. |
 | **get used to + V-ing / noun** | привыкать | *You'll get used to the noise.* — Ты привыкнешь к шуму. |
 
-**Отличия.** *Used to* подходит и для действий, и для состояний (*I used to have long hair; he used to be shy*), *would* — только для действий (нельзя *~~I would have long hair~~*). Вопросы и отрицания: *Did you use to play?* — Ты раньше играл? *I didn't use to like it.* — Раньше мне это не нравилось. Вариант *I never used to* и *I used not to* — в [UK] формально, редко.
+**Отличия.** *Used to* подходит и для действий, и для состояний (*I used to have long hair; he used to be shy*), *would* — только для действий (нельзя *~~I would have long hair~~*). Вопросы и отрицания: *Did you use to play?* — Ты раньше играл? *I didn't use to like it.* — Раньше мне это не нравилось. Обычный вариант отрицания — *I never used to like it*; *I used not to like it* — [UK], формально и редко.
 
-**Русская ловушка:** *used to* с глаголом — прошлое; *be used to* + *-ing* — привычка в настоящем. *I used to drive* — раньше водил; *I'm used to driving* — привык водить.
+**Русская ловушка:** *used to* с глаголом — то, что было раньше; *be used to* + *-ing* — «привык, это не ново». *I used to drive* — раньше водил; *I'm used to driving* — привык водить.
 
 ### Время и придаточные: after, before, as soon as, when {level=B1}
 
@@ -397,7 +397,7 @@ Past Perfect используют, когда нужно показать пор
 - *~~I was knowing the answer.~~* → *I knew the answer.*
 - *~~When I came, they have left.~~* → *When I came, they had left.*
 - *~~I didn't went.~~* → *I didn't go.*
-- *~~While I was walking I met him~~* — допустимо, но *I met him while I was walking* точнее показывает рамку.
+- Если придаточное с *while* стоит первым, после него нужна запятая: *While I was walking, I met him.* В обратном порядке она не нужна: *I met him while I was walking.* — Я встретил его, когда шёл.
 - Не ставьте Past Perfect, когда события просто следуют друг за другом без акцента на «уже»: *I came home and cooked dinner*, а не *I had come home and cooked*.
 - *Past Perfect Continuous* не нужен для завершённого короткого действия: *I had read the book* (а не *had been reading*), если важен результат.
 
@@ -445,7 +445,7 @@ Past Perfect используют, когда нужно показать пор
 - **Официальное расписание:** *The conference starts on Monday.* — Конференция начинается в понедельник.
 - **После союзов времени и условия:** *when, as soon as, until, before, after, once, if, unless, in case* — **не используем will**: *I'll call you when I arrive.* — Позвоню, когда приеду. *If it rains, we'll stay home.* — Если пойдёт дождь, останемся дома. *Wait until he comes.* — Подожди, пока он придёт.
 
-Но **will** возможен, если придаточное не о времени и не об условии, а об объекте: *I don't know when he will arrive.* — Не знаю, когда он приедет. *I wonder if she will come.* — Интересно, придёт ли она. А после *if* в значении «ли» тоже допускается *will*. Также *If you'll wait a moment…* — *Если вы подождёте минуту…* — вежливая просьба, а не условие.
+Но **will** возможен, если придаточное отвечает на вопрос «что?», а не «когда?» или «при каком условии?»: *I don't know when he will arrive.* — Не знаю, когда он приедет. *I wonder if she will come.* — Интересно, придёт ли она. Здесь *if* значит «ли». Также *If you'll wait a moment…* — «Если вы подождёте минуту…» — вежливая просьба, а не условие.
 
 ### Другие способы говорить о будущем {level=B2}
 
@@ -453,7 +453,7 @@ Past Perfect используют, когда нужно показать пор
 |---|---|---|
 | **be about to + V** | вот-вот | *The film is about to start.* — Фильм вот-вот начнётся. |
 | **be to + V** | официальное распоряжение, план, судьба | *The president is to visit Berlin.* — Президент посетит Берлин. *They were never to meet again.* — Им больше не суждено было встретиться. |
-| **be due to + V** | по графику | *The train is due at 6.* — Поезд должен прибыть в 6. |
+| **be due to + V** | по графику | *The train is due to arrive at 6.* — Поезд должен прибыть в 6. |
 | **be on the point of + V-ing** | вот-вот | *She was on the point of leaving.* — Она собиралась уходить. |
 | **be bound to + V** | неизбежно | *You're bound to like it.* — Тебе точно понравится. |
 | **be likely to + V** | вероятно | *He's likely to win.* — Он, вероятно, победит. |
@@ -472,13 +472,13 @@ Past Perfect используют, когда нужно показать пор
 
 ### Предположение о настоящем с will {level=B2}
 
-*That'll be the postman.* — Это, наверное, почтальон (о звонке в дверь). *You'll know him — he's the tall one.* — Ты его узнаешь: он высокий. *She will be at work now.* — Она, наверное, сейчас на работе.
+*That'll be the postman.* — Это, наверное, почтальон (о звонке в дверь). *You'll have heard the news.* — Вы, наверное, уже слышали новость. *She will be at work now.* — Она, наверное, сейчас на работе.
 
 ### Типичные ошибки
 
 - *~~I will call you when I will arrive.~~* → *I'll call you when I arrive.*
 - *~~If it will rain, I will stay.~~* → *If it rains, I'll stay.*
-- *~~I'm going to go to the shop now~~* — допустимо, но избыточно; *I'm going to the shop.*
+- *I'm going to go to the shop now* — допустимо, но избыточно; проще *I'm going to the shop.*
 - Для спонтанного решения не используют *going to*: *Oh, the phone — I'll answer it* (не *I'm going to answer it*).
 - *~~Tomorrow I go to London.~~* — Present Simple только для расписаний; для личных планов: *I'm going to London tomorrow.*
 - Русское «буду + инфинитив» не всегда соответствует *will be + V-ing*: *Я буду работать завтра* → *I'll work tomorrow* (факт, решение) / *I'll be working tomorrow* (процесс в тот день).
@@ -566,14 +566,14 @@ Past Perfect используют, когда нужно показать пор
 | **V + to + V** | *promise, offer, refuse, threaten, agree, claim, decide* | *He promised to call.* — Он обещал позвонить. *She refused to help.* — Она отказалась помогать. |
 | **V + obj + to + V** | *tell, ask, order, advise, warn, remind, invite, persuade, encourage* | *I advised him to wait.* — Я посоветовал ему подождать. |
 | **V + (that) + clause** | *say, explain, admit, claim, mention, complain, announce, add, suggest* | *She admitted that she was wrong.* — Она призналась, что была неправа. |
-| **V + V-ing** | *admit, deny, suggest, recommend, apologise for, insist on, accuse of* | *He denied taking the money.* — Он отрицал, что взял деньги. *They suggested going out.* — Они предложили пойти погулять. |
-| **V + prep + V-ing** | *apologise for, accuse of, blame for, thank for, congratulate on, insist on* | *She apologised for being late.* — Она извинилась за опоздание. |
+| **V + V-ing** | *admit, deny, suggest, recommend, mention, regret* | *He denied taking the money.* — Он отрицал, что взял деньги. *They suggested going out.* — Они предложили пойти погулять. |
+| **V (+ obj) + prep + V-ing** | *apologise for, accuse of, blame for, thank for, congratulate on, insist on* | *She apologised for being late.* — Она извинилась за опоздание. |
 
 **Suggest** не используется с *to + V*: *~~He suggested me to go~~* → *He suggested that I go / that I should go / going.* ([раздел 10](#сослагательное)).
 
 ### Передача речи в разговоре {level=B2}
 
-В живой речи сдвиг часто «ленивый»: говорящий сохраняет Present, если ситуация актуальна, или использует **be like / go / goes** [разг.]: *So she's like, "I'm not coming."* — Так она такая: «Я не приду». *He goes, "What?"* — Он такой: «Что?». Для письменной речи нужен регулярный сдвиг.
+В живой речи сдвиг часто «ленивый»: говорящий сохраняет Present, если ситуация актуальна, или использует **be like / go / goes** [разг.]: *So she's like, "I'm not coming."* — И она такая: «Я не приду». *He goes, "What?"* — Он такой: «Что?». Для письменной речи нужен регулярный сдвиг.
 
 ### Различия региональные {level=B2}
 
@@ -650,7 +650,7 @@ Past Perfect используют, когда нужно показать пор
 | **suppose / supposing** | а что, если | *Suppose he refuses?* — А если он откажется? |
 | **even if** | даже если | *Even if it rains, we'll go.* — Даже если пойдёт дождь, мы пойдём. |
 | **only if** | только если | *I'll go only if you come too.* — Пойду, только если и ты пойдёшь. |
-| **if only** | если бы только ([раздел 9](#wish)) | *If only I had more time!* |
+| **if only** | если бы только ([раздел 9](#wish)) | *If only I had more time!* — Если бы только у меня было больше времени! |
 | **but for** | если бы не | *But for your help, I'd have failed.* — Если бы не твоя помощь, я бы провалился. |
 | **if not / if so** | если нет / если да | *Are you coming? If so, tell me.* — Вы придёте? Если да, скажите. |
 
@@ -690,7 +690,7 @@ Past Perfect используют, когда нужно показать пор
 |---|---|---|
 | **Сожаление о настоящем** | wish / if only + Past Simple | *I wish I had a car.* — Жаль, у меня нет машины. *If only I knew his number!* — Если бы я только знал его номер! |
 | **Сожаление о прошлом** | wish / if only + Past Perfect | *I wish I had studied harder.* — Жаль, что я не учился усерднее. *If only we had left earlier!* — Если бы мы вышли раньше! |
-| **Желание изменения (раздражение)** | wish / if only + would + V | *I wish it would stop raining.* — Хоть бы дождь прекратился. *I wish you wouldn't shout.* — Хотел бы, чтобы ты не кричал. |
+| **Желание изменения (раздражение)** | wish / if only + would + V | *I wish it would stop raining.* — Хоть бы дождь прекратился. *I wish you wouldn't shout.* — Я бы хотел, чтобы ты не кричал. |
 | **Мечта о способности** | wish + could | *I wish I could fly.* — Хотел бы я уметь летать. |
 
 - **Were вместо was:** *I wish I were taller.* (формально) / *I wish I was taller.* [разг.] — Хотел бы я быть выше.
@@ -774,7 +774,7 @@ Past Simple и Past Continuous создают дистанцию и вежлив
 |---|---|---|
 | **Mandative subjunctive** | базовая форма глагола (без *-s*) | после глаголов и выражений требования, рекомендации |
 | **Were-subjunctive** | *were* для всех лиц | нереальные условия, *wish*, *as if* ([разделы 8–9](#условные)) |
-| **Формулы** | устойчивые выражения | *God save the Queen; Be that as it may; Long live…* |
+| **Формулы** | устойчивые выражения | *God save the King; Be that as it may; Long live…* |
 
 ### Mandative subjunctive {level=C1}
 
@@ -803,7 +803,7 @@ Past Simple и Past Continuous создают дистанцию и вежлив
 
 - В условных и желательных предложениях: *If I were you, I'd go. I wish he were here. He acts as if he were the boss.* (см. [разделы 8–9](#условные)).
 - Устойчивое *were I to…*: *Were I to refuse, they would be upset.* — Если бы я отказался, они бы расстроились.
-- Предпочтение: *as it were* — так сказать.
+- Застывшее *as it were* — так сказать.
 
 В разговорной речи *was* вытесняет *were* (*If I was you…*), но в формальной и в экзаменационной речи используйте *were*.
 
@@ -813,18 +813,18 @@ Past Simple и Past Continuous создают дистанцию и вежлив
 |---|---|---|
 | **God bless you!** | Благослови Бог / Будьте здоровы! | *God bless you!* (чихнувшему) |
 | **God save the King!** | Боже, храни короля | гимн Великобритании |
-| **Long live…!** | Да здравствует… | *Long live the Queen!* |
-| **Heaven forbid!** | Не дай Бог! | *Heaven forbid that he should see this.* |
-| **Be that as it may** | Как бы то ни было | *Be that as it may, we must go.* |
-| **Come what may** | Что бы ни случилось | *I'll support you, come what may.* |
-| **Suffice it to say** | Достаточно сказать | *Suffice it to say, we lost.* |
-| **So be it** | Да будет так | *If he refuses, so be it.* |
-| **Far be it from me** | Не мне… | *Far be it from me to criticise.* |
-| **Truth be told** | По правде говоря | *Truth be told, I'm tired.* |
-| **If need be** | В случае необходимости | *We'll work late if need be.* |
+| **Long live…!** | Да здравствует… | *Long live the King!* — Да здравствует король! |
+| **Heaven forbid!** | Не дай Бог! | *Heaven forbid that he should see this.* — Не дай бог он это увидит. |
+| **Be that as it may** | Как бы то ни было | *Be that as it may, we must go.* — Как бы то ни было, нам пора. |
+| **Come what may** | Что бы ни случилось | *I'll support you, come what may.* — Я поддержу тебя, что бы ни случилось. |
+| **Suffice it to say** | Достаточно сказать | *Suffice it to say, we lost.* — Достаточно сказать, что мы проиграли. |
+| **So be it** | Да будет так | *If he refuses, so be it.* — Откажется — значит, так тому и быть. |
+| **Far be it from me** | Не мне… | *Far be it from me to criticise.* — Не мне критиковать. |
+| **Truth be told** | По правде говоря | *Truth be told, I'm tired.* — По правде говоря, я устал. |
+| **If need be** | В случае необходимости | *We'll work late if need be.* — Если понадобится, поработаем допоздна. |
 | **Perish the thought** | Боже упаси | *Perish the thought!* |
-| **Cost what it may** | Чего бы это ни стоило | *We'll finish, cost what it may.* |
-| **Be it…, be it…** | Будь то… | *Be it rain or shine, we'll go.* |
+| **Cost what it may** | Чего бы это ни стоило | *We'll finish, cost what it may.* — Мы закончим, чего бы это ни стоило. |
+| **Be it…, be it…** | Будь то… | *Be it rain or shine, we'll go.* — Будь то дождь или солнце, мы пойдём. |
 
 ### Где это встречается {level=C1}
 
@@ -862,7 +862,7 @@ Past Simple и Past Continuous создают дистанцию и вежлив
 | Конкретное достижение в прошлом | **was / were able to**, *managed to* | *I was able to finish yesterday.* — Вчера мне удалось закончить. (не *could*, кроме отрицаний) |
 | Отрицание в прошлом | **couldn't** | *I couldn't open the door.* — Я не смог открыть дверь. |
 | Будущее, Perfect, инфинитив | **be able to** | *I'll be able to help tomorrow.* — Завтра смогу помочь. *I haven't been able to sleep.* — Я не мог уснуть. |
-| Восприятие и мысль | **can + see / hear / smell / understand / remember** | *I can see a bird.* — Я вижу птицу (не *~~I see~~* в значении процесса). |
+| Восприятие и мысль | **can + see / hear / smell / understand / remember** | *I can see a bird.* — Я вижу птицу (обычнее, чем *I see a bird*). |
 
 **Could** и **was able to** различают общую способность и конкретный раз: *He could run fast* (вообще умел) и *He was able to run fast that day* (получилось в тот день). В отрицании и с глаголами восприятия/мысли разницы нет: *I couldn't find it; I could hear voices.*
 
@@ -948,7 +948,7 @@ Past Simple и Past Continuous создают дистанцию и вежлив
 | Ожидание | **should / ought to + V** | *He should be here by now.* — Он уже должен быть здесь. |
 | Бытовое предположение | **will + V** | *That'll be Tom at the door.* — Это, наверное, Том у двери. |
 
-**Не используйте *must not* и *mustn't* для отрицательного вывода.** *~~He mustn't be at home~~* → *He can't be at home.* — Его не может быть дома. *Must not* — запрет.
+**Не используйте *must not* и *mustn't* для отрицательного вывода.** *~~He mustn't be at home~~* → *He can't be at home.* — Его не может быть дома. *Mustn't* — это запрет. В [US] полное *must not* встречается и в выводах: *He must not be home.* — Его, должно быть, нет дома.
 
 **Could и might** почти равнозначны: *It could / might be a mistake.* Но *might* слабее (шансов меньше). *May* чуть вероятнее. Отрицание: *He may not / might not come* — он, возможно, не придёт (нельзя *can't* — оно значит «не может быть»).
 
@@ -1003,7 +1003,7 @@ Past Simple и Past Continuous создают дистанцию и вежлив
 - *~~I should went.~~* → *I should go / I should have gone.*
 - *~~She could have went.~~* → *She could have gone.*
 - *~~You should better go.~~* → *You had better go.* / *You should go.*
-- Путают *can't have* и *couldn't have* (оба правильны) и *mustn't have* (не существует).
+- Путают *can't have* и *couldn't have* (оба правильны) и *mustn't have*: в [UK] его для вывода не используют, а в [US] говорят *He must not have heard.* — Он, должно быть, не услышал.
 - *Must have* для **вывода**, а не для долженствования в прошлом: *I must have lost it* — наверное, потерял; *I had to pay* — пришлось заплатить.
 
 ## 13. Вежливость, просьбы, предложения и советы {#вежливость-просьбы}
@@ -1020,7 +1020,7 @@ Past Simple и Past Continuous создают дистанцию и вежлив
 |---|---|---|
 | Нейтральная | *Can you open the window?* | Откроешь окно? |
 | Вежливее | *Could you open the window?* | Не могли бы вы открыть окно? |
-| Ещё вежливее | *Would you mind opening the window?* | Вы не возражаете, если открыть окно? (букв.: Вы не против открыть…) |
+| Ещё вежливее | *Would you mind opening the window?* | Вас не затруднит открыть окно? (букв.: Вы не против открыть…) |
 | Формально | *I was wondering if you could open the window.* | Хотел спросить, не могли бы вы открыть окно. |
 | Очень осторожно | *I don't suppose you could possibly open the window, could you?* | Вы, наверное, не смогли бы открыть окно? |
 | Прямая просьба | *Open the window, please.* | Откройте окно, пожалуйста. |
@@ -1041,7 +1041,7 @@ Past Simple и Past Continuous создают дистанцию и вежлив
 
 | Тип | Фраза | Перевод |
 |---|---|---|
-| Предложить помощь | *Shall I carry that for you?* [UK] / *Should I…?* [US] | Помочь вам с этим? |
+| Предложить помощь | *Shall I carry that for you?* [UK] / *Should I…?* [US] | Давайте я это понесу? |
 | | *Can I help you?* / *Would you like me to…?* | Вам помочь? / Хотите, я…? |
 | | *I'll give you a hand.* | Помогу вам. |
 | Предложить сделать вместе | *Shall we go?* / *Let's go.* / *How about going?* / *Why don't we go?* | Пойдём? |
@@ -1052,7 +1052,7 @@ Past Simple и Past Continuous создают дистанцию и вежлив
 | Отказаться вежливо | *I'd love to, but I'm afraid I can't.* | Я бы с радостью, но, боюсь, не могу. |
 | | *No, thank you, I'm fine.* | Нет, спасибо, мне не нужно. |
 
-**Would you like** — предложение: *Would you like some coffee?* — Хотите кофе? **Do you like** — вопрос о вкусе: *Do you like coffee?* — Вы любите кофе? Ошибка *~~Do you want some tea?~~* в формальной ситуации звучит слишком прямо; используйте *Would you like…?* Русское «Хотите?» часто лучше передаётся через *Would you like…?*
+**Would you like** — предложение: *Would you like some coffee?* — Хотите кофе? **Do you like** — вопрос о вкусе: *Do you like coffee?* — Вы любите кофе? Вопрос *Do you want some tea?* правилен, но в формальной ситуации звучит слишком прямо; используйте *Would you like…?* Русское «Хотите?» часто лучше передаётся через *Would you like…?*
 
 **I'd like** вместо *I want*: *I'd like a coffee, please* вместо *I want coffee.* (*I want* звучит резко).
 
@@ -1152,7 +1152,7 @@ Past Simple и Past Continuous создают дистанцию и вежлив
 
 ### Оба варианта без разницы в смысле {level=B2}
 
-*like, love, hate, prefer, begin, start, continue, intend, can't bear*: *I like swimming / to swim. It started raining / to rain.* Но: *would like / would love / would prefer / would hate* требуют **to**: *I'd like to go.* После *begin / start* в Continuous нужен инфинитив: *It was starting to rain.*
+*like, love, hate, prefer, begin, start, continue, intend, can't bear*: *I like swimming / to swim. It started raining / to rain.* Но: *would like / would love / would prefer / would hate* требуют **to**: *I'd like to go.* После *begin / start* в Continuous нужен инфинитив: *It was starting to rain.* — Начинался дождь.
 
 **Like**: *I like swimming* (вообще нравится); *I like to swim in the morning* (привык / считаю правильным делать так). *I'd like to swim* — хочу сейчас.
 
@@ -1226,15 +1226,15 @@ Past Simple и Past Continuous создают дистанцию и вежлив
 
 ### Прилагательное + инфинитив {level=B1}
 
-*It's difficult to say. She's happy to help. I'm glad to see you. It's easy to forget. He's the last person to ask.* — Прилагательные эмоций (*glad, sorry, pleased, surprised, afraid*) и оценки (*easy, hard, safe, nice*) часто с *to V*. *Too + adj + to V: It's too hot to work.* — Слишком жарко, чтобы работать. *Adj + enough + to V: She's old enough to drive.* — Она достаточно взрослая, чтобы водить.
+*It's difficult to say.* — Трудно сказать. *She's happy to help.* — Она рада помочь. *I'm glad to see you.* — Рад тебя видеть. *It's easy to forget.* — Это легко забыть. Прилагательные эмоций (*glad, sorry, pleased, surprised, afraid*) и оценки (*easy, hard, safe, nice*) часто с *to V*. *Too + adj + to V: It's too hot to work.* — Слишком жарко, чтобы работать. *Adj + enough + to V: She's old enough to drive.* — Она достаточно взрослая, чтобы водить.
 
 ### Инфинитивные конструкции для передачи речи и мысли {level=B2}
 
-*I'd like you to know. He's said to be rich. To be honest, I'm tired. To tell the truth, I forgot.* — Вводные: *to be honest, to cut a long story short, to be fair, to begin with, to sum up.*
+*I'd like you to know.* — Я хочу, чтобы вы знали. *He's said to be rich.* — Говорят, он богат. *To be honest, I'm tired.* — Честно говоря, я устал. *To tell the truth, I forgot.* — По правде говоря, я забыл. Вводные: *to be honest* (честно говоря), *to cut a long story short* (короче говоря), *to be fair* (справедливости ради), *to begin with* (для начала), *to sum up* (подводя итог).
 
 ### Перфектный инфинитив {level=B2}
 
-*to have + V3* — о действии до: *She seems to have forgotten.* — Она, кажется, забыла. *I'd like to have seen it.* — Хотелось бы это увидеть (но не увидел). *He's said to have died in 1999.* — Говорят, он умер в 1999. *It was nice to have met you.*
+*to have + V3* — о действии до: *She seems to have forgotten.* — Она, кажется, забыла. *I'd like to have seen it.* — Хотелось бы это увидеть (но не увидел). *He's said to have died in 1999.* — Говорят, он умер в 1999. *I'm glad to have met you.* — Рад, что познакомился с вами.
 
 ### Типичные ошибки
 
@@ -1275,7 +1275,7 @@ Past Simple и Past Continuous создают дистанцию и вежлив
 | **V-ing (причина)** | *Feeling tired, she went to bed.* — Чувствуя усталость, она легла спать. | *Because she felt tired…* |
 | **Having + V3 (раньше)** | *Having read the book, I returned it.* — Прочитав книгу, я вернул её. | *After I had read…* |
 | **Not + V-ing** | *Not knowing what to do, he waited.* — Не зная, что делать, он ждал. | *Because he didn't know…* |
-| **V3 (пассив)** | *Written in 1900, the book is still popular.* — Написанная в 1900 году, книга всё ещё популярна. | *Because it was written…* |
+| **V3 (пассив)** | *Written in 1900, the book is still popular.* — Написанная в 1900 году, книга всё ещё популярна. | *Although it was written…* |
 | **Conj + V-ing / V3** | *When driving, don't use a phone.* — За рулём не пользуйтесь телефоном. *Although tired, she smiled.* — Хоть и усталая, она улыбнулась. | *When you are driving…* |
 
 **Висячее причастие (dangling participle).** *~~Walking down the street, a car hit me.~~* — машина не шла по улице. Правильно: *Walking down the street, I was hit by a car.* Это частая ошибка и в английском, и у русскоязычных, пишущих по-английски. Допустимы устойчивые вводные обороты без совпадения подлежащих: *Generally speaking, … Judging by his face, … Considering the circumstances, … Strictly speaking, … Taking everything into account, …*
@@ -1323,7 +1323,7 @@ Past Simple и Past Continuous создают дистанцию и вежлив
 
 ### Герундий {level=B1}
 
-Герундий — существительное от глагола: *Reading is useful. I like reading. Smoking is prohibited. His singing annoys me.*
+Герундий — существительное от глагола: *Reading is useful.* — Читать полезно. *Smoking is prohibited.* — Курить запрещено. *His singing annoys me.* — Его пение меня раздражает.
 
 | Позиция | Пример и перевод |
 |---|---|
@@ -1331,12 +1331,12 @@ Past Simple и Past Continuous создают дистанцию и вежлив
 | Дополнение | *I enjoy dancing.* — Мне нравится танцевать. |
 | После предлога | *She is good at drawing.* — Она хорошо рисует. |
 | После *there's no…* | *There's no telling what he'll do.* — Нельзя предсказать, что он сделает. |
-| Вывески, запреты | *No smoking. No parking.* |
+| Вывески, запреты | *No smoking.* — Не курить. *No parking.* — Стоянка запрещена. |
 | С притяжательным | *I don't like his / him smoking.* — Мне не нравится, что он курит. |
 
 **С притяжательным или объектным падежом.** *I don't like his smoking* — формально; *I don't like him smoking* — нейтрально, разговорно. *Do you mind my opening the window?* (формально) / *… me opening* (разг.).
 
-**Продолжительная форма и перфектный герундий.** *He denied having seen her.* — Он отрицал, что видел её. *She was accused of being a spy.* — Её обвинили в шпионаже. Пассивный герундий: *I hate being told what to do.* — Не люблю, когда мне указывают.
+**Перфектный и пассивный герундий.** *He denied having seen her.* — Он отрицал, что видел её. *She was accused of being a spy.* — Её обвинили в шпионаже. Пассивный герундий: *I hate being told what to do.* — Не люблю, когда мне указывают.
 
 ### Герундий или причастие? {level=B2}
 
@@ -1350,7 +1350,7 @@ Past Simple и Past Continuous создают дистанцию и вежлив
 - *~~I look forward to see you.~~* → *…to seeing you.*
 - *~~I'm interesting in music.~~* → *I'm interested in music.*
 - *~~Being a student, my father paid for me.~~* → подлежащее должно быть одним: *Being a student, I was supported by my father.*
-- Притяжательное перед герундием без нужды: *~~I remember him to call.~~* → *I remember him calling.*
+- Инфинитив вместо герундия о прошлом: *~~I remember him to call.~~* → *I remember him calling.*
 
 ## 16. Пассивный залог {#пассив}
 
@@ -1373,8 +1373,8 @@ Past Simple и Past Continuous создают дистанцию и вежлив
 | Future Simple | *They will announce it.* | *It will be announced.* — Это объявят. |
 | Future Perfect | *They will have built it.* | *It will have been built.* — Это построят к тому времени. |
 | Модальный | *You must do it.* | *It must be done.* — Это должно быть сделано. |
-| Инфинитив | *I want to be invited.* | *He expects to be promoted.* — Он ожидает повышения. |
-| Герундий | *I hate being told…* | *She likes being praised.* — Ей нравится, когда её хвалят. |
+| Инфинитив | *He expects them to promote him.* | *He expects to be promoted.* — Он ожидает повышения. |
+| Герундий | *She likes people praising her.* | *She likes being praised.* — Ей нравится, когда её хвалят. |
 
 Perfect Continuous и Future Continuous в пассиве почти не используют.
 
@@ -1387,7 +1387,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 5. **Новая информация в конце предложения:** *The report was written by our new analyst.* — Отчёт составил наш новый аналитик.
 6. **Связность текста:** подлежащее предложения = тема, которая уже обсуждалась.
 
-**By + исполнитель** используют, когда исполнитель важен или неожидан: *The novel was written by a teenager.* — Роман написал подросток. Орудие: **with**: *He was hit with a stick.* — Его ударили палкой. Материал: **of / from**: *The table is made of wood / from recycled plastic.*
+**By + исполнитель** используют, когда исполнитель важен или неожидан: *The novel was written by a teenager.* — Роман написал подросток. Орудие: **with**: *He was hit with a stick.* — Его ударили палкой. Материал: **of / from**: *The table is made of wood / from recycled plastic.* — Стол сделан из дерева / из переработанного пластика.
 
 ### Двойное дополнение {level=B1}
 
@@ -1405,10 +1405,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *He got fired.* — Его уволили.
 - *She got hurt / got caught.* — Она пострадала / её поймали.
 - *My car got stolen.* — У меня угнали машину.
-- *Get dressed / get married / get divorced / get lost / get used to / get engaged.*
+- *Get dressed / get married / get divorced / get lost / get used to / get engaged.* — одеться / пожениться / развестись / потеряться / привыкнуть / обручиться
 - *The window got broken.* — Окно разбилось.
 
-С **be** — состояние или процесс: *The window was broken* (был разбит; констатация). Исполнитель с *get-пассивом* обычно не указывается.
+С **be** — состояние или процесс: *The window was broken* (окно было разбито; констатация). Исполнитель с *get-пассивом* обычно не указывается.
 
 ### Have / get something done {level=B1}
 
@@ -1444,7 +1444,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | Говорят, что… | *They say that… / It is said that…* |
 | Стучат в дверь. | *Someone is knocking at the door.* |
 | Здесь говорят по-английски. | *English is spoken here.* |
-| Окно открыли. | *The window was opened.* / *The window is open.* |
+| Окно открыли. / Окно открыто. | *The window was opened.* / *The window is open.* |
 | Продаётся дом. | *House for sale. / The house is for sale.* |
 
 ### Пассив с предлогами {level=B2}
@@ -1453,7 +1453,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Глаголы, которые не имеют пассива {level=B2}
 
-Непереходные глаголы (*happen, occur, arrive, die, sleep, seem, appear, fall*) и глаголы состояния с неживым объектом (*have, fit, suit, lack, resemble, cost, weigh*): *~~It was happened~~* → *It happened.* *~~The dress was suited by her.~~* → *The dress suits her.* *~~He is resembled by his father.~~* → *He resembles his father.* *~~I was had a car.~~*
+Непереходные глаголы (*happen, occur, arrive, die, sleep, seem, appear, fall*) и глаголы состояния с неживым объектом (*have, fit, suit, lack, resemble, cost, weigh*): *~~It was happened~~* → *It happened.* *~~She is suited by the dress.~~* → *The dress suits her.* *~~He is resembled by his father.~~* → *He resembles his father.* *~~A car is had by me.~~* → *I have a car.*
 
 ### Типичные ошибки
 
@@ -1487,8 +1487,8 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | 2 | Глагол | *bought* |
 | 3 | Косвенное дополнение | *me* |
 | 4 | Прямое дополнение | *a book* |
-| 5 | Место | *in London* |
-| 6 | Способ | *quickly* (до места) |
+| 5 | Способ | *quickly* |
+| 6 | Место | *in London* |
 | 7 | Время | *yesterday* |
 
 Обстоятельства: **способ – место – время** (*She worked hard in the garden on Sunday*), в разговорной речи время часто ставят в начало: *On Sunday she worked hard in the garden.* **Нельзя** ставить наречие между глаголом и прямым дополнением: *~~I like very much music~~* → *I like music very much.* *~~She speaks fluently English~~* → *She speaks English fluently.*
@@ -1501,10 +1501,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 | Позиция | Пример |
 |---|---|
-| **Перед основным глаголом** | *I always drink tea. She often forgets. We usually eat at home.* |
-| **После *be*** | *He is always late. They are never here.* |
-| **После первого вспомогательного** | *I have never been there. She will probably come. He doesn't often call.* |
-| **В начале / в конце** (*sometimes, usually, often*) | *Sometimes I walk. / I walk sometimes.* |
+| **Перед основным глаголом** | *I always drink tea. She often forgets. We usually eat at home.* — Я всегда пью чай. Она часто забывает. Мы обычно едим дома. |
+| **После *be*** | *He is always late. They are never here.* — Он всегда опаздывает. Их никогда здесь нет. |
+| **После первого вспомогательного** | *I have never been there. She will probably come. He doesn't often call.* — Я там никогда не был. Она, вероятно, придёт. Он нечасто звонит. |
+| **В начале / в конце** (*sometimes, usually, often*) | *Sometimes I walk. / I walk sometimes.* — Иногда я хожу пешком. |
 
 *Never, always, hardly ever, seldom, rarely* стоят в средней позиции: *I rarely go there.*
 
@@ -1516,7 +1516,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 #### Группа 1. Глагол + кто + что (без предлога) или + что + **to** + кто
 
-Глаголы передачи: *give, send, show, tell, teach, offer, lend, pay, bring, take, write, read, sell, pass, hand, owe, promise, throw, post, leave, lend, award, grant, feed, serve.*
+Глаголы передачи: *give, send, show, tell, teach, offer, lend, pay, bring, take, write, read, sell, pass, hand, owe, promise, throw, post, leave, award, grant, feed, serve.*
 
 | Модель | Пример и перевод |
 |---|---|
@@ -1536,7 +1536,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | Модель | Пример и перевод |
 |---|---|
 | **V + IO + DO** | *He bought **her** a coat.* — Он купил ей пальто. *Cook **us** dinner.* — Приготовь нам ужин. |
-| **V + DO + for + IO** | *He bought a coat **for her**.* *Can you save a seat **for me**?* — Займи мне место. |
+| **V + DO + for + IO** | *He bought a coat **for her**.* *Can you save a seat **for me**?* — Займёшь мне место? |
 
 Здесь предлог — **for**, а не *to* (*~~buy a coat to her~~*). Смысл: «в её интересах». Различие *to / for*: **to** — передача (предмет перемещается к получателю: *give, send, show, tell*), **for** — действие ради кого-то (*buy, make, cook, fix*).
 
@@ -1580,7 +1580,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | Русское | Английское |
 |---|---|
 | **Скажи мне** | *Tell me.* / *Say it to me.* (не *say me*) |
-| **Расскажи мне** | *Tell me about it. / Tell me the story.* |
+| **Расскажи мне** | *Tell me about it. / Tell me the story.* — Расскажи мне об этом. / Расскажи мне эту историю. |
 | **Объясни мне** | *Explain it to me.* |
 | **Покажи мне** | *Show me.* |
 | **Дай мне** | *Give me.* |
@@ -1645,13 +1645,13 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 |---|---|---|
 | Утверждение | отрицательный | *She is a doctor, isn't she?* — Она врач, не так ли? |
 | Отрицание | утвердительный | *You don't smoke, do you?* — Ты ведь не куришь? |
-| Без вспомогательного | do / does / did | *He likes tea, doesn't he?* |
-| I am | aren't I? | *I'm late, aren't I?* |
-| Let's | shall we? | *Let's go, shall we?* |
-| Приказ | will you? / won't you? | *Open the window, will you?* |
+| Без вспомогательного | do / does / did | *He likes tea, doesn't he?* — Он любит чай, правда? |
+| I am | aren't I? | *I'm late, aren't I?* — Я опоздал, да? |
+| Let's | shall we? | *Let's go, shall we?* — Пойдём, ладно? |
+| Приказ | will you? / won't you? | *Open the window, will you?* — Открой окно, хорошо? |
 | Утверждение + утверждение | удивление, ирония [разг.] | *So you're leaving, are you?* — Значит, уходишь? |
-| There is | isn't there? | *There's a problem, isn't there?* |
-| Everyone / somebody | they | *Everyone knows, don't they?* |
+| There is | isn't there? | *There's a problem, isn't there?* — Есть проблема, верно? |
+| Everyone / somebody | they | *Everyone knows, don't they?* — Все знают, разве нет? |
 
 **Интонация.** Падающая — ждёт подтверждения (*It's cold, isn't it?*), восходящая — настоящий вопрос (*You're coming, aren't you?*).
 
@@ -1659,11 +1659,11 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 | Ситуация | Пример и перевод |
 |---|---|
-| Краткий ответ | *Do you like tea? — Yes, I do. / No, I don't.* |
+| Краткий ответ | *Do you like tea? — Yes, I do. / No, I don't.* — Ты любишь чай? — Да. / Нет. |
 | Подтверждение утверждения | *I like tea. — So do I. / Me too.* — Я тоже. |
 | Подтверждение отрицания | *I don't like tea. — Neither do I. / Nor do I. / Me neither.* — Я тоже. |
 | Несогласие | *I like tea. — I don't. / Really? I don't.* |
-| Вспомогательный по времени | *I've seen it. — So have I.* *I can swim. — So can I.* *I was late. — So was I.* |
+| Вспомогательный по времени | *I've seen it. — So have I.* — Я это видел. — Я тоже. *I can swim. — So can I.* — Я умею плавать. — Я тоже. *I was late. — So was I.* — Я опоздал. — Я тоже. |
 | Противопоставление | *She likes tea but I don't.* — Она любит чай, а я нет. |
 
 Различайте *Me too* (разговорное) и *So do I* (грамматически полное); *Me neither* — [разг.], *Neither do I* — нейтрально. В русском «тоже» — *too / also / as well*, в ответе-согласии нужна инверсия: *So do I*, а не *~~So I do~~* (*So I do* — подтверждение: *You're tired. — So I am.* — Верно, устал).
@@ -1725,8 +1725,8 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 **Ловушки:**
 
-- ❌ *What beautiful day!* — с исчисляемым в единственном числе нужен артикль: ✔ *What a beautiful day!*
-- ❌ *What a terrible weather!* — *weather, advice, news, luck* неисчисляемы: ✔ *What terrible weather! What bad luck!*
+- ❌ *What beautiful day!* — с исчисляемым в единственном числе нужен артикль: ✔ *What a beautiful day!* — Какой прекрасный день!
+- ❌ *What a terrible weather!* — *weather, advice, news, luck* неисчисляемы: ✔ *What terrible weather! What bad luck!* — Какая ужасная погода! Какое невезение!
 - ❌ *So a nice person* — перед существительным *such*: ✔ *such a nice person*; *so* — перед прилагательным без существительного: ✔ *so nice*.
 
 ### Типичные ошибки
@@ -1808,10 +1808,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **вспомогательный** | *Do you like it? I don't know.* |
 | **делать (деятельность)** | *do homework / the dishes / the shopping / the cleaning / the washing / one's best / business / exercises / a course / research / a favour / harm / good / damage* |
 | **заниматься** | *What do you do?* — Кем вы работаете? *do sport, do yoga* |
-| **достаточно** | *That will do.* — Этого достаточно. *This pen will do.* |
-| **усиление** | *I do like it.* |
-| **заменитель глагола** | *She works harder than I do.* — Она работает усерднее, чем я. *Do you like it? — I do.* |
-| **do + the + noun** | *do the dishes, do the lights (разг.), do one's hair, do the garden* |
+| **достаточно** | *That will do.* — Этого достаточно. *This pen will do.* — Эта ручка подойдёт. |
+| **усиление** | *I do like it.* — Мне правда нравится. |
+| **заменитель глагола** | *She works harder than I do.* — Она работает усерднее, чем я. *Do you like it? — I do.* — Тебе нравится? — Да. |
+| **do + the + noun** | *do the dishes* (мыть посуду), *do the laundry* (стирать), *do one's hair* (причёсываться), *do the garden* (работать в саду) |
 
 ### MAKE {level=A2}
 
@@ -1821,9 +1821,9 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **результат, решение** | *make a decision / a choice / a mistake / a plan / an effort / progress / a difference / a point / a suggestion / an offer / a promise / a phone call* |
 | **заставить (make + obj + V)** | *She made me laugh.* — Она заставила меня смеяться. |
 | **сделать (кем-то / каким-то)** | *This makes me happy.* — Это делает меня счастливым. *They made him captain.* — Его сделали капитаном. |
-| **составлять** | *Two and two make four.* — Дважды два — четыре. |
+| **составлять** | *Two and two make four.* — Два плюс два — четыре. |
 | **успеть (make it)** | *We made it!* — Мы успели! Получилось! |
-| **зарабатывать** | *She makes £3,000 a month.* |
+| **зарабатывать** | *She makes £3,000 a month.* — Она зарабатывает 3000 фунтов в месяц. |
 
 ### Make и do {level=B1}
 
@@ -1842,7 +1842,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **брать** | *Take your umbrella.* — Возьми зонт. |
 | **отнести, отвезти** | *I'll take you home.* — Отвезу вас домой. |
 | **требовать времени** | *It takes two hours to get there.* — Дорога туда занимает два часа. *It took me a week.* — Это заняло у меня неделю. |
-| **принимать** | *take a pill / medicine / a bath / a shower / a photo / notes / a break / a rest / a chance / a risk / a decision (US) / part (in) / place / care / advantage / interest / a seat / a look* |
+| **принимать** | *take a pill / medicine / a bath / a shower / a photo / notes / a break / a rest / a chance / a risk / a decision [UK] / part (in) / place / care / advantage / interest / a seat / a look* |
 | **ехать (transport)** | *I take the bus to work.* — Я езжу на работу на автобусе. |
 | **носить размер** | *What size shoes do you take?* — Какой у вас размер обуви? |
 | **терпеть** | *I can't take it any more.* — Я больше не могу это терпеть. |
@@ -1854,7 +1854,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - **put** — класть, ставить: *put the book on the table; put sugar in tea; put on a coat (надеть); put out a fire; put up with; put off (отложить); put forward; put away; put down; put through.* Устойчивые: *put an end to, put pressure on, put the blame on, put it simply, put in writing, put it this way.*
 - **go** — идти, ехать: *go home; go to bed / school / work / church / prison; go by bus; go shopping / swimming / running; go bad (испортиться); go wrong; go mad; go blind; go on; go ahead; go through; go away.* Цвета / состояния: *go red / grey / bald / bankrupt / missing / quiet.*
 - **come** — приходить: *come here; come true; come to a decision; come across (случайно встретить); come back; come up with (придумать); come out; come down with (заболеть); come in handy; come to think of it.*
-- **set** — ставить, устанавливать: *set the table; set an alarm / a record / an example / a goal / a date / a price / free; set off (отправиться, запустить); set up (основать); set out (начать); sunset.* Прошедшая форма *set — set — set*.
+- **set** — ставить, устанавливать: *set the table; set an alarm / a record / an example / a goal / a date / a price / free; set off (отправиться, запустить); set up (основать); set out (отправиться, вознамериться).* Прошедшая форма *set — set — set*.
 
 ### «Стать»: become, get, go, turn, grow, come, fall {level=B1}
 
@@ -1891,12 +1891,12 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 - *~~Make your homework.~~* → *Do your homework.*
 - *~~I did a mistake.~~* → *I made a mistake.*
-- *~~Take a decision.~~* [UK] — допустимо в [US], в [UK] обычно *make a decision* / *take a decision* (оба существуют).
+- «Принять решение» везде — *make a decision*; *take a decision* — [UK], чаще в официальной речи. Калька *~~accept a decision~~* значит «согласиться с решением».
 - *~~It makes me to laugh.~~* → *It makes me laugh.*
-- *~~How do you get home?~~* — *How do you get home?* правильно, но *How do I get to…?* — «как добраться».
+- *How do you get home?* — «Как ты добираешься домой?»; спросить дорогу — *How do I get to…?* — «Как мне добраться до…?»
 - *~~I have a breakfast.~~* → *I have breakfast.*
-- *~~He is cold.~~* — о человеке — «ему холодно» (*He is cold*), но о характере — «холодный» (*He is a cold person*).
-- *~~I have got a cold, I'm feeling bad.~~* → *I've got a cold and I feel bad.*
+- *He is cold* обычно значит «ему холодно»; о характере яснее *He's a cold person.* — Он холодный человек.
+- *I feel bad* — и «мне плохо», и «мне совестно»; о болезни яснее *I don't feel well.* — Я плохо себя чувствую.
 
 ## 19. Похожие глаголы (1): речь, знание, движение {#похожие-глаголы-1}
 
@@ -1911,8 +1911,8 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | Глагол | Значение и модель | Пример и перевод |
 |---|---|---|
 | **say** | произнести, сказать (слова) | *He said "Hello".* — Он сказал «Привет». *She said she was tired.* — Она сказала, что устала. *Say it again.* — Повтори. |
-| **tell** | сообщить (кому-то) | *Tell me the truth.* — Скажи мне правду. *He told me to wait.* — Он велел мне ждать. *Tell a story / a joke / a lie / the time.* |
-| **speak** | говорить (язык, формально) | *Do you speak English?* — Вы говорите по-английски? *He spoke to the manager.* — Он говорил с менеджером. *May I speak to Mr Brown?* |
+| **tell** | сообщить (кому-то) | *Tell me the truth.* — Скажи мне правду. *He told me to wait.* — Он велел мне ждать. *Tell a story / a joke / a lie / the time.* — рассказать историю / анекдот, солгать, сказать который час |
+| **speak** | говорить (язык, формально) | *Do you speak English?* — Вы говорите по-английски? *He spoke to the manager.* — Он говорил с менеджером. *May I speak to Mr Brown?* — Можно поговорить с мистером Брауном? |
 | **talk** | беседовать, разговаривать | *We talked for hours.* — Мы проговорили несколько часов. *What are you talking about?* — О чём вы говорите? *talk to / with someone.* |
 
 **Схема.** *Say* — слова; *tell* — + человек; *speak* — язык, речь, формально; *talk* — разговор, диалог. Не говорят *~~say me~~*, *~~tell to me~~*: *tell me, say to me* (редко).
@@ -1936,7 +1936,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **come** | идти к говорящему / слушающему | *Come here.* — Иди сюда. *I'm coming!* — Иду! *Are you coming to the party?* — Ты придёшь на вечеринку? |
 | **bring** | принести (к говорящему) | *Bring me a coffee.* — Принеси мне кофе. *Bring your passport.* |
 | **take** | отнести (от говорящего) | *Take this to the office.* — Отнеси это в офис. |
-| **fetch** | сходить за, принести [UK] | *Fetch the doctor.* — Позови врача. |
+| **fetch** | сходить за, принести [UK] | *Fetch the doctor.* — Сходи за врачом. |
 | **get** | принести / достать | *Can you get me a pen?* — Можешь достать мне ручку? |
 
 Направление зависит от точки зрения: *Shall I bring wine to your party?* (бытовое, говорящий представляет себя на вечеринке). *I'll come to your house at six.* — Я приду к вам в шесть (на английском движение к собеседнику — *come*, а не *go*).
@@ -1955,11 +1955,11 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Leave, let, allow, permit {level=B1}
 
-- **leave** — уйти, оставить: *I left the house at eight. She left her keys on the table. Leave me alone!* — Оставь меня в покое. *The train leaves at 5.* — Поезд отправляется в 5. *He left for London.* — Он уехал в Лондон. (Не путайте *leave* с *left* — прошедшее время *leave* и «левый».)
-- **let** — позволять, разрешать: *Let me go. Let's go. Let him speak.*
-- **allow** — разрешать (формально): *She allowed us to leave.* — Она разрешила нам уйти. *Smoking is not allowed.*
-- **permit** — разрешать (очень формально, документы): *Photography is not permitted.*
-- **be allowed to** — иметь разрешение: *We aren't allowed to park here.*
+- **leave** — уйти, оставить: *I left the house at eight.* — Я вышел из дома в восемь. *She left her keys on the table.* — Она оставила ключи на столе. *Leave me alone!* — Оставь меня в покое. *The train leaves at 5.* — Поезд отправляется в 5. *He left for London.* — Он уехал в Лондон. (Не путайте *leave* с *left* — прошедшее время *leave* и «левый».)
+- **let** — позволять, разрешать: *Let me go.* — Отпусти меня. *Let's go.* — Пойдём. *Let him speak.* — Пусть он говорит.
+- **allow** — разрешать (формально): *She allowed us to leave.* — Она разрешила нам уйти. *Smoking is not allowed.* — Курить нельзя.
+- **permit** — разрешать (очень формально, документы): *Photography is not permitted.* — Фотосъёмка запрещена.
+- **be allowed to** — иметь разрешение: *We aren't allowed to park here.* — Нам нельзя здесь парковаться.
 
 ### Rise, raise, arise; lie, lay {level=B2}
 
@@ -1968,19 +1968,19 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **rise** | rose | risen | подниматься (сам) | *The sun rises at six.* — Солнце встаёт в шесть. *Prices rose.* — Цены выросли. |
 | **raise** | raised | raised | поднимать (что-то), растить | *She raised her hand.* — Она подняла руку. *They raised three children.* — Они вырастили троих детей. *raise a question / money / prices.* |
 | **arise** | arose | arisen | возникать | *A problem has arisen.* — Возникла проблема. |
-| **lie** | lay | lain | лежать | *The book lies on the table. I lay in bed.* |
-| **lay** | laid | laid | класть, накрывать | *She laid the book on the table. Lay the table.* [UK] — Накрой на стол. |
+| **lie** | lay | lain | лежать | *The book lies on the table.* — Книга лежит на столе. *I lay in bed.* — Я лежал в постели. |
+| **lay** | laid | laid | класть, накрывать | *She laid the book on the table.* — Она положила книгу на стол. *Lay the table.* [UK] — Накрой на стол. |
 | **lie** | lied | lied | лгать | *He lied to me.* — Он мне солгал. |
 
 *Lay* часто путают с *lie*: *~~I'm going to lay down~~* [разг., широко распространено] → *I'm going to lie down.*
 
 ### Wait, expect, await, hope {level=B1}
 
-- **wait (for)** — ждать: *I'm waiting for the bus. Wait a minute!*
-- **expect** — ожидать, предполагать: *I expect he'll come. I'm expecting a call. She's expecting a baby.*
-- **await** — ждать (формально): *We await your reply.*
-- **hope** — надеяться: *I hope so. I hope you're well.*
-- **look forward to** — с нетерпением ждать: *I look forward to meeting you.*
+- **wait (for)** — ждать: *I'm waiting for the bus.* — Я жду автобус. *Wait a minute!* — Подожди минуту!
+- **expect** — ожидать, предполагать: *I expect he'll come.* — Думаю, он придёт. *I'm expecting a call.* — Я жду звонка. *She's expecting a baby.* — Она ждёт ребёнка.
+- **await** — ждать (формально): *We await your reply.* — Ждём вашего ответа.
+- **hope** — надеяться: *I hope so.* — Надеюсь. *I hope you're well.* — Надеюсь, у вас всё хорошо.
+- **look forward to** — с нетерпением ждать: *I look forward to meeting you.* — С нетерпением жду встречи с вами.
 - *Wait* не принимает прямого дополнения без *for*: *~~I wait you~~*.
 
 ### Типичные ошибки
@@ -1988,9 +1988,9 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *~~He said me to go.~~* → *He told me to go.*
 - *~~Speak me.~~* → *Talk to me.* / *Tell me.*
 - *~~I know him since…~~* → *I've known him since…*
-- *~~I will bring it to you~~* допустимо; *I'll take it to you* — тоже допустимо, зависит от точки зрения.
+- «Я тебе это принесу» — *I'll bring it to you* (к собеседнику), а не *~~I'll take it to you~~*; *take* — к третьему месту: *I'll take it to the office.* — Я отнесу это в офис.
 - *~~I borrowed him money.~~* → *I lent him money.* / *I borrowed money from him.*
-- *~~I rent a car~~* — в [UK] чаще *hire a car.*
+- «Взять машину напрокат» — *rent a car* [US] / *hire a car* [UK].
 - *~~She rised her hand.~~* → *raised.*
 
 ## 20. Похожие глаголы (2): восприятие, учёба, предметы {#похожие-глаголы-2}
@@ -2029,7 +2029,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 **Сохранить.** *save water* — экономить воду. *save a life* — спасти жизнь. *save a file* — сохранить файл.
 
-**Нехватка и избыток.** *We’re one chair short.* — не хватает одного стула. *We have one chair too many.* — один стул лишний.
+**Нехватка и избыток.** *We’re one chair short.* — Не хватает одного стула. *We have one chair too many.* — Один стул лишний.
 
 ### See, look, watch, notice, glance, stare {level=A2}
 
@@ -2041,18 +2041,18 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **notice** | заметить | *I noticed a mistake.* — Я заметил ошибку. |
 | **glance (at)** | взглянуть мельком | *She glanced at her watch.* — Она взглянула на часы. |
 | **stare (at)** | пристально смотреть | *Don't stare!* — Не пялься! |
-| **gaze** | задумчиво смотреть | *He gazed at the stars.* |
-| **spot** | заметить, засечь | *I spotted him in the crowd.* |
+| **gaze** | задумчиво смотреть | *He gazed at the stars.* — Он смотрел на звёзды. |
+| **spot** | заметить, засечь | *I spotted him in the crowd.* — Я заметил его в толпе. |
 | **look + adj** | выглядеть | *You look tired.* — Ты выглядишь усталым. |
 | **look like** | быть похожим | *She looks like her mother.* — Она похожа на маму. |
-| **look as if** | выглядит так, будто | *It looks as if it will rain.* |
+| **look as if** | выглядит так, будто | *It looks as if it will rain.* — Похоже, будет дождь. |
 
 ### Hear, listen, sound, overhear {level=B1}
 
-- **hear** — слышать (непроизвольно): *I heard a noise.* *Can you hear me?* — Вы меня слышите?
-- **listen (to)** — слушать (направить внимание): *Listen to me.* *I like listening to music.*
-- **sound** — звучать, казаться: *That sounds great.* — Звучит здорово. *It sounds like a good idea.*
-- **overhear** — случайно услышать: *I overheard their conversation.*
+- **hear** — слышать (непроизвольно): *I heard a noise.* — Я услышал шум. *Can you hear me?* — Вы меня слышите?
+- **listen (to)** — слушать (направить внимание): *Listen to me.* — Послушай меня. *I like listening to music.* — Я люблю слушать музыку.
+- **sound** — звучать, казаться: *That sounds great.* — Звучит здорово. *It sounds like a good idea.* — Похоже, это хорошая идея.
+- **overhear** — случайно услышать: *I overheard their conversation.* — Я случайно услышал их разговор.
 - **hear about / of / from**: *I heard about the accident. I've never heard of him. I heard from her yesterday.* — Получил от неё весточку.
 
 ### Learn, study, teach, know, find out {level=B1}
@@ -2062,49 +2062,49 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **learn** | *I'm learning English.* — Я учу английский (осваиваю). *Learn a poem by heart.* — Выучить стихотворение наизусть. |
 | **study** | *I study law at university.* — Я изучаю право в университете. *She's studying for an exam.* — Она готовится к экзамену. |
 | **teach** | *He teaches maths.* — Он преподаёт математику. *She taught me to drive.* — Она научила меня водить. |
-| **train** | *train for a marathon; train staff* |
+| **train** | *train for a marathon; train staff* — готовиться к марафону; обучать персонал |
 | **revise** [UK] / **review** [US] | *I need to revise for the test.* — Надо повторить к тесту. |
-| **practise** [UK verb] / **practice** [US verb] | *Practise every day.* |
+| **practise** [UK verb] / **practice** [US verb] | *Practise every day.* — Занимайся каждый день. |
 | **know** | *I know French.* — Я знаю французский. |
-| **find out** | *Find out the answer.* |
+| **find out** | *Find out the answer.* — Узнай ответ. |
 
 ### Remember, remind, recall, forget, miss {level=B1}
 
 - **remember** — помнить, вспомнить: *I remember his name. Remember to call me.* ([раздел 14](#инфинитив-герундий))
 - **remind** — напомнить (кому-то): *Remind me to call him.* — Напомни мне позвонить ему. *This reminds me of home.* — Это напоминает мне дом.
-- **recall** — вспомнить (формально): *I can't recall his name.*
+- **recall** — вспомнить (формально): *I can't recall his name.* — Не могу припомнить его имя.
 - **forget** — забыть: *I forgot my keys.* (оставил) *I forgot to lock the door.* *Forget it!* — Забудь!
 - **miss** — пропустить, скучать, промахнуться: *I missed the bus.* — Я опоздал на автобус. *I miss you.* — Я скучаю по тебе. *She missed the target.* — Она промахнулась.
-- **lose** — потерять: *I lost my keys. I lost the game. I lost weight / my temper.*
+- **lose** — потерять: *I lost my keys. I lost the game. I lost weight / my temper.* — Я потерял ключи. Я проиграл игру. Я похудел / вышел из себя.
 - **loose** (прил.) — свободный, неплотный.
 
 ### Win, beat, earn, gain {level=B1}
 
-- **win** — выиграть (игру, приз): *We won the match / the prize.* *win a race.*
-- **beat** — обыграть (противника): *We beat them 3–1.* *Arsenal beat Chelsea.* (не *~~win them~~*)
-- **earn** — зарабатывать: *She earns £3,000 a month.*
-- **gain** — приобретать: *He gained experience.* *gain weight.*
+- **win** — выиграть (игру, приз): *We won the match / the prize.* — Мы выиграли матч / приз. *win a race.*
+- **beat** — обыграть (противника): *We beat them 3–1.* — Мы обыграли их 3:1. *Arsenal beat Chelsea.* (не *~~win them~~*)
+- **earn** — зарабатывать: *She earns £3,000 a month.* — Она зарабатывает 3000 фунтов в месяц.
+- **gain** — приобретать: *He gained experience.* — Он приобрёл опыт. *gain weight.*
 - **get / receive** — получать.
 - **achieve / reach** — достигать.
 
 ### Wear, carry, dress, put on; fit, suit, match {level=B1}
 
-- **wear** — носить на себе, быть одетым: *She's wearing a blue dress.* — На ней синее платье. *He wears glasses.*
-- **carry** — носить в руках / с собой: *I'm carrying a bag.* *Do you carry a phone?*
-- **put on** — надеть (действие): *Put on your coat.*
-- **dress / get dressed** — одеваться: *She got dressed.*
+- **wear** — носить на себе, быть одетым: *She's wearing a blue dress.* — На ней синее платье. *He wears glasses.* — Он носит очки.
+- **carry** — носить в руках / с собой: *I'm carrying a bag.* — Я несу сумку. *Do you carry a phone?* — Ты носишь с собой телефон?
+- **put on** — надеть (действие): *Put on your coat.* — Надень пальто.
+- **dress / get dressed** — одеваться: *She got dressed.* — Она оделась.
 - **wear out** — износить.
 - **fit** — подходить по размеру: *The shoes fit me.* — Туфли мне впору.
 - **suit** — идти (к лицу): *The colour suits you.* — Этот цвет вам идёт. *Tuesday suits me.* — Вторник мне подходит.
-- **match** — сочетаться: *The tie matches your shirt.*
-- **go with** — сочетаться: *Red wine goes with meat.*
-- **become** — идти к лицу (формально, устаревающее): *That hat becomes you.*
+- **match** — сочетаться: *The tie matches your shirt.* — Галстук подходит к твоей рубашке.
+- **go with** — сочетаться: *Red wine goes with meat.* — Красное вино подходит к мясу.
+- **become** — идти к лицу (формально, устаревающее): *That hat becomes you.* — Эта шляпа вам к лицу.
 
 ### Steal, rob, burgle {level=B2}
 
 - **steal** — украсть вещь: *Someone stole my wallet. steal something from someone.*
-- **rob** — ограбить человека / место: *They robbed a bank. He was robbed.* (*rob someone of something*).
-- **burgle / burglarise** — ограбить дом (обычно со взломом): *Our house was burgled.* [UK] / *burglarized* [US].
+- **rob** — ограбить человека / место: *They robbed a bank. He was robbed.* — Они ограбили банк. Его ограбили. (*rob someone of something*).
+- **burgle** [UK] / **burglarize** [US] — ограбить дом (обычно со взломом): *Our house was burgled.* — Наш дом обокрали. [UK] / *burglarized* [US].
 - **mug** — напасть на улице и ограбить.
 - **pickpocket** — карманник.
 
@@ -2114,29 +2114,29 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 |---|---|---|
 | **damage** | вещь | *The storm damaged the roof.* — Шторм повредил крышу. |
 | **harm** | человек, репутация, окружающая среда | *Smoking harms your health.* — Курение вредит здоровью. |
-| **hurt** | человек, чувства; о боли | *I hurt my leg.* — Я ушиб ногу. *My leg hurts.* — Нога болит. *You hurt my feelings.* |
+| **hurt** | человек, чувства; о боли | *I hurt my leg.* — Я ушиб ногу. *My leg hurts.* — Нога болит. *You hurt my feelings.* — Ты меня обидел. |
 | **injure** | человек (травма в происшествии) | *Three people were injured.* — Трое получили травмы. |
 | **wound** | оружие | *He was wounded in the war.* — Его ранили на войне. |
 | **ache** | длительная боль | *My head aches.* — Голова болит. |
 
 ### Bring up, raise, grow, rear, educate {level=B2}
 
-- **bring up** — воспитывать детей: *She was brought up in Paris.*
-- **raise** — растить (детей [US], скот, деньги): *raise children / cattle / funds.*
-- **grow** — расти / выращивать: *Children grow fast. We grow tomatoes.*
+- **bring up** — воспитывать детей: *She was brought up in Paris.* — Она выросла в Париже.
+- **raise** — растить (детей [US], скот, деньги): *raise children / cattle / funds.* — растить детей / разводить скот / собирать средства
+- **grow** — расти / выращивать: *Children grow fast. We grow tomatoes.* — Дети растут быстро. Мы выращиваем помидоры.
 - **educate** — давать образование.
 - **upbringing** — воспитание. *Education* — образование.
 
 ### Pay, spend, cost, waste {level=B1}
 
-- **pay** — платить: *pay the bill / attention / a visit / cash / by card.* *pay for dinner.* 
-- **spend** — тратить / проводить: *I spent £50 on it. I spent two hours reading.*
-- **cost** — стоить: *It costs £10. How much does it cost?*
-- **waste** — тратить впустую: *Don't waste time.*
+- **pay** — платить: *pay the bill / attention / a visit / cash / by card.* — оплатить счёт / обратить внимание / нанести визит / заплатить наличными / картой *pay for dinner.* 
+- **spend** — тратить / проводить: *I spent £50 on it. I spent two hours reading.* — Я потратил на это 50 фунтов. Я два часа читал.
+- **cost** — стоить: *It costs £10. How much does it cost?* — Это стоит 10 фунтов. Сколько это стоит?
+- **waste** — тратить впустую: *Don't waste time.* — Не теряй время.
 
 ### Lose, miss, get lost {level=B1}
 
-*I lost my way* = *I got lost*. *I missed my train.* *She misses her family.* — Она скучает по семье. *I'll miss you.* — Буду скучать по тебе. *Mind the gap!* — не *miss*.
+*I lost my way* = *I got lost*. *I missed my train.* *She misses her family.* — Она скучает по семье. *I'll miss you.* — Буду скучать по тебе.
 
 ### Типичные ошибки
 
@@ -2147,8 +2147,8 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *~~I learn at university.~~* → *I study at university.*
 - *~~He teached me.~~* → *He taught me.*
 - *~~Arsenal won Chelsea.~~* → *Arsenal beat Chelsea.*
-- *~~She wore a hat on her head~~* допустимо, но избыточно.
-- *~~My leg is hurting me~~* допустимо; *My leg hurts* — стандартно.
+- *She wore a hat on her head* — не ошибка, но *on her head* лишнее: *She wore a hat.*
+- «У меня болит нога» обычно *My leg hurts*; *My leg is hurting* подчёркивает, что болит прямо сейчас.
 - *~~I lost the train.~~* → *I missed the train.*
 
 # Часть 2. Фразовые глаголы {.part}
@@ -2169,8 +2169,8 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Переходные и непереходные {level=B1}
 
-- **Непереходные** (без дополнения): *The plane took off. He woke up. They broke down. Sit down. Come in. She gave up.*
-- **Переходные** (с дополнением): *Turn off the light. Fill in the form. Pick up the phone. Put out the fire.*
+- **Непереходные** (без дополнения): *The plane took off. He woke up. They broke down. Sit down. Come in. She gave up.* — Самолёт взлетел. Он проснулся. Они не выдержали и расплакались. Садись. Входи. Она сдалась.
+- **Переходные** (с дополнением): *Turn off the light. Fill in the form. Pick up the phone. Put out the fire.* — Выключи свет. Заполните форму. Возьми трубку. Потушите огонь.
 - Многие глаголы бывают и такими, и такими, с разным смыслом: *The car broke down* (сломалась) / *break down the door* (выломать дверь).
 
 ### Отделяемые и неотделяемые {level=B1}
@@ -2185,11 +2185,11 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 **Неотделяемые** (*inseparable*): дополнение всегда после частицы, глагол и частица не разделяются. Это глаголы вроде *look after, get over, run into, come across, go through, take after, deal with, cope with*: *She takes after her mother.* — Она похожа на мать. *I ran into an old friend.* — Я случайно встретил старого друга. *I'll look after the kids.* — Присмотрю за детьми. Местоимение идёт после частицы: *look after **them***.
 
-Если глагол не отделяется, это обычно отмечается в словаре. Ориентир: **непереходные** глаголы с предложной частицей и **фразово-предложные** (три слова) почти всегда неотделяемы: *put up with it, look forward to it, run out of it.*
+Если глагол не отделяется, это обычно отмечается в словаре. Ориентир: **предложные** глаголы (*look after, get over*) и **фразово-предложные** (три слова) почти всегда неотделяемы: *put up with it, look forward to it, run out of it.*
 
 ### Ударение и произношение {level=B1}
 
-В фразовом глаголе ударение падает на частицу: *turn ÓFF, give ÚP, take ÓFF*. В предложном глаголе ударение на глагол: *LÓOK at it*. Это помогает слышать различие в быстрой речи: *I'll look up the word* (ударение на *up*). Сравните: *a run-down* и *to run dówn*; существительные и прилагательные на основе фразовых глаголов имеют ударение на первом слоге: *a BREAKdown, a TAKEaway, a CHECKout, a WARMup.* — *to break DOWN, to take aWAY*.
+В фразовом глаголе ударение падает на частицу: *turn ÓFF, give ÚP, take ÓFF*. В предложном глаголе ударение на глагол: *LÓOK at it*. Это помогает слышать различие в быстрой речи: *I'll look up the word* (ударение на *up*). Существительные и прилагательные на основе фразовых глаголов имеют ударение на первом слоге: *a BREAKdown, a TAKEaway, a CHECKout, a WARMup.* — *to break DOWN, to take aWAY*.
 
 ### Как угадать значение по частице {level=B1}
 
@@ -2217,7 +2217,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Регистр и стиль {level=B2}
 
-В нейтральной и разговорной речи фразовые глаголы доминируют; в формальной их часто заменяют односложным латинским глаголом:
+В нейтральной и разговорной речи фразовые глаголы доминируют; в формальной их часто заменяют одним глаголом латинского происхождения:
 
 | Фразовый (разговорный) | Формальный | Перевод |
 |---|---|---|
@@ -2248,7 +2248,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 |---|---|---|
 | *ring up* | *call up* / *phone* | позвонить |
 | *hand in* (сдать) | *turn in* | сдать работу |
-| *wash up* (мыть посуду) | *wash up* (умыться; в [US] и мыть посуду) | значение зависит от региона |
+| *wash up* (мыть посуду) | *wash up* (умыться, помыть руки) | значение зависит от региона; «мыть посуду» в [US] — *do the dishes* |
 | *sort out* | *figure out* | разобраться |
 | *fill in* (форму) | *fill out* (форму) | заполнить |
 | *queue up* | *line up / stand in line* | стоять в очереди |
@@ -2281,31 +2281,31 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **pick up** | поднять; забрать; научиться; подхватить; улучшиться | *Pick up your toys.* — Подбери игрушки. *I'll pick you up at six.* — Заеду за тобой в шесть. *I picked up some Italian.* — Я нахватался итальянского. |
 | **give up** | сдаться, бросить | *Don't give up!* — Не сдавайся! *I gave up smoking.* — Я бросил курить. |
 | **look up** | найти в справочнике / улучшаться | *Look it up in the dictionary.* — Посмотри в словаре. *Things are looking up.* — Дела налаживаются. |
-| **set up** | основать, установить | *They set up a company.* — Они основали компанию. *Set up the equipment.* |
-| **make up** | придумать; помириться; составлять | *He made up an excuse.* — Он придумал отговорку. *They made up.* — Они помирились. *Women make up 60% of the staff.* |
-| **take up** | заняться, занять | *She took up golf.* — Она занялась гольфом. *It takes up too much space.* |
+| **set up** | основать, установить | *They set up a company.* — Они основали компанию. *Set up the equipment.* — Установи оборудование. |
+| **make up** | придумать; помириться; составлять | *He made up an excuse.* — Он придумал отговорку. *They made up.* — Они помирились. *Women make up 60% of the staff.* — Женщины составляют 60 % персонала. |
+| **take up** | заняться, занять | *She took up golf.* — Она занялась гольфом. *It takes up too much space.* — Это занимает слишком много места. |
 | **bring up** | воспитать, затронуть | *He was brought up by his aunt.* — Его воспитала тётя. *Don't bring it up.* — Не поднимай эту тему. |
 | **end up** | оказаться, закончить | *We ended up in Paris.* — Мы оказались в Париже. |
 | **grow up** | вырасти | *When I grow up, I'll be a pilot.* — Когда вырасту, стану лётчиком. |
 | **show up** | появиться | *He didn't show up.* — Он не появился. |
-| **turn up** | появиться; увеличить громкость | *She turned up late.* — Она явилась поздно. *Turn up the volume.* |
+| **turn up** | появиться; увеличить громкость | *She turned up late.* — Она явилась поздно. *Turn up the volume.* — Сделай погромче. |
 | **wake up** | проснуться | *Wake up!* — Проснись! |
 | **get up** | встать | *I get up at seven.* — Я встаю в семь. |
 | **cheer up** | взбодриться | *Cheer up!* — Выше нос! |
 | **use up** | израсходовать | *We've used up all the milk.* — Мы израсходовали всё молоко. |
 | **catch up (with)** | догнать | *I'll catch up with you.* — Я тебя догоню. |
-| **keep up (with)** | не отставать | *Keep up the good work.* — Так держать. |
+| **keep up (with)** | не отставать | *I can't keep up with you.* — Я за тобой не успеваю. |
 | **come up with** | придумать | *She came up with a plan.* — Она придумала план. |
-| **speed up / slow down** | ускорить / замедлить | *Speed up!* |
+| **speed up / slow down** | ускорить / замедлить | *Speed up!* — Быстрее! |
 | **break up** | расстаться; распасться | *They broke up last year.* — Они расстались в прошлом году. |
 | **back up** | подтвердить; сделать копию | *Back up your files.* — Сделай резервную копию. |
 | **sum up** | подвести итог | *To sum up, …* — Подводя итог… |
 | **let (sb) down** | подвести | *Don't let me down.* — Не подведи меня. |
 | **mess up** | испортить | *I messed it up.* — Я всё испортил. |
-| **tidy up** | прибраться | *Tidy up your room.* |
+| **tidy up** | прибраться | *Tidy up your room.* — Приберись в комнате. |
 | **fill up** | заполнить | *Fill it up.* — Полный бак, пожалуйста. |
-| **dress up** | нарядиться | *They dressed up as pirates.* |
-| **sign up (for)** | записаться | *I signed up for a course.* |
+| **dress up** | нарядиться | *They dressed up as pirates.* — Они нарядились пиратами. |
+| **sign up (for)** | записаться | *I signed up for a course.* — Я записался на курс. |
 
 ### DOWN {level=B2}
 
@@ -2321,73 +2321,73 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **let down** | подвести; спустить | *He let me down.* — Он меня подвёл. |
 | **cut down (on)** | сократить | *I'm cutting down on sugar.* — Я сокращаю сахар. |
 | **put down** | положить; унизить; записать | *Put it down.* — Положи это. *Don't put yourself down.* — Не принижай себя. |
-| **take down** | снять; записать | *Take down the picture.* |
+| **take down** | снять; записать | *Take down the picture.* — Сними картину. |
 | **look down on** | смотреть свысока | *He looks down on his neighbours.* — Он смотрит на соседей свысока. |
-| **settle down** | осесть, успокоиться | *They settled down in Leeds.* |
+| **settle down** | осесть, успокоиться | *They settled down in Leeds.* — Они осели в Лидсе. |
 | **step down** | уйти с поста | *The CEO stepped down.* — Директор ушёл в отставку. |
 | **back down** | отступить | *He refused to back down.* — Он отказался отступать. |
 | **hold down** | удержать | *hold down a job* — удержаться на работе |
 | **run down** | сбить; истощить | *He was run down by a car.* — Его сбила машина. *I feel run down.* — Я вымотан. |
-| **track down** | разыскать | *We tracked him down.* |
-| **water down** | разбавить; ослабить | *The proposal was watered down.* |
+| **track down** | разыскать | *We tracked him down.* — Мы его разыскали. |
+| **water down** | разбавить; ослабить | *The proposal was watered down.* — Предложение смягчили. |
 | **go down** | снижаться; зайти (солнце) | *Prices went down.* — Цены снизились. |
 | **come down with** | заболеть | *I came down with flu.* — Я заболел гриппом. |
-| **narrow down** | сузить | *Narrow it down to three options.* |
+| **narrow down** | сузить | *Narrow it down to three options.* — Сузь выбор до трёх вариантов. |
 
 ### OUT {level=B2}
 
 | Глагол | Значение | Пример и перевод |
 |---|---|---|
-| **find out** | выяснить | *Find out the time.* — Выясни время. |
-| **work out** | решить; тренироваться; получиться | *I worked out the answer.* — Я решил задачу. *He works out daily.* — Он тренируется ежедневно. *It worked out well.* — Всё получилось хорошо. |
+| **find out** | выяснить | *Find out when it starts.* — Узнай, когда начало. |
+| **work out** | решить; тренироваться; получиться | *I worked out the answer.* — Я нашёл ответ. *He works out daily.* — Он тренируется ежедневно. *It worked out well.* — Всё получилось хорошо. |
 | **carry out** | выполнить | *They carried out the plan.* — Они выполнили план. |
 | **point out** | указать | *She pointed out a mistake.* — Она указала на ошибку. |
 | **run out (of)** | закончиться | *We've run out of sugar.* — У нас кончился сахар. *Time is running out.* — Время истекает. |
 | **sort out** | разобраться, упорядочить | *I'll sort it out.* — Я это улажу. |
 | **figure out** | сообразить | *I can't figure it out.* — Не могу понять. |
-| **hand out** | раздать | *The teacher handed out the papers.* |
-| **try out** | опробовать | *I'm trying out a new recipe.* |
+| **hand out** | раздать | *The teacher handed out the papers.* — Учитель раздал листы. |
+| **try out** | опробовать | *I'm trying out a new recipe.* — Я пробую новый рецепт. |
 | **check out** | проверить; выписаться | *Check out this video!* — Зацени это видео! *We checked out of the hotel.* — Мы выписались из отеля. |
-| **eat out** | ужинать в ресторане | *We eat out on Fridays.* |
-| **fall out (with)** | поссориться | *They fell out with each other.* |
+| **eat out** | ужинать в ресторане | *We eat out on Fridays.* — По пятницам мы ужинаем в ресторане. |
+| **fall out (with)** | поссориться | *They fell out with each other.* — Они поссорились. |
 | **go out** | выйти, гулять; погаснуть | *The lights went out.* — Свет погас. *go out with* — встречаться |
 | **come out** | выйти (в свет); выясниться | *The book comes out in May.* — Книга выходит в мае. *The truth came out.* — Правда вышла наружу. |
 | **give out** | раздать; закончиться | *My strength gave out.* — Силы кончились. |
 | **make out** | разглядеть, понять | *I can't make out his handwriting.* — Не могу разобрать почерк. |
-| **take out** | вынуть; пригласить | *He took her out to dinner.* — Он пригласил её на ужин. *take out a loan* |
-| **drop out (of)** | бросить (учёбу) | *She dropped out of college.* |
-| **pass out** | потерять сознание | *He passed out.* |
-| **stand out** | выделяться | *Her work stands out.* |
+| **take out** | вынуть; пригласить | *He took her out to dinner.* — Он пригласил её на ужин. *take out a loan* — взять кредит |
+| **drop out (of)** | бросить (учёбу) | *She dropped out of college.* — Она бросила колледж. |
+| **pass out** | потерять сознание | *He passed out.* — Он потерял сознание. |
+| **stand out** | выделяться | *Her work stands out.* — Её работа выделяется. |
 | **turn out** | оказаться | *It turned out to be a mistake.* — Оказалось, что это ошибка. |
 | **sell out** | распродать | *Tickets sold out.* — Билеты распроданы. |
-| **burn out** | выгореть | *She burned out at work.* |
-| **speak out** | высказаться | *Speak out against injustice.* |
+| **burn out** | выгореть | *She burned out at work.* — Она выгорела на работе. |
+| **speak out** | высказаться | *Speak out against injustice.* — Выступайте против несправедливости. |
 | **look out** | остерегаться | *Look out!* — Осторожно! |
-| **back out (of)** | отказаться | *He backed out of the deal.* |
+| **back out (of)** | отказаться | *He backed out of the deal.* — Он отказался от сделки. |
 
 ### OFF {level=B2}
 
 | Глагол | Значение | Пример и перевод |
 |---|---|---|
-| **take off** | взлететь; снять | *The plane took off.* — Самолёт взлетел. *Take off your shoes.* — Сними обувь. *He took off the day.* — Он взял выходной. |
+| **take off** | взлететь; снять | *The plane took off.* — Самолёт взлетел. *Take off your shoes.* — Сними обувь. *He took the day off.* — Он взял выходной. |
 | **turn off** | выключить | *Turn off the TV.* — Выключи телевизор. |
 | **put off** | отложить; отпугнуть | *They put off the meeting.* — Они отложили собрание. *The smell put me off.* — Запах меня отвратил. |
-| **set off** | отправиться; запустить | *We set off at dawn.* — Мы отправились на рассвете. *The smoke set off the alarm.* |
+| **set off** | отправиться; запустить | *We set off at dawn.* — Мы отправились на рассвете. *The smoke set off the alarm.* — Из-за дыма сработала сигнализация. |
 | **call off** | отменить | *The match was called off.* — Матч отменили. |
-| **see off** | проводить | *I saw him off at the station.* |
+| **see off** | проводить | *I saw him off at the station.* — Я проводил его на вокзале. |
 | **show off** | хвастаться | *Stop showing off!* — Хватит выпендриваться! |
 | **go off** | сработать; испортиться; уйти | *The alarm went off.* — Сработала сигнализация. *The milk has gone off.* — Молоко скисло. |
-| **kick off** | начать | *The meeting kicks off at ten.* |
-| **lay off** | уволить | *The company laid off 200 workers.* |
+| **kick off** | начать | *The meeting kicks off at ten.* — Собрание начинается в десять. |
+| **lay off** | уволить | *The company laid off 200 workers.* — Компания сократила 200 работников. |
 | **pay off** | окупиться; выплатить | *The effort paid off.* — Усилия окупились. |
-| **tell off** | отругать | *The teacher told him off.* |
-| **fall off** | упасть, снизиться | *Sales fell off.* |
-| **get off** | выйти (из транспорта); отделаться | *Get off the bus.* *He got off lightly.* — Он легко отделался. |
-| **drop off** | подвезти; задремать | *Drop me off here.* — Высадите меня здесь. *I dropped off during the film.* |
+| **tell off** | отругать | *The teacher told him off.* — Учитель его отругал. |
+| **fall off** | упасть, снизиться | *Sales fell off.* — Продажи упали. |
+| **get off** | выйти (из транспорта); отделаться | *Get off the bus.* — Выйди из автобуса. *He got off lightly.* — Он легко отделался. |
+| **drop off** | подвезти; задремать | *Drop me off here.* — Высадите меня здесь. *I dropped off during the film.* — Я задремал во время фильма. |
 | **cut off** | отрезать, отключить | *We were cut off.* — Нас разъединили. |
-| **write off** | списать | *The car was written off.* — Машина списана. |
+| **write off** | списать | *The car was written off.* — Машину списали. |
 | **rip off** [разг.] | обмануть | *We were ripped off.* — Нас обобрали. |
-| **brush off** | отмахнуться | *She brushed off the question.* |
+| **brush off** | отмахнуться | *She brushed off the question.* — Она отмахнулась от вопроса. |
 | **be off** | уйти; отменено | *I'm off.* — Я пошёл. *The party is off.* — Вечеринка отменена. |
 
 ### Один глагол — разные частицы: TURN {level=B2}
@@ -2411,7 +2411,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *~~Give it up me.~~* → *Give it to me.* (*give up* ≠ *give*)
 - *~~The plane took away.~~* → *took off.*
 - Не путайте *turn off* и *switch off*: синонимы; *shut off* — прекратить подачу.
-- *~~I went out the cinema.~~* → *I went out to the cinema.* / *I left the cinema.*
+- *~~I went out the cinema.~~* → *I went out of the cinema.* / *I left the cinema.* — Я вышел из кинотеатра.
 
 ## 23. Частицы *in*, *on*, *over*, *away*, *back*, *through*, *around* {#фразовые-2}
 
@@ -2425,16 +2425,16 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 |---|---|---|
 | **fill in** | заполнить; заменить | *Fill in the form.* — Заполните форму. *I'm filling in for Ann.* — Я подменяю Анну. |
 | **give in** | уступить | *He gave in at last.* — Он наконец сдался. |
-| **hand in** | сдать | *Hand in your essays on Friday.* |
+| **hand in** | сдать | *Hand in your essays on Friday.* — Сдайте сочинения в пятницу. |
 | **check in** | зарегистрироваться | *We checked in at noon.* — Мы зарегистрировались в полдень. |
 | **drop in** | зайти | *Drop in whenever you like.* — Заходи когда хочешь. |
-| **join in** | присоединиться | *Come on, join in!* |
+| **join in** | присоединиться | *Come on, join in!* — Давай, присоединяйся! |
 | **break in** | вломиться | *Thieves broke in.* — Воры вломились. |
 | **take in** | усвоить; обмануть | *I couldn't take it in.* — Я не мог это осознать. *He was taken in by the scam.* — Его провели мошенники. |
-| **bring in** | ввести, привлечь | *bring in a new law* |
-| **move in** | въехать | *We moved in last week.* |
+| **bring in** | ввести, привлечь | *bring in a new law* — ввести новый закон |
+| **move in** | въехать | *We moved in last week.* — Мы въехали на прошлой неделе. |
 | **pitch in** | помочь | *Everyone pitched in.* — Все помогли. |
-| **sleep in** | поспать подольше | *I slept in on Sunday.* |
+| **sleep in** | поспать подольше | *I slept in on Sunday.* — В воскресенье я спал допоздна. |
 | **call in** | вызвать, зайти | *call in sick* — позвонить, что болен |
 
 ### ON {level=B2}
@@ -2443,19 +2443,19 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 |---|---|---|
 | **go on** | продолжать; происходить | *Go on!* — Продолжай! *What's going on?* — Что происходит? |
 | **carry on** | продолжать | *Carry on working.* — Продолжайте работать. |
-| **keep on** | продолжать | *She kept on talking.* |
-| **turn on** | включить | *Turn on the light.* |
-| **put on** | надеть; включить; поставить | *Put on your coat.* *They put on a play.* — Они поставили пьесу. *I put on weight.* — Я поправился. |
-| **try on** | примерить | *Try on this jacket.* |
-| **get on (with)** | ладить; садиться в транспорт | *I get on well with him.* — Я с ним хорошо лажу. *Get on the bus.* |
+| **keep on** | продолжать | *She kept on talking.* — Она продолжала говорить. |
+| **turn on** | включить | *Turn on the light.* — Включи свет. |
+| **put on** | надеть; включить; поставить | *Put on your coat.* — Надень пальто. *They put on a play.* — Они поставили пьесу. *I put on weight.* — Я поправился. |
+| **try on** | примерить | *Try on this jacket.* — Примерь этот пиджак. |
+| **get on (with)** | ладить; садиться в транспорт | *I get on well with him.* — Я с ним хорошо лажу. *Get on the bus.* — Садись в автобус. |
 | **hold on** | подождать | *Hold on a minute.* — Подожди минуту. |
 | **move on** | идти дальше | *Let's move on.* — Давайте двигаться дальше. |
 | **come on** | давай, пошли; начаться | *Come on!* — Ну давай! |
-| **take on** | взять на себя; нанять | *She took on extra work.* |
-| **pass on** | передать | *Please pass on my regards.* |
+| **take on** | взять на себя; нанять | *She took on extra work.* — Она взяла дополнительную работу. |
+| **pass on** | передать | *Please pass on my regards.* — Передайте, пожалуйста, привет от меня. |
 | **catch on** | понять; стать популярным | *The idea caught on.* — Идея прижилась. |
-| **depend on** | зависеть | *It depends on you.* |
-| **rely on** | полагаться | *You can rely on me.* |
+| **depend on** | зависеть | *It depends on you.* — Это зависит от тебя. |
+| **rely on** | полагаться | *You can rely on me.* — Ты можешь на меня положиться. |
 | **be on** | идти (о фильме); быть включённым | *What's on tonight?* — Что идёт сегодня? |
 
 ### OVER {level=B2}
@@ -2466,13 +2466,13 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **go over** | проверить, повторить | *Let's go over the plan.* — Давайте повторим план. |
 | **hand over** | передать | *Hand over the keys.* — Отдай ключи. |
 | **get over** | оправиться | *She got over the flu.* — Она оправилась после гриппа. |
-| **turn over** | перевернуть | *Turn the page over.* |
-| **look over** | просмотреть | *Look over the contract.* |
-| **take over** | взять на себя / управление | *He took over the company.* |
+| **turn over** | перевернуть | *Turn the page over.* — Переверни страницу. |
+| **look over** | просмотреть | *Look over the contract.* — Просмотри договор. |
+| **take over** | взять на себя / управление | *He took over the company.* — Он возглавил компанию. |
 | **pull over** | съехать к обочине | *Pull over here.* — Остановитесь здесь. |
-| **fall over** | упасть | *He fell over.* |
-| **come over** | зайти в гости | *Come over tonight.* |
-| **knock over** | опрокинуть | *I knocked the glass over.* |
+| **fall over** | упасть | *He fell over.* — Он упал. |
+| **come over** | зайти в гости | *Come over tonight.* — Заходи сегодня вечером. |
+| **knock over** | опрокинуть | *I knocked the glass over.* — Я опрокинул стакан. |
 
 ### AWAY {level=B2}
 
@@ -2480,14 +2480,14 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 |---|---|---|
 | **run away** | убежать | *He ran away from home.* — Он сбежал из дома. |
 | **throw away** | выбросить | *Throw it away.* — Выбрось это. |
-| **put away** | убрать | *Put your toys away.* |
-| **give away** | отдать; выдать | *She gave away her old clothes.* *He gave away the secret.* — Он выдал секрет. |
+| **put away** | убрать | *Put your toys away.* — Убери игрушки. |
+| **give away** | отдать; выдать | *She gave away her old clothes.* — Она раздала старую одежду. *He gave away the secret.* — Он выдал секрет. |
 | **get away** | сбежать, уехать | *We're getting away for the weekend.* — Мы уезжаем на выходные. |
-| **take away** | унести; убрать; [UK] еда навынос | *Pizza to take away.* |
+| **take away** | унести; убрать; [UK] еда навынос | *Pizza to take away.* — Пицца навынос. |
 | **go away** | уйти | *Go away!* — Уходи! |
-| **keep away (from)** | держаться подальше | *Keep away from the fire.* |
+| **keep away (from)** | держаться подальше | *Keep away from the fire.* — Держись подальше от огня. |
 | **pass away** | скончаться | *He passed away.* — Он скончался (эвфемизм). |
-| **do away with** | отменить | *do away with the tax* |
+| **do away with** | отменить | *do away with the tax* — отменить налог |
 | **get away with** | уйти от наказания | *He got away with it.* — Ему это сошло с рук. |
 
 ### BACK {level=B2}
@@ -2497,56 +2497,56 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **come back** | вернуться | *Come back soon.* — Возвращайся скорее. |
 | **give back** | вернуть | *Give it back!* — Верни! |
 | **call back** | перезвонить | *I'll call you back.* — Перезвоню. |
-| **pay back** | вернуть долг | *I'll pay you back on Friday.* |
-| **go back** | вернуться | *go back home* |
-| **bring back** | вернуть; напомнить | *The song brings back memories.* |
-| **look back** | оглянуться | *Looking back, I was wrong.* |
-| **get back** | вернуться | *When did you get back?* |
-| **cut back (on)** | сократить | *cut back on expenses* |
-| **hold back** | сдерживать | *She held back her tears.* |
+| **pay back** | вернуть долг | *I'll pay you back on Friday.* — Верну тебе деньги в пятницу. |
+| **go back** | вернуться | *go back home* — вернуться домой |
+| **bring back** | вернуть; напомнить | *The song brings back memories.* — Эта песня навевает воспоминания. |
+| **look back** | оглянуться | *Looking back, I was wrong.* — Оглядываясь назад, я был неправ. |
+| **get back** | вернуться | *When did you get back?* — Когда ты вернулся? |
+| **cut back (on)** | сократить | *cut back on expenses* — сократить расходы |
+| **hold back** | сдерживать | *She held back her tears.* — Она сдержала слёзы. |
 | **be back** | быть обратно | *I'll be right back.* — Я скоро вернусь. |
 
 ### THROUGH, AROUND, ABOUT {level=B2}
 
 | Глагол | Значение | Пример и перевод |
 |---|---|---|
-| **go through** | пережить; просмотреть | *She went through a lot.* — Ей многое пришлось пережить. *Go through the report.* |
+| **go through** | пережить; просмотреть | *She went through a lot.* — Ей многое пришлось пережить. *Go through the report.* — Просмотри отчёт. |
 | **get through** | дозвониться; справиться | *I couldn't get through.* — Я не дозвонился. |
 | **see through** | видеть насквозь | *I see through you.* — Я тебя насквозь вижу. |
-| **look through** | просмотреть | *Look through your notes.* |
+| **look through** | просмотреть | *Look through your notes.* — Просмотри свои записи. |
 | **look around** | осмотреться | *Just looking around, thanks.* — Просто осматриваюсь, спасибо. |
-| **show around** | показать (место) | *She showed us around.* |
-| **hang around** | болтаться | *They hang around the mall.* |
-| **mess around** | дурачиться; тратить время | *Stop messing around!* |
-| **get around** | передвигаться; обходить | *How do you get around the city?* |
-| **bring about** | вызвать | *The change was brought about by…* |
+| **show around** | показать (место) | *She showed us around.* — Она нам всё показала. |
+| **hang around** | болтаться | *They hang around the mall.* — Они болтаются в торговом центре. |
+| **mess around** | дурачиться; тратить время | *Stop messing around!* — Хватит дурачиться! |
+| **get around** | передвигаться; обходить | *How do you get around the city?* — Как вы передвигаетесь по городу? |
+| **bring about** | вызвать | *The change was brought about by…* — Перемену вызвало… |
 
 ### Фразово-предложные (три слова) {level=B2}
 
 | Сочетание | Значение | Пример и перевод |
 |---|---|---|
-| **look forward to** | ждать с нетерпением | *I look forward to seeing you.* |
-| **get along with** | ладить с | *I get along with my boss.* |
-| **come up with** | придумать | *She came up with a solution.* |
-| **put up with** | мириться с | *I can't put up with the noise.* |
-| **run out of** | исчерпать | *We've run out of time.* |
-| **catch up with** | догнать | *I'm catching up with work.* |
-| **look up to** | уважать | *She looks up to her teacher.* |
-| **face up to** | признать, смело взглянуть | *face up to the facts* |
+| **look forward to** | ждать с нетерпением | *I look forward to seeing you.* — Жду встречи с вами. |
+| **get along with** | ладить с | *I get along with my boss.* — Я лажу с начальником. |
+| **come up with** | придумать | *She came up with a solution.* — Она придумала решение. |
+| **put up with** | мириться с | *I can't put up with the noise.* — Не могу мириться с шумом. |
+| **run out of** | исчерпать | *We've run out of time.* — У нас кончилось время. |
+| **catch up with** | догнать | *I'm catching up with work.* — Я навёрстываю работу. |
+| **look up to** | уважать | *She looks up to her teacher.* — Она уважает своего учителя. |
+| **face up to** | признать, смело взглянуть | *face up to the facts* — взглянуть правде в глаза |
 | **get round to** | добраться до | *I haven't got round to it.* — Руки не дошли. |
-| **make up for** | компенсировать | *I'll make up for it.* |
-| **stand up for** | защищать | *stand up for yourself* |
-| **go in for** | увлекаться; участвовать | *She goes in for tennis.* |
-| **do without** | обойтись без | *I can't do without coffee.* |
-| **live up to** | оправдать (ожидания) | *live up to expectations* |
+| **make up for** | компенсировать | *I'll make up for it.* — Я это компенсирую. |
+| **stand up for** | защищать | *stand up for yourself* — постоять за себя |
+| **go in for** | увлекаться; участвовать | *She goes in for tennis.* — Она увлекается теннисом. |
+| **do without** | обойтись без | *I can't do without coffee.* — Не могу обойтись без кофе. |
+| **live up to** | оправдать (ожидания) | *live up to expectations* — оправдать ожидания |
 
 ### Типичные ошибки
 
 - *~~I'm looking forward to meet you.~~* → *…to meeting you.* ([раздел 14](#инфинитив-герундий))
 - *~~I get along him.~~* → *I get along with him.*
-- *~~Put it away of the table.~~* → *Put it away from the table.* / *Take it off the table.*
+- *~~Put it away of the table.~~* → *Take it off the table.* — Убери это со стола.
 - *~~I came back to home.~~* → *I came back home.* (*home* — наречие).
-- *~~Hold on a second~~* и *hold up* (задержать): *I was held up by traffic.*
+- Не путайте *hold on* (подождать) и *hold up* (задержать): *I was held up by traffic.* — Я задержался из-за пробок.
 
 ## 24. Фразовые глаголы по темам и распространённые ловушки {#фразовые-3}
 
@@ -2558,51 +2558,51 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 |---|---|---|
 | **get on / along (with)** | ладить | *We get on well.* — Мы хорошо ладим. |
 | **fall out (with)** | поссориться | *They fell out over money.* — Они поссорились из-за денег. |
-| **make up (with)** | помириться | *Have you made up yet?* |
-| **break up (with)** | расстаться | *She broke up with him.* |
-| **go out with** | встречаться | *He's going out with Kate.* |
-| **ask out** | пригласить на свидание | *He asked her out.* |
-| **take after** | быть похожим (на родителя) | *She takes after her father.* |
-| **open up** | открыться | *He finally opened up.* |
+| **make up (with)** | помириться | *Have you made up yet?* — Вы уже помирились? |
+| **break up (with)** | расстаться | *She broke up with him.* — Она с ним рассталась. |
+| **go out with** | встречаться | *He's going out with Kate.* — Он встречается с Кейт. |
+| **ask out** | пригласить на свидание | *He asked her out.* — Он пригласил её на свидание. |
+| **take after** | быть похожим (на родителя) | *She takes after her father.* — Она пошла в отца. |
+| **open up** | открыться | *He finally opened up.* — Он наконец открылся. |
 
 ### Работа и учёба {level=B2}
 
 | Сочетание | Значение | Пример и перевод |
 |---|---|---|
-| **apply for** | подавать заявку | *apply for a job* |
+| **apply for** | подавать заявку | *apply for a job* — подать заявку на работу |
 | **hand in** | сдать | *hand in your notice* — подать заявление об уходе |
-| **catch up** | наверстать | *catch up on sleep* |
-| **brush up (on)** | освежить знания | *brush up on your French* |
-| **look into** | изучить | *We'll look into the problem.* |
-| **carry out** | провести | *carry out research* |
-| **wrap up** | завершить | *Let's wrap up the meeting.* |
+| **catch up** | наверстать | *catch up on sleep* — отоспаться |
+| **brush up (on)** | освежить знания | *brush up on your French* — освежить французский |
+| **look into** | изучить | *We'll look into the problem.* — Мы изучим эту проблему. |
+| **carry out** | провести | *carry out research* — провести исследование |
+| **wrap up** | завершить | *Let's wrap up the meeting.* — Давайте закругляться. |
 
 ### Путешествия и транспорт {level=B2}
 
 | Сочетание | Значение | Пример и перевод |
 |---|---|---|
-| **set off / set out** | отправиться | *We set off at six.* |
-| **get on / off** | сесть / сойти | *get on the bus; get off the train* |
-| **get in / out** | сесть / выйти (из машины) | *get in the car; get out of the taxi* |
+| **set off / set out** | отправиться | *We set off at six.* — Мы выехали в шесть. |
+| **get on / off** | сесть / сойти | *get on the bus; get off the train* — сесть в автобус; сойти с поезда |
+| **get in / out** | сесть / выйти (из машины) | *get in the car; get out of the taxi* — сесть в машину; выйти из такси |
 
 ### Эмоции {level=B2}
 
 | Сочетание | Значение | Пример и перевод |
 |---|---|---|
-| **cut up** [UK] | расстроенный | *She was very cut up about it.* |
-| **burst out** | разразиться (смехом) | *She burst out laughing.* |
-| **fall for** | влюбиться; поддаться на обман | *He fell for her.* *I fell for the trick.* |
+| **cut up** [UK] | расстроенный | *She was very cut up about it.* — Она очень из-за этого расстроилась. |
+| **burst out** | разразиться (смехом) | *She burst out laughing.* — Она расхохоталась. |
+| **fall for** | влюбиться; поддаться на обман | *He fell for her.* — Он в неё влюбился. *I fell for the trick.* — Я попался на эту уловку. |
 
 ### Деньги {level=B2}
 
 | Сочетание | Значение | Пример и перевод |
 |---|---|---|
-| **pay off** | выплатить; окупиться | *pay off the loan* |
-| **save up** | копить | *save up for a car* |
-| **splash out** [UK] | потратиться | *We splashed out on a holiday.* |
-| **chip in** | скинуться | *Everyone chipped in £5.* |
-| **go for** | стоить; выбирать | *It went for £50.* |
-| **come to** | составить (сумму) | *It comes to £50.* |
+| **pay off** | выплатить; окупиться | *pay off the loan* — выплатить кредит |
+| **save up** | копить | *save up for a car* — копить на машину |
+| **splash out** [UK] | потратиться | *We splashed out on a holiday.* — Мы раскошелились на отпуск. |
+| **chip in** | скинуться | *Everyone chipped in £5.* — Все скинулись по пять фунтов. |
+| **go for** | стоить; выбирать | *It went for £50.* — Это ушло за 50 фунтов. |
+| **come to** | составить (сумму) | *It comes to £50.* — Итого 50 фунтов. |
 
 ### Коммуникация и информация {level=B2}
 
@@ -2644,16 +2644,16 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Типичные ловушки
 
-1. **Местоимение в середине:** *pick it up*, *turn them off*, *give me back*. Неверно: *~~pick up it~~*.
+1. **Местоимение в середине:** *pick it up*, *turn them off*, *give it back*. Неверно: *~~pick up it~~*.
 2. **Предлог вместо частицы:** *wait for him* (предлог, неотделим), *take it off* (частица, отделяется).
-3. **Лишняя частица:** *~~enter into the room~~* → *enter the room*; *~~discuss about~~* → *discuss it*; *~~explain me~~*. Для русскоязычных слова *enter, approach, reach, attend, discuss, marry* — без предлога.
+3. **Лишний предлог:** *~~enter into the room~~* → *enter the room*; *~~discuss about it~~* → *discuss it*. Глаголы *enter, approach, reach, attend, discuss, marry* в прямом значении — без предлога.
 4. **Пассив:** *The meeting was called off.* (частица остаётся при глаголе.)
-5. **Вопросы:** *What are you looking for?* (предлог в конце); *Who did you run into?*
+5. **Вопросы:** *What are you looking for?* (предлог в конце); *Who did you run into?* — Кого ты встретил?
 6. **Фразовый глагол + герундий:** *give up smoking, carry on working, look forward to meeting.*
 7. **Омонимы:** *run out* (кончиться) и *run out of* (исчерпать); *get on* (ладить) и *get on* (садиться).
 8. **Сдвиг по регистру:** *The company has put off the launch* (нейтрально) и *The company has postponed the launch* (формально).
 9. **Не буквальный смысл:** *kick the bucket* (умереть) — идиома, не фразовый глагол ([раздел 44](#идиомы)).
-10. **Нельзя сочинять новые:** *~~write down it~~*. Если сочетания нет в словаре, оно, скорее всего, не существует.
+10. **Не сочиняйте сочетания сами:** если сочетания нет в словаре, так, скорее всего, не говорят.
 
 ### Как отличить частицу от предлога
 
@@ -2662,7 +2662,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | Можно переставить с дополнением | *turn the light on* | нельзя: *look at the light* (не *~~look the light at~~*) |
 | Ударение | на частице | на глаголе |
 | Можно вставить наречие между | *turn right off* | *look carefully at* |
-| Вопрос | *Which light?* (about the object) | *At what?* — *What are you looking at?* |
+| Место местоимения | перед частицей: *turn it on* | после предлога: *look at it* |
 
 # Часть 3. Слова, артикли и предлоги {.part}
 
@@ -2686,12 +2686,12 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Когда ставить the {level=A2}
 
-1. **Повторное упоминание:** *I bought a shirt and a tie. The shirt was blue.*
+1. **Повторное упоминание:** *I bought a shirt and a tie. The shirt was blue.* — Я купил рубашку и галстук. Рубашка была синяя.
 2. **Единственный в своём роде:** *the sun, the moon, the Earth, the sky, the world, the internet, the president*.
-3. **Ситуация очевидна:** *Pass the salt. Where's the bathroom? I'm going to the bank / the shop / the post office.*
+3. **Ситуация очевидна:** *Pass the salt. Where's the bathroom? I'm going to the bank / the shop / the post office.* — Передай соль. Где туалет? Я иду в банк / в магазин / на почту.
 4. **Уточнение (после определительного оборота):** *the man who called; the book on the table; the first day; the best; the only one; the same; the next; the last.*
-5. **Превосходная степень и порядковые числительные:** *the tallest, the second time.*
-6. **Прилагательные в роли существительных:** *the rich, the poor, the young, the French.*
+5. **Превосходная степень и порядковые числительные:** *the tallest, the second time.* — самый высокий, второй раз
+6. **Прилагательные в роли существительных:** *the rich, the poor, the young, the French.* — богатые, бедные, молодые, французы
 7. **Названия:** *the USA, the UK, the Netherlands, the Alps, the Himalayas, the Pacific, the Nile, the Thames, the Hilton Hotel, the Times, the British Museum, the White House, the Eiffel Tower* (но *Buckingham Palace, Oxford Street, Trafalgar Square, Heathrow*).
 8. **Музыкальные инструменты, изобретения (в общем смысле):** *play the piano, the telephone was invented in 1876*.
 9. **Даты, века, десятилетия:** *the fifth of May, in the 1990s, in the twentieth century*.
@@ -2717,7 +2717,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 | С артиклем (конкретное) | Без артикля (функция) |
 |---|---|
-| *He's in the hospital.* [US] — он в больнице (здание, посетитель). | *He's in hospital.* [UK] — он лежит в больнице (пациент). [US] *in the hospital*. |
+| *He's in the hospital.* — [UK]: он в здании больницы (посетитель, врач); [US]: также «лежит в больнице». | *He's in hospital.* [UK] — он лежит в больнице (пациент). |
 | *I went to the school to see my son's teacher.* — в школу (по делу). | *I go to school.* — я учусь. |
 | *She's in the prison.* — в здании (посетитель). | *She's in prison.* — отбывает срок. |
 | *I'll go to the bed.* (неуместно) | *I'm going to bed.* — иду спать. |
@@ -2728,17 +2728,17 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### A / an: более тонкие значения {level=B2}
 
-- **Класс предметов (в общем смысле):** *A dog is a loyal animal.* = *Dogs are loyal.*
-- **Профессия, национальность, роль:** *She's a doctor. He's an American. He works as a waiter.*
-- **«За, в»:** *twice a day, £5 a kilo, 60 miles an hour.*
+- **Класс предметов (в общем смысле):** *A dog is a loyal animal.* — Собака — верное животное. = *Dogs are loyal.* — Собаки верные.
+- **Профессия, национальность, роль:** *She's a doctor. He's an American. He works as a waiter.* — Она врач. Он американец. Он работает официантом.
+- **«За, в»:** *twice a day, £5 a kilo, 60 miles an hour.* — дважды в день, 5 фунтов за кило, 60 миль в час.
 - **«Некий»:** *A Mr Brown called.* — Звонил некий мистер Браун.
-- **С *such, quite, rather, half, what*:** *such a nice day; quite a few; rather a surprise; half an hour; what a pity!*
+- **С *such, quite, rather, half, what*:** *such a nice day; quite a few; rather a surprise; half an hour; what a pity!* — такой хороший день; довольно много; изрядный сюрприз; полчаса; какая жалость!
 - **После *many* / *a great many*:** *many a time* (литературное).
-- **Перед существительным с модификатором:** *a lovely day, a long time ago.*
+- **Перед существительным с модификатором:** *a lovely day, a long time ago.* — чудесный день, давным-давно
 
 ### Неисчисляемые и артикль {level=B1}
 
-*Water, information, advice, money* — без *a*: *I need some water.* *The water in this glass is cold.* — с *the* при конкретизации. *A coffee* = чашка кофе, *two beers* = две порции пива ([раздел 26](#исчисляемые)).
+*Water, information, advice, money* — без *a*: *I need some water.* — Мне нужна вода. *The water in this glass is cold.* — с *the* при конкретизации. *A coffee* = чашка кофе, *two beers* = две порции пива ([раздел 26](#исчисляемые)).
 
 ### The для обобщения (формально) {level=B2}
 
@@ -2764,7 +2764,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *~~The Moscow is big.~~* → *Moscow is big.*
 - *~~I have lunch at the school.~~* → *at school* (в школьной столовой, как ученик) / *at the school* (если речь о здании как о месте).
 - Лишнее *the* с *most*: *Most people agree.* (*most* — «большинство»), но *the most important* (превосходная степень).
-- *~~The people are friendly~~* (об людях вообще) → *People are friendly.*
+- *~~The people are friendly~~* (о людях вообще) → *People are friendly.*
 - Не употребляют артикль после *what kind of / sort of*: *What kind of car?*
 
 ## 26. Исчисляемые и неисчисляемые существительные {#исчисляемые}
@@ -2773,7 +2773,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 **Потренироваться:** advice, information, news и другие неисчисляемые — [drills.f-y.name/en/countable](https://drills.f-y.name/en/countable).
 :::
 
-В английском каждое существительное либо **исчисляемое** (*countable*): *a book, two books*, либо **неисчисляемое** (*uncountable*): *water, advice*. От этого зависят артикль, число, форма глагола и количественные слова. Русский язык таких ограничений не имеет, поэтому здесь много ошибок.
+В английском каждое существительное либо **исчисляемое** (*countable*): *a book, two books*, либо **неисчисляемое** (*uncountable*): *water, advice*. От этого зависят артикль, число, форма глагола и количественные слова. В русском граница проходит иначе (*совет — советы*, но *advice* числа не имеет), поэтому здесь много ошибок.
 
 ### Слова, которые неисчисляемы в английском {level=A2}
 
@@ -2790,15 +2790,15 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **progress** | *You've made progress.* — Ты добился прогресса. | *a step forward* |
 | **work** (труд) | *I have a lot of work.* — У меня много работы. | *a job; a task; a piece of work* |
 | **homework** | *Do your homework.* | *an assignment* |
-| **traffic** | *The traffic is heavy.* | *a traffic jam* |
-| **weather** | *The weather is nice.* | *a forecast* |
-| **money** | *I have no money.* | *a coin, a note; a sum of money* |
-| **knowledge** | *Knowledge is power.* | *a piece of knowledge* |
-| **permission** | *I have permission.* | *a permit* |
-| **accommodation** [UK] | *accommodation is expensive* | *a place to stay* |
-| **scenery, rubbish, garbage, damage, behaviour, bread, cash, chaos, clothing, health, jewellery, mail, machinery, software, spelling, vocabulary, wealth, safety, laughter, poetry, lightning, thunder** | *Her behaviour was strange.* | см. ниже |
+| **traffic** | *The traffic is heavy.* — Движение плотное. | *a traffic jam* |
+| **weather** | *The weather is nice.* — Погода хорошая. | *a forecast* |
+| **money** | *I have no money.* — У меня нет денег. | *a coin, a note; a sum of money* |
+| **knowledge** | *Knowledge is power.* — Знание — сила. | *a piece of knowledge* |
+| **permission** | *I have permission.* — У меня есть разрешение. | *a permit* |
+| **accommodation** [UK] | *Accommodation is expensive.* — Жильё дорогое. В [US] чаще *accommodations*. | *a place to stay* |
+| **scenery, rubbish, garbage, damage, behaviour, bread, cash, chaos, clothing, health, jewellery, mail, machinery, software, spelling, vocabulary, wealth, safety, laughter, poetry, lightning, thunder** | *Her behaviour was strange.* — Она вела себя странно. | см. ниже |
 
-**Русская ловушка:** *~~informations, advices, furnitures, news are~~, ~~a bad weather~~*. Глагол в единственном числе: *The news **is** good. The information **was** useful.* Кстати, слова *news* и *advice* с «s» — не множественное число.
+**Русская ловушка:** *~~informations, advices, furnitures, news are~~, ~~a bad weather~~*. Глагол в единственном числе: *The news **is** good. The information **was** useful.* Слово *news* оканчивается на *-s*, но это не множественное число.
 
 ### Единицы счёта {level=A2}
 
@@ -2827,7 +2827,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **glass** | материал: *made of glass* | стакан: *a glass of water* |
 | **iron** | металл | утюг: *an iron* |
 | **hair** | волосы: *She has long hair.* | отдельный волос: *a hair in the soup* |
-| **time** | время: *I have no time.* | раз: *three times; a good time* |
+| **time** | время: *I have no time.* — У меня нет времени. | раз: *three times; a good time* |
 | **experience** | опыт: *work experience* | случай: *an interesting experience* |
 | **room** | место: *There isn't room.* | комната: *a room* |
 | **work** | труд | произведение: *a work of art; works* |
@@ -2836,7 +2836,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **light** | свет | лампа / лампочка: *a light* |
 | **sound** | звук вообще | *a sound* |
 | **business** | дело: *business is good* | предприятие: *a business* |
-| **space** | пространство | космос; *a space* — место |
+| **space** | пространство; космос | *a space* — место, промежуток |
 | **damage** | вред | *damages* — возмещение ущерба |
 | **good** | благо: *for the good of all* | *goods* — товары |
 | **art, life, love, beauty, success, failure, fear** | в общем | *an art, a life, a love, a beauty, a success, a failure, a fear* — конкретное |
@@ -2862,12 +2862,12 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 ### Слова на *-s* в единственном числе {level=B1}
 
 - **Науки, игры, болезни:** *mathematics, physics, economics, politics, athletics, news, measles, diabetes, billiards, darts* — глагол в ед. числе: *Economics is difficult.* Но *My politics are different* — убеждения (мн.).
-- **Расстояние, деньги, время (как единое целое):** *Ten miles is a long way. Five dollars is too much. Two weeks is enough.*
-- **Названия с *s*:** *The Netherlands is small.* *The United States is large.* *The Philippines are beautiful.* (мн., по предпочтению).
+- **Расстояние, деньги, время (как единое целое):** *Ten miles is a long way. Five dollars is too much. Two weeks is enough.* — Десять миль — это далеко. Пять долларов — это слишком много. Двух недель достаточно.
+- **Названия с *s*:** *The Netherlands is small.* *The United States is large.* *The Philippines is an island country.* — Нидерланды маленькие. США большие. Филиппины — островная страна.
 
 ### Слова-существительные в роли определения {level=B1}
 
-Единственное число в определении: *a five-year-old child, a ten-minute walk, a two-hour film, a six-lane road* (не *~~a five-years-old~~*). *A shoe shop, a bus driver, a tooth brush* (но *a sports car, a clothes shop, a customs officer*).
+Единственное число в определении: *a five-year-old child, a ten-minute walk, a two-hour film, a six-lane road* (не *~~a five-years-old~~*). *A shoe shop, a bus driver, a toothbrush* (но *a sports car, a clothes shop, a customs officer*).
 
 ### Типичные ошибки
 
@@ -2901,12 +2901,12 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 В **утверждениях** *much* и *many* звучат формально или книжно, в разговоре — *a lot of / lots of / plenty of*:
 
-- *We have a lot of time.* (не *much time* в утверждении).
+- *We have a lot of time.* — У нас много времени. (не *much time* в утверждении).
 - *There are lots of people.* — Здесь много народу.
 - *I don't have much time.* — У меня мало времени (отрицание).
 - *Do you have many friends?* — У тебя много друзей? (вопрос).
-- *Too much, so much, as much as, how much* — *much* допустимо везде: *He ate too much. I have so much to do.*
-- Утвердительное *much* допустимо в формальных контекстах: *Much has changed.* *Much of the time.*
+- *Too much, so much, as much as, how much* — *much* допустимо везде: *He ate too much. I have so much to do.* — Он съел слишком много. У меня столько дел.
+- Утвердительное *much* допустимо в формальных контекстах: *Much has changed.* — Многое изменилось. *Much of the time.* — Большую часть времени.
 
 ### Few, a few, little, a little {level=A2}
 
@@ -2919,7 +2919,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **a little** | немного, достаточно | *There's a little milk left.* — Немного молока осталось. |
 | **little** | почти нет | *There's little hope.* — Надежды мало. |
 | **quite a few** | довольно много | *quite a few people came.* — Пришло немало народу. |
-| **very few / very little** | очень мало | *Very few people know.* |
+| **very few / very little** | очень мало | *Very few people know.* — Очень мало кто знает. |
 
 Для разговорной речи *little / few* без *a* встречаются реже; чаще — *not many, not much, hardly any, barely any*. *Little* с модификатором: *a little bit*, *a little tired*. *Little* как наречие: *I sleep little.* — Я мало сплю.
 
@@ -2927,11 +2927,11 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 | Слово | Использование | Пример и перевод |
 |---|---|---|
-| **some** | утверждение; вопросы-предложения и просьбы | *I have some money.* *Would you like some tea?* — Хотите чаю? *Can I have some water?* |
-| **any** | вопросы и отрицания; в утверждении = «любой» | *Do you have any money?* *I don't have any money.* *Take any book you like.* — Берите любую книгу. *If you have any questions, ask.* |
-| **no** | перед сущ. (отрицание) | *I have no time.* = *I don't have any time.* |
-| **none** | самостоятельно | *None of them came.* — Ни один не пришёл. *How many? — None.* |
-| **not any** | при глаголе-отрицании | *There isn't any milk.* |
+| **some** | утверждение; вопросы-предложения и просьбы | *I have some money.* — У меня есть немного денег. *Would you like some tea?* — Хотите чаю? *Can I have some water?* — Можно мне воды? |
+| **any** | вопросы и отрицания; в утверждении = «любой» | *Do you have any money?* — У тебя есть деньги? *I don't have any money.* *Take any book you like.* — Берите любую книгу. *If you have any questions, ask.* — Если есть вопросы, спрашивайте. |
+| **no** | перед сущ. (отрицание) | *I have no time.* — У меня нет времени. = *I don't have any time.* — У меня совсем нет времени. |
+| **none** | самостоятельно | *None of them came.* — Ни один не пришёл. *How many? — None.* — Сколько? — Ни одного. |
+| **not any** | при глаголе-отрицании | *There isn't any milk.* — Молока нет. |
 
 **Some в вопросе** ожидает «да» или предлагает: *Would you like some coffee?* (предложение), *Did you buy some bread?* (ожидается утвердительный ответ). **Any в утверждении** означает «всё равно какой»: *Any day will do.* — Любой день подойдёт.
 
@@ -2942,19 +2942,19 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - **enough** — после прилагательного и наречия, перед существительным: *good enough, enough money, enough time. She isn't old enough.* — Она недостаточно взрослая. *I don't have enough money.*
 - **too** — слишком: *too hot, too much, too many. It's too heavy for me.* — Это слишком тяжело для меня. *Too + adj + (for sb) + to V: It's too late to go.*
 - **so** + adj / adv: *so nice, so quickly; so much / many / few / little.*
-- **such (a)** + (adj) + noun: *such a nice day, such nice people, such a mess.*
+- **such (a)** + (adj) + noun: *such a nice day, such nice people, such a mess.* — такой хороший день, такие приятные люди, такой беспорядок
 
 ### All, whole, both, each, every, either, neither {level=B1}
 
 | Слово | Значение | Пример и перевод |
 |---|---|---|
-| **all** | все, всё | *All the students passed.* *all day / all night / all my life* |
+| **all** | все, всё | *All the students passed.* — Все студенты сдали. *all day / all night / all my life* |
 | **whole** | весь, целый (+ артикль) | *the whole day; the whole story; a whole cake* |
-| **both** | оба | *Both of them came.* *both … and …* |
-| **each** | каждый (по отдельности) | *Each student has a book.* *each of us* |
+| **both** | оба | *Both of them came.* — Они оба пришли. *both … and …* |
+| **each** | каждый (по отдельности) | *Each student has a book.* — У каждого студента есть книга. *each of us* |
 | **every** | каждый (все без исключения), регулярность | *every day; every student; every two hours; every other day* (через день) |
-| **either** | любой из двух; тоже (отрицание) | *You can take either road.* *I don't like either.* |
-| **neither** | ни тот, ни другой | *Neither road is safe.* *Neither of them came.* |
+| **either** | любой из двух; тоже (отрицание) | *You can take either road.* — Можешь пойти по любой из двух дорог. *I don't like either.* — Мне не нравится ни тот, ни другой. |
+| **neither** | ни тот, ни другой | *Neither road is safe.* — Обе дороги небезопасны. *Neither of them came.* — Ни один из них не пришёл. |
 | **another / other** | другой, ещё один | *Another cup? the other day; the other one; others* |
 
 **Every и each** требуют единственного числа глагола: *Every student has…* *Each of the boys has…* **All** и **both** — множественное: *All of them are…* *Both are…* **Either / neither** — ед. число (формально), мн. в разговоре: *Neither of them is / are coming.*
@@ -2987,7 +2987,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *~~The whole of the day I worked~~* → *I worked all day / the whole day.*
 - *~~Both of they~~* → *Both of them.*
 - *~~Less people~~* — разг.; формально *fewer people* ([раздел 31](#сравнения)).
-- *~~I have little time, so I will be a little late~~* — оба правильны; обратите внимание на тон.
+- Обратите внимание на тон: *I have little time* — «времени почти нет», *I have a little time* — «немного времени есть».
 
 ## 28. Согласование подлежащего и сказуемого {#согласование}
 
@@ -2997,15 +2997,15 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 | Подлежащее | Глагол | Пример и перевод |
 |---|---|---|
-| Ед. число | ед. | *The book is on the table.* |
-| Мн. число | мн. | *The books are on the table.* |
-| **A and B** | мн. | *Tom and Ann are friends.* |
-| **A and B как одно целое** | ед. | *Bread and butter is my favourite.* *Fish and chips is a British classic.* |
-| **A or B / neither A nor B / either A or B** | по ближайшему | *Neither the teacher nor the students were there.* *Either Tom or his brothers are coming.* |
-| **A with B / as well as / along with / together with** | по A | *The teacher, with the students, is here.* |
+| Ед. число | ед. | *The book is on the table.* — Книга на столе. |
+| Мн. число | мн. | *The books are on the table.* — Книги на столе. |
+| **A and B** | мн. | *Tom and Ann are friends.* — Том и Анна — друзья. |
+| **A and B как одно целое** | ед. | *Bread and butter is my favourite.* — Хлеб с маслом — моё любимое. *Fish and chips is a British classic.* — Рыба с картошкой — британская классика. |
+| **A or B / neither A nor B / either A or B** | по ближайшему | *Neither the teacher nor the students were there.* — Ни учителя, ни студентов там не было. *Either Tom or his brothers are coming.* — Придёт либо Том, либо его братья. |
+| **A with B / as well as / along with / together with** | по A | *The teacher, with the students, is here.* — Учитель вместе со студентами здесь. |
 | **Each / every / everyone / everybody / someone / nobody** | ед. | *Everyone is here.* |
-| **Both / several / few / many** | мн. | *Both are late.* |
-| **None of** | ед. (формально) / мн. (разг.) | *None of them is / are coming.* |
+| **Both / several / few / many** | мн. | *Both are late.* — Оба опаздывают. |
+| **None of** | ед. (формально) / мн. (разг.) | *None of them is / are coming.* — Никто из них не придёт. |
 | **The number of** | ед. | *The number of students is growing.* — Число студентов растёт. |
 | **A number of** | мн. | *A number of students are absent.* — Ряд студентов отсутствует. |
 
@@ -3015,8 +3015,8 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 | Вариант | Пример и перевод | Где |
 |---|---|---|
-| **Единственное число** (группа как единое целое) | *The team is playing well.* | [US] норма; [UK] допустимо |
-| **Множественное** (люди внутри группы, их действия) | *The team are arguing about the tactics.* | [UK] норма; [US] редко |
+| **Единственное число** (группа как единое целое) | *The team is playing well.* — Команда играет хорошо. | [US] норма; [UK] допустимо |
+| **Множественное** (люди внутри группы, их действия) | *The team are arguing about the tactics.* — Игроки спорят о тактике. | [UK] норма; [US] редко |
 
 Это самая заметная грамматическая разница между британским и американским вариантами. В [UK] *The government **have** decided*, *Manchester United **are** winning*, *The band **were** late*; в [US] *The government **has** decided*, *Manchester United **is** winning*. Местоимения: *the team … it / they*: [UK] *The team lost their match* / [US] *The team lost its match.*
 
@@ -3034,16 +3034,16 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 | Подлежащее | Согласование | Пример и перевод |
 |---|---|---|
-| **Дроби и проценты + of + сущ.** | по существительному | *Half of the cake is gone.* *Half of the students are late.* *Fifty per cent of the population is / are…* |
-| **A lot of / lots of / most of / some of / all of + сущ.** | по существительному | *A lot of money is needed.* *A lot of people are waiting.* |
-| **A group of / a couple of / a pair of** | см. значение | *A couple of friends are coming.* *A pair of shoes is on the floor.* |
-| **One of / each of / either of / neither of** | ед. | *One of my friends is a doctor.* *Each of the answers was wrong.* |
-| **The majority of** | по существительному | *The majority of people agree.* |
-| **Quantities (money, time, distance)** | ед. | *Ten dollars is a lot.* *Two years is a long time.* |
-| **More than one** | ед. | *More than one person has complained.* |
-| **Many a** | ед. | *Many a man has tried.* |
+| **Дроби и проценты + of + сущ.** | по существительному | *Half of the cake is gone.* — Половины торта уже нет. *Half of the students are late.* — Половина студентов опаздывает. *Fifty per cent of the population is / are…* |
+| **A lot of / lots of / most of / some of / all of + сущ.** | по существительному | *A lot of money is needed.* — Нужно много денег. *A lot of people are waiting.* — Ждёт много людей. |
+| **A group of / a couple of / a pair of** | см. значение | *A couple of friends are coming.* — Придёт пара друзей. *A pair of shoes is on the floor.* — На полу пара туфель. |
+| **One of / each of / either of / neither of** | ед. | *One of my friends is a doctor.* — Один из моих друзей — врач. *Each of the answers was wrong.* — Каждый из ответов был неверным. |
+| **The majority of** | по существительному | *The majority of people agree.* — Большинство людей согласны. |
+| **Quantities (money, time, distance)** | ед. | *Ten dollars is a lot.* — Десять долларов — это много. *Two years is a long time.* — Два года — это долго. |
+| **More than one** | ед. | *More than one person has complained.* — Пожаловался не один человек. |
+| **Many a** | ед. | *Many a man has tried.* — Многие пытались. |
 
-### Подлежащее и дополнение в разных числах {level=B1}
+### Глагол в придаточном с *who* и *that* {level=B1}
 
 В определительных придаточных глагол согласуется с антецедентом: *the man who lives next door; the people who live next door; one of the students who were here; the only one of the students who was here.*
 
@@ -3067,7 +3067,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *~~The number of students are growing.~~* → *The number of students is growing.*
 - *~~A number of students is absent.~~* → *A number of students are absent.*
 - *~~The police is coming.~~* → *The police are coming.*
-- *~~My family are…~~* — допустимо в [UK]; в [US] — *My family is.*
+- *My family are…* — нормально в [UK]; в [US] — *My family is…*
 - *~~There is many people.~~* → *There are many people.* (в письменной речи; в разговоре *there's* перед множественным допустимо).
 - *~~Ten dollars are too much.~~* → *Ten dollars is too much.*
 
@@ -3089,7 +3089,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Выбор падежа: I или me {level=B1}
 
-В предложении с двумя подлежащими: *Tom and **I** went.* (формально) / *Tom and **me** went.* [разг.] Для проверки уберите *Tom and*. В объекте: *between you and **me** (не *I*); *give it to Tom and **me***. После *than / as*: *She is taller than **I** (am).* (формально) / *than **me*** (разг.). Краткие ответы: *Who did it? — **I** did / **Me**.* (разг.) *It's **me**.* (нейтрально) / *It is I.* (формально, устаревающее.) *This is **he**.* — в телефонных разговорах.
+В предложении с двумя подлежащими: *Tom and **I** went.* (формально) / *Tom and **me** went.* [разг.] Для проверки уберите *Tom and*. В объекте: *between you and **me*** (не *I*); *give it to Tom and **me***. После *than / as*: *She is taller than **I** (am).* (формально) / *than **me*** (разг.). Краткие ответы: *Who did it? — **I** did / **Me**.* (разг.) *It's **me**.* (нейтрально) / *It is I.* (формально, устаревающее.) *This is **he**.* — в телефонных разговорах.
 
 ### Возвратные местоимения {level=A2}
 
@@ -3102,7 +3102,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **By oneself** | *She lives by herself.* — Она живёт одна. (= alone) |
 | **Устойчивые** | *Help yourself!* — Угощайтесь! *Enjoy yourself!* — Хорошо проведите время! *Behave yourself!* — Веди себя прилично! *Make yourself at home.* — Чувствуйте себя как дома. |
 
-**Без возвратного** (в отличие от русского) обходятся глаголы, где русский требует «-ся»: *wash, dress, shave, get up, sit down, feel, relax, hide, rest, hurry, meet, wake up, stand up, turn, change, move, lie down, concentrate, wonder, remember, complain, qualify, worry, pull, drag.* *I washed* (не *~~myself~~*) — Я помылся. *She dressed quickly.* — Она быстро оделась. *Relax!* — Расслабься! *I feel tired.* — Я устал. С *get* и *be*: *Get dressed.* *Be careful.* Но *enjoy*, *behave*, *help*, *introduce*, *kill*, *hurt*, *blame*, *teach*, *prepare*, *cut*, *burn*, *push*, *pride* — с возвратным: *I enjoyed myself. She killed herself.*
+**Без возвратного** (в отличие от русского) обходятся глаголы, где русский требует «-ся»: *wash, dress, shave, get up, sit down, feel, relax, hide, rest, hurry, meet, wake up, stand up, turn, change, move, lie down, concentrate, wonder, complain, worry.* *I washed* (не *~~myself~~*) — Я помылся. *She dressed quickly.* — Она быстро оделась. *Relax!* — Расслабься! *I feel tired.* — Я устал. С *get* и *be*: *Get dressed.* *Be careful.* Но *enjoy*, *behave*, *help*, *introduce*, *kill*, *hurt*, *blame*, *teach*, *prepare*, *cut*, *burn*, *push*, *pride* — с возвратным: *I enjoyed myself. She killed herself.*
 
 **Each other / one another** — друг друга: *They love each other.* — Они любят друг друга. *We help each other.* *They talked to one another.* Притяжательная форма: *each other's.* Сравните: *They hurt themselves* (каждый себя) и *They hurt each other* (друг друга).
 
@@ -3114,30 +3114,30 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **one** | формальное обобщение | *One should always be polite.* — Всегда следует быть вежливым. [UK формально] |
 | **they** | «люди», «власти», неопределённая группа | *They say it will rain.* — Говорят, будет дождь. *They've raised the taxes.* — Налоги подняли. |
 | **we** | говорящий + все | *We all make mistakes.* — Мы все ошибаемся. |
-| **people** | | *People say…* |
-| **someone / somebody** | | *Someone has taken my pen.* |
+| **people** | | *People say…* — Люди говорят… |
+| **someone / somebody** | | *Someone has taken my pen.* — Кто-то взял мою ручку. |
 
 ### They как местоимение единственного числа {level=B1}
 
 *They* используется для лица неизвестного пола, для обобщения и для того, кто сам выбирает это местоимение:
 
 - *Someone has left their umbrella.* — Кто-то оставил свой зонт.
-- *If a student needs help, they should ask.* — Если студенту нужна помощь, он (они) должен обратиться.
+- *If a student needs help, they should ask.* — Если студенту нужна помощь, ему следует обратиться.
 - *Everyone has their own opinion.* — У каждого своё мнение.
 - *The patient said they felt dizzy.* — Пациент сказал, что у него кружится голова.
 - *My friend is bringing their partner.* — Мой друг приведёт своего партнёра (без указания пола).
 
-Обороты *he or she, his or her, s/he* громоздки; *he* как нейтральное («Every student must do his best») считается устаревшим. Единичное *they* допускают, например, AP, Chicago и APA. Глагол при единичном *they* — множественный: *They are, they have*: *Alex said they were tired.*
+Обороты *he or she, his or her, s/he* громоздки; *he* как нейтральное («Every student must do his best») считается устаревшим. Единичное *they* допускают, например, AP, Chicago и APA. Глагол при единичном *they* — множественный: *They are, they have*: *Alex said they were tired.* — Алекс сказал(а), что устал(а).
 
 ### It как формальное подлежащее {level=B1}
 
 | Тип | Пример и перевод |
 |---|---|
-| **Погода, время, расстояние** | *It's raining. It's six. It's 5 miles to town.* |
+| **Погода, время, расстояние** | *It's raining. It's six. It's 5 miles to town.* — Идёт дождь. Шесть часов. До города 5 миль. |
 | **Предварительное подлежащее** | *It's important to rest.* — Важно отдыхать. *It's no use crying.* — Бесполезно плакать. |
 | **Cleft** | *It was Tom who called.* — Это Том звонил. |
 | **Безличные** | *It seems that he's right. It appears that… It turns out that…* |
-| **О ситуации** | *It's hard. It's too late.* |
+| **О ситуации** | *It's hard. It's too late.* — Это трудно. Слишком поздно. |
 | **Предмет, неодушевлённое, животное, ребёнок неизвестного пола** | *Look at the dog — it is hungry.* *The baby smiled when it saw her.* [редко] |
 
 ### Притяжательные: ‘s / of; a friend of mine {level=A2}
@@ -3155,7 +3155,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | Ед. | **this** | **that** |
 | Мн. | **these** | **those** |
 
-*This is my book. That's your pen over there.* — По телефону: *Hello, this is Tom. Who's that?* (не *~~Who are you?~~*). *Those who…* — Те, кто… *That's right / great / true.* *this morning, this week, these days.* *Look at that!* В времени: *this* — ближайшее / текущее; *that* — удалённое: *that day, that night.* *In those days* — в те дни.
+*This is my book. That's your pen over there.* — По телефону: *Hello, this is Tom. Who's that?* — Алло, это Том. Кто это? (в [US] *Who's this?*; не *~~Who are you?~~*). *Those who…* — Те, кто… *That's right / great / true.* *this morning, this week, these days.* *Look at that!* В времени: *this* — ближайшее / текущее; *that* — удалённое: *that day, that night.* *In those days* — в те дни.
 
 ### Одинаковые слова разных частей речи {level=B2}
 
@@ -3168,8 +3168,8 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *~~I washed myself.~~* → *I washed.* / *I washed my hands.*
 - *~~I feel myself tired.~~* → *I feel tired.*
 - *~~Its a nice day.~~* → *It's a nice day.*
-- *~~Who is there? — It is me~~* допустимо.
-- *~~Anyone knows his own name.~~* — формально; чаще *their*.
+- *Who is it? — It's me.* — Кто там? — Это я. (*It is I* сегодня звучит архаично.)
+- *Everyone knows his own name* — устаревающая норма; чаще *Everyone knows their own name.* — Каждый знает своё имя.
 - *~~Between you and I.~~* → *between you and me.*
 - *~~My friend's of mine.~~* → *a friend of mine.*
 - Пропуск подлежащего: *~~Is raining.~~* → *It's raining.*
@@ -3214,7 +3214,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 - *The book (that) I read…* — Книга, которую я читал…
 - *The man (whom) I saw…* — Человек, которого я видел…
-- *Everything (that) she said was true.*
+- *Everything (that) she said was true.* — Всё, что она сказала, было правдой.
 - Подлежащее опускать нельзя: *The man **who** called…* (не *~~The man called~~*).
 
 ### Предлог {level=B1}
@@ -3223,17 +3223,17 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 | Разговорный | Формальный |
 |---|---|
-| *The man (that) I spoke to.* | *The man to whom I spoke.* |
-| *The house (which) we live in.* | *The house in which we live.* |
-| *The pen I wrote with.* | *The pen with which I wrote.* |
+| *The man (that) I spoke to.* — Мужчина, с которым я говорил. | *The man to whom I spoke.* |
+| *The house (which) we live in.* — Дом, в котором мы живём. | *The house in which we live.* |
+| *The pen I wrote with.* — Ручка, которой я писал. | *The pen with which I wrote.* |
 
 После предлога *that* и *who* не используются (*~~the man to who~~*). В формальном стиле — *whom / which*.
 
 ### That или which {level=B2}
 
 - В ограничительных: *that* предпочтительно в [US]; *which* допустимо в [UK] (*The car which / that I bought…*).
-- После *all, everything, nothing, something, anything, the only, the first, the last, the best, the same* — обычно *that*: *All that glitters is not gold.* *The only thing that matters.* *It's the best film that I've seen.*
-- В поясняющих — только *which* (вещи), *who / whom* (люди): *The film, which I saw yesterday, was great.*
+- После *all, everything, nothing, something, anything, the only, the first, the last, the best, the same* — обычно *that*: *All that glitters is not gold.* — Не всё то золото, что блестит. *The only thing that matters.* — Единственное, что важно. *It's the best film that I've seen.* — Это лучший фильм, который я видел.
+- В поясняющих — только *which* (вещи), *who / whom* (люди): *The film, which I saw yesterday, was great.* — Фильм, который я посмотрел вчера, был отличный.
 - *Which* может относиться ко всему предложению: *He passed the exam, which surprised everyone.* — Он сдал экзамен, что всех удивило.
 
 ### Whose {level=B2}
@@ -3249,15 +3249,15 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Whatever, whoever, whichever, whenever, wherever, however {level=B2}
 
-*Whatever you want, I'll buy.* — Что бы ты ни хотел, я куплю. *Whoever comes, let them in.* — Кто бы ни пришёл, впускай. *Whenever you like.* — Когда хочешь. *Wherever she goes, she's happy.* *However hard I try…* — Как бы я ни старался…
+*Whatever you want, I'll buy.* — Что бы ты ни хотел, я куплю. *Whoever comes, let them in.* — Кто бы ни пришёл, впускай. *Whenever you like.* — Когда хочешь. *Wherever she goes, she's happy.* — Куда бы она ни поехала, она счастлива. *However hard I try…* — Как бы я ни старался…
 
 ### Сокращённые относительные придаточные {level=B2}
 
 - **V-ing (активное):** *The man (who is) standing there…* — Мужчина, стоящий там…
 - **V3 (пассивное):** *The book (which was) written by Orwell…* — Книга, написанная Оруэллом…
-- **To V:** *the first person to arrive; the best way to learn; something to eat.*
-- **Предложная группа:** *the man in the corner; the book on the table.*
-- **Прилагательное:** *Anyone interested should call.*
+- **To V:** *the first person to arrive; the best way to learn; something to eat.* — первый, кто пришёл; лучший способ учиться; что-нибудь поесть
+- **Предложная группа:** *the man in the corner; the book on the table.* — мужчина в углу; книга на столе
+- **Прилагательное:** *Anyone interested should call.* — Всем, кому интересно, следует позвонить.
 
 ### Поясняющие придаточные в разных стилях {level=B2}
 
@@ -3304,9 +3304,9 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 **Только после глагола (предикативные):** *afraid, alive, alone, asleep, awake, aware, ashamed, content, glad, ill [UK], unwell, well, ready, sorry, sure, upset.* *The child is asleep* (но *a sleeping child*).
 
-**Только перед существительным (атрибутивные):** *main, chief, mere, former, latter, only, elder, outer, inner, upper, total, utter, major, minor, entire.* *The main reason* (не *~~the reason is main~~*).
+**Только перед существительным (атрибутивные):** *main, chief, mere, former, latter, only, elder, outer, inner, upper, utter, entire.* *The main reason* (не *~~the reason is main~~*).
 
-**После существительного:** *something interesting, anything new, nobody important, the people present, the president elect, the court martial, attorney general.* *There's something wrong.*
+**После существительного:** *something interesting, anything new, nobody important, the people present, the president elect, the court martial, attorney general.* *There's something wrong.* — Что-то не так.
 
 ### Порядок прилагательных {level=B1}
 
@@ -3316,7 +3316,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 |---|---|---|---|---|---|---|---|
 | *lovely* | *big* | *old* | *round* | *brown* | *Italian* | *wooden* | *dining* |
 
-*A lovely big old round brown Italian wooden dining table.* Более двух-трёх прилагательных обычно не употребляют; запятые между равноправными (*a cold, wet, windy day*), без запятой — прилагательное + существительное: *a big red car.*
+*A lovely big old round brown Italian wooden dining table.* — Прекрасный большой старый круглый коричневый итальянский деревянный обеденный стол. Более двух-трёх прилагательных обычно не употребляют; запятые между равноправными (*a cold, wet, windy day*), без запятой — прилагательное + существительное: *a big red car.*
 
 ### Образование и степени сравнения {level=A2}
 
@@ -3338,21 +3338,21 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 |---|---|---|
 | Равенство | **as … as** | *He's as tall as me.* — Он такого же роста, как я. |
 | Неравенство | **not as / so … as** | *It's not as cold as yesterday.* — Не так холодно, как вчера. |
-| Больше | **-er / more … than** | *She is taller than him.* *This is more difficult than that.* |
-| Меньше | **less … than** | *It's less expensive than I thought.* |
-| Намного | **much / far / a lot / a great deal + comp.** | *much better, far more expensive* |
-| Немного | **a bit / slightly / a little + comp.** | *a bit warmer* |
-| Чем … тем … | **the + comp., the + comp.** | *The more, the merrier.* *The sooner, the better.* — Чем раньше, тем лучше. |
-| Нарастание | **comp. and comp.** | *It's getting colder and colder.* *more and more difficult* |
-| Кратное | **twice / three times as … as** | *twice as fast; half as much; three times as big* |
-| Один из | **one of the + sup.** | *one of the best films* |
-| Самый | **the + sup. + in / of** | *the tallest in the class; the best of all* |
-| Одинаковый | **the same … as** | *the same age as me* |
+| Больше | **-er / more … than** | *She is taller than him.* *This is more difficult than that.* — Это труднее, чем то. |
+| Меньше | **less … than** | *It's less expensive than I thought.* — Это дешевле, чем я думал. |
+| Намного | **much / far / a lot / a great deal + comp.** | *much better, far more expensive* — намного лучше, гораздо дороже |
+| Немного | **a bit / slightly / a little + comp.** | *a bit warmer* — чуть теплее |
+| Чем … тем … | **the + comp., the + comp.** | *The more, the merrier.* — Чем больше народу, тем веселее. *The sooner, the better.* — Чем раньше, тем лучше. |
+| Нарастание | **comp. and comp.** | *It's getting colder and colder.* — Становится всё холоднее. *more and more difficult* |
+| Кратное | **twice / three times as … as** | *twice as fast; half as much; three times as big* — вдвое быстрее; вдвое меньше; втрое больше |
+| Один из | **one of the + sup.** | *one of the best films* — один из лучших фильмов |
+| Самый | **the + sup. + in / of** | *the tallest in the class; the best of all* — самый высокий в классе; лучший из всех |
+| Одинаковый | **the same … as** | *the same age as me* — одного возраста со мной |
 | Различие | **different from / than / to; similar to** | *different from* (везде); *different than* [US]; *different to* [UK] |
 
 **После *than* и *as*:** *than I (am)* (формально) / *than me* (разг.). *As* + *much / many / often* + *as*: *as much as I could.*
 
-**Less и fewer.** *Fewer* — исчисляемые (*fewer people, fewer mistakes*); *less* — неисчисляемые (*less money, less time*). *Less people* допускается в разговоре, но многие считают это ошибкой. В [US] *10 items or less* на кассах, в [UK] *10 items or fewer.*
+**Less и fewer.** *Fewer* — исчисляемые (*fewer people, fewer mistakes*); *less* — неисчисляемые (*less money, less time*). *Less people* допускается в разговоре, но многие считают это ошибкой. На кассах часто пишут *10 items or less*, хотя по строгой норме нужно *fewer*.
 
 ### Чем больше, тем лучше: *the more…, the better* {#чем-больше level=B1}
 
@@ -3373,11 +3373,11 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Сравнение наречий {level=A2}
 
-*fast — faster — fastest; early — earlier — earliest; well — better — best; badly — worse — worst; often — more often; quickly — more quickly.* *He runs faster than me.* *She works the hardest.* *As soon as possible* (ASAP).
+*fast — faster — fastest; early — earlier — earliest; well — better — best; badly — worse — worst; often — more often; quickly — more quickly.* *He runs faster than me.* — Он бегает быстрее меня. *She works the hardest.* — Она работает усерднее всех. *As soon as possible* (ASAP).
 
 ### Прилагательные от существительных и причастий {level=B1}
 
-*a golden ring, a silk dress* (существительное в роли определения), *a wooden table, a woollen sweater, a stone wall, a gold watch.* *The injured man, a broken window, a developing country, an interesting book* ([раздел 15](#причастия)).
+*a golden ring, a silk dress* (существительное в роли определения), *a wooden table, a woollen sweater, a stone wall, a gold watch.* — деревянный стол, шерстяной свитер, каменная стена, золотые часы *The injured man, a broken window, a developing country, an interesting book* ([раздел 15](#причастия)).
 
 ### Прилагательные в роли существительных {level=B1}
 
@@ -3389,7 +3389,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Градуируемые и неградуируемые {level=B2}
 
-Градуируемые (*cold, big, good, difficult*) принимают *very, quite, rather, a bit, extremely*; неградуируемые (*perfect, impossible, unique, excellent, terrible, freezing, exhausted, enormous, huge, fantastic, delicious, brilliant*) — *absolutely, completely, totally, utterly, really*: *absolutely perfect* (не *~~very perfect~~*). *Extremely* и *really* сочетаются с обоими типами.
+Градуируемые (*cold, big, good, difficult*) принимают *very, quite, rather, a bit, extremely*; неградуируемые (*perfect, impossible, unique, excellent, terrible, freezing, exhausted, enormous, huge, fantastic, delicious, brilliant*) — *absolutely, completely, totally, utterly, really*: *absolutely perfect* (не *~~very perfect~~*). *Really* сочетается с обоими типами.
 
 ### Типичные ошибки
 
@@ -3398,7 +3398,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *~~It's more better.~~* → *It's better.*
 - *~~Bigs houses~~* → *big houses.*
 - *~~I'm boring.~~* → *I'm bored.*
-- *~~Different than~~* допустимо в [US], но осторожно с *to* в [UK] (допустимо) и *from* — безопасный вариант.
+- *Different than* говорят в [US], *different to* — в [UK]; *different from* подходит везде.
 - *~~The most of people~~* → *Most people.*
 - *~~He is taller of all.~~* → *the tallest of all.*
 - *~~She speaks English good.~~* → *well.* (прилагательное vs наречие).
@@ -3410,25 +3410,25 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 Большинство наречий образуются добавлением *-ly* к прилагательному: *slow — slowly, careful — carefully, happy — happily, easy — easily, possible — possibly, true — truly, whole — wholly, full — fully, gentle — gently.*
 
-**Одинаковые форма прилагательного и наречия:**
+**Одинаковая форма прилагательного и наречия:**
 
 | Слово | Прилагательное | Наречие |
 |---|---|---|
 | **fast** | *a fast car* | *He drives fast.* — Он быстро ездит. |
 | **hard** | *hard work* | *She works hard.* — Она усердно работает. |
 | **late** | *a late train* | *He came late.* — Он пришёл поздно. |
-| **early** | *an early start* | *I got up early.* |
-| **high / low / deep / far / near / straight / right / wrong / long / loud** | *a high wall* | *It flew high.* *Don't go too far.* |
-| **daily, weekly, monthly** | *a daily paper* | *It comes daily.* |
+| **early** | *an early start* | *I got up early.* — Я встал рано. |
+| **high / low / deep / far / near / straight / right / wrong / long / loud** | *a high wall* | *It flew high.* *Don't go too far.* — Не уходи слишком далеко. |
+| **daily, weekly, monthly** | *a daily paper* | *It comes daily.* — Он выходит ежедневно. |
 
 **Наречия с -ly имеют иное значение:**
 
 | Без -ly | С -ly |
 |---|---|
 | **hard** — усердно | **hardly** — едва ли: *I can hardly breathe.* — Я едва дышу. |
-| **late** — поздно | **lately** — в последнее время: *I haven't seen him lately.* |
+| **late** — поздно | **lately** — в последнее время: *I haven't seen him lately.* — В последнее время я его не видел. |
 | **near** — близко | **nearly** — почти: *I nearly fell.* — Я чуть не упал. |
-| **most** — больше всего | **mostly** — в основном: *It's mostly sunny.* |
+| **most** — больше всего | **mostly** — в основном: *It's mostly sunny.* — В основном солнечно. |
 | **high** — высоко | **highly** — очень (о качестве): *highly recommended* |
 | **deep** — глубоко | **deeply** — глубоко (чувства): *deeply sorry* |
 | **wide** — широко | **widely** — широко (распространено): *widely known* |
@@ -3438,19 +3438,19 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **right** — прямо; правильно | **rightly** — справедливо |
 | **short** — резко: *stop short* | **shortly** — вскоре |
 
-**Good — well.** *Good* — прилагательное, *well* — наречие: *She is a good singer. She sings well.* *Well* также прилагательное «здоровый»: *I'm well.* — Я в порядке (не *~~I'm good~~* — разг.).
+**Good — well.** *Good* — прилагательное, *well* — наречие: *She is a good singer. She sings well.* — Она хорошая певица. Она хорошо поёт. *Well* также прилагательное «здоровый»: *I'm well.* — Я в порядке (в разговоре также *I'm good*).
 
 ### Положение наречия {level=B1}
 
 | Тип | Позиция | Пример |
 |---|---|---|
-| **Образ действия** (*slowly, carefully*) | после глагола / дополнения | *She speaks English fluently.* *He opened the door slowly.* |
-| **Место** (*here, there, outside*) | после глагола / дополнения | *He lives here.* |
-| **Время** (*yesterday, today*) | в конце или в начале | *I'll call you tomorrow.* / *Yesterday I saw him.* |
+| **Образ действия** (*slowly, carefully*) | после глагола / дополнения | *She speaks English fluently.* — Она бегло говорит по-английски. *He opened the door slowly.* — Он медленно открыл дверь. |
+| **Место** (*here, there, outside*) | после глагола / дополнения | *He lives here.* — Он живёт здесь. |
+| **Время** (*yesterday, today*) | в конце или в начале | *I'll call you tomorrow.* — Я позвоню тебе завтра. / *Yesterday I saw him.* — Вчера я его видел. |
 | **Частота** (*always, often*) | перед основным глаголом, после *be* | *She often goes.* *He is never late.* |
 | **Степень** (*very, quite*) | перед прилагательным / наречием | *very good, quite well* |
-| **Оценка / предложение** (*luckily, fortunately, obviously*) | в начале | *Luckily, nobody was hurt.* |
-| **Усиление** (*just, even, only, also*) | перед глаголом; перед тем, что усиливают | *I just wanted to help.* *Even he knows.* |
+| **Оценка / предложение** (*luckily, fortunately, obviously*) | в начале | *Luckily, nobody was hurt.* — К счастью, никто не пострадал. |
+| **Усиление** (*just, even, only, also*) | перед глаголом; перед тем, что усиливают | *I just wanted to help.* — Я просто хотел помочь. *Even he knows.* — Даже он знает. |
 
 **Нельзя:** *~~I like very much it.~~* → *I like it very much.* Наречие не стоит между глаголом и прямым дополнением.
 
@@ -3462,15 +3462,15 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **fairly** | умеренно (позитивный оттенок) | *The film was fairly good.* — Фильм был неплохим. |
 | **rather** | довольно (оттенок неожиданности, часто негатив) | *It's rather expensive.* — Довольно дорого. |
 | **pretty** [разг.] | довольно | *It's pretty good.* — Вполне неплохо. |
-| **very, really** | сильно | *very good, really tired* |
-| **extremely, incredibly, terribly, awfully** [разг.] | очень сильно | *extremely difficult; awfully sorry; terribly kind* |
-| **absolutely, completely, totally, utterly** | абсолютно (неградуируемые прил.) | *absolutely wonderful; completely different* |
+| **very, really** | сильно | *very good, really tired* — очень хороший, очень уставший |
+| **extremely, incredibly, terribly, awfully** [разг.] | очень сильно | *extremely difficult; awfully sorry; terribly kind* — чрезвычайно трудно; страшно жаль; ужасно любезно |
+| **absolutely, completely, totally, utterly** | абсолютно (неградуируемые прил.) | *absolutely wonderful; completely different* — совершенно чудесный; совсем другой |
 | **so** | настолько | *I'm so tired!* — Я так устал! |
 | **too** | слишком | *too late* |
 | **enough** | достаточно (после прил.) | *good enough* |
 | **far / much** | значительно (с сравнительной) | *much better* |
-| **at all** | вообще (в отрицании) | *I don't like it at all.* |
-| **hardly, barely, scarcely** | едва | *I can hardly see.* |
+| **at all** | вообще (в отрицании) | *I don't like it at all.* — Мне это совсем не нравится. |
+| **hardly, barely, scarcely** | едва | *I can hardly see.* — Я едва вижу. |
 
 ### Quite: две стороны {level=B2}
 
@@ -3482,19 +3482,19 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | Ответ | *Quite.* — Совершенно верно. | редко |
 | *Not quite* | *I'm not quite ready.* — Я не совсем готов. | то же |
 
-В [US] *quite* слишком формально и употребляется реже; говорят *pretty good*, *really good*. В [UK] *pretty* также разговорно: *pretty good* — довольно хорошо. Практический совет: если нужна уверенность в оценке, используйте *really / very*; если хотите смягчить — *fairly / a bit / pretty*.
+В [US] в смысле «довольно» *quite* употребляют реже; говорят *pretty good*, *really good*. В [UK] *pretty* также разговорно: *pretty good* — довольно хорошо. Практический совет: если нужна уверенность в оценке, используйте *really / very*; если хотите смягчить — *fairly / a bit / pretty*.
 
 ### Hardly, barely, scarcely, rarely, seldom {level=B2}
 
-*Hardly / barely / scarcely* означают «едва, почти не» и сами несут отрицание: *I can hardly hear you.* *There was barely any food.* *Hardly anyone came.* Нельзя добавлять *not*: *~~I can't hardly hear.~~* *Rarely / seldom* — «редко»: *I rarely go out.* *Hardly ever* = «почти никогда».
+*Hardly / barely / scarcely* означают «едва, почти не» и сами несут отрицание: *I can hardly hear you.* — Я тебя едва слышу. *There was barely any food.* — Еды почти не было. *Hardly anyone came.* — Почти никто не пришёл. Нельзя добавлять *not*: *~~I can't hardly hear.~~* *Rarely / seldom* — «редко»: *I rarely go out.* — Я редко куда-то хожу. *Hardly ever* = «почти никогда».
 
 ### Too и very {level=B1}
 
-*Very* усиливает, *too* означает избыток и подразумевает проблему: *It's very hot* (констатация). *It's too hot* (слишком, чтобы…). *Too + adj + to V*: *too tired to walk.* *Too much / too many.* *Not … enough / too*: *It isn't big enough.* = *It's too small.* *Enough* после прилагательного и наречия: *fast enough, well enough*, перед существительным: *enough time.*
+*Very* усиливает, *too* означает избыток и подразумевает проблему: *It's very hot* (констатация). *It's too hot* (слишком, чтобы…). *Too + adj + to V*: *too tired to walk.* — слишком устал, чтобы идти *Too much / too many.* *Not … enough / too*: *It isn't big enough.* = *It's too small.* *Enough* после прилагательного и наречия: *fast enough, well enough*, перед существительным: *enough time.*
 
 ### Наречия-связки и оценочные {level=B2}
 
-*Actually* — на самом деле (не «в настоящее время»; см. [раздел 42](#ложные-друзья)), *obviously, apparently, evidently, basically, hopefully* (надеюсь), *frankly, honestly, clearly, definitely, certainly, probably, possibly, perhaps, maybe, presumably, supposedly, allegedly, naturally, of course, surely, actually, in fact.* *Hopefully* в значении «надеюсь» (*Hopefully he'll come*) считается разговорным, но принято.
+*Actually* — на самом деле (не «в настоящее время»; см. [раздел 42](#ложные-друзья)), *obviously, apparently, evidently, basically, hopefully* (надеюсь), *frankly, honestly, clearly, definitely, certainly, probably, possibly, perhaps, maybe, presumably, supposedly, allegedly, naturally, of course, surely, in fact.* *Hopefully* в значении «надеюсь» (*Hopefully he'll come*) считается разговорным, но принято.
 
 ### Типичные ошибки
 
@@ -3555,16 +3555,16 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 | Слово | Использование | Пример и перевод |
 |---|---|---|
-| **also** | перед глаголом, после *be* | *She also speaks French.* — Она ещё и говорит по-французски. *He is also a doctor.* |
+| **also** | перед глаголом, после *be* | *She also speaks French.* — Она ещё и говорит по-французски. *He is also a doctor.* — Он к тому же врач. |
 | **too** | в конце; в разговорной речи | *I like it too.* — Мне это тоже нравится. *Me too.* |
-| **as well** | в конце (разг. [UK]) | *She speaks Italian as well.* |
+| **as well** | в конце (разг. [UK]) | *She speaks Italian as well.* — Она говорит и по-итальянски. |
 | **either** | в отрицании в конце | *I don't like it either.* — Мне это тоже не нравится. |
 | **neither / nor** | в начале с инверсией | *Neither do I.* *Nor do I.* |
 | **even** | даже | *Even a child can do it.* — Даже ребёнок справится. *She didn't even say hello.* — Она даже не поздоровалась. |
-| **even if / even though** | даже если / хотя | *Even though it rained, we went.* |
-| **only** | только | *I only have five minutes.* *Only Tom knows.* |
-| **just** | просто; только что; ровно | *I just want to help.* *It's just what I wanted.* |
-| **still** | всё же | *It's expensive, but I'll buy it still.* |
+| **even if / even though** | даже если / хотя | *Even though it rained, we went.* — Хотя шёл дождь, мы пошли. |
+| **only** | только | *I only have five minutes.* — У меня только пять минут. *Only Tom knows.* — Знает только Том. |
+| **just** | просто; только что; ровно | *I just want to help.* — Я просто хочу помочь. *It's just what I wanted.* — Это как раз то, что я хотел. |
+| **still** | всё же | *It's expensive. Still, I'll buy it.* — Дорого. Всё же куплю. |
 
 **Положение *only* и *even* меняет смысл:** *Only I love her* (только я), *I only love her* (только люблю, не больше), *I love only her* (только её). Для письменной речи ставьте *only* перед тем словом, которое ограничиваете.
 
@@ -3572,18 +3572,18 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 | Слово | Значение | Пример |
 |---|---|---|
-| **ever** | когда-либо (в вопросах, в сравнениях) | *Have you ever been to Peru?* *the best I've ever seen* |
-| **never** | никогда (отрицание содержится в слове) | *I've never been there.* (не *~~I haven't never~~*) |
+| **ever** | когда-либо (в вопросах, в сравнениях) | *Have you ever been to Peru?* *the best I've ever seen* — лучшее, что я когда-либо видел |
+| **never** | никогда (отрицание содержится в слове) | *I've never been there.* — Я никогда там не был. (не *~~I haven't never~~*) |
 | **always, usually, often, sometimes, rarely, seldom, occasionally, frequently, normally, generally** | частота | см. [раздел 17](#порядок-слов) |
 | **once, twice, three times** | сколько раз | *twice a week* |
-| **again** | снова | *Say it again.* |
+| **again** | снова | *Say it again.* — Скажи ещё раз. |
 | **anymore** | больше | см. выше |
-| **ever since** | с тех пор | *I've lived here ever since.* |
+| **ever since** | с тех пор | *I've lived here ever since.* — С тех пор я живу здесь. |
 
 ### Типичные ошибки
 
 - *~~I have yet finished.~~* → *I haven't finished yet.* / *I've already finished.*
-- *~~Did you already eat?~~* допустимо в [US]; в [UK] *Have you eaten already?* / *yet*.
+- *Did you already eat?* нормально в [US]; в [UK] говорят *Have you eaten yet?* — Ты уже поел?
 - *~~He is yet here.~~* → *He is still here.*
 - *~~I don't know him too.~~* → *I don't know him either.*
 - *~~I too don't like it.~~* → *I don't like it either.* / *Neither do I.*
@@ -3600,7 +3600,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 | Слово | Значение | Тип | Пример и перевод |
 |---|---|---|---|
-| **for** | в течение (срок) | период | *I've lived here for five years.* — Я живу здесь пять лет. *She studied for two hours.* |
+| **for** | в течение (срок) | период | *I've lived here for five years.* — Я живу здесь пять лет. *She studied for two hours.* — Она занималась два часа. |
 | **since** | с (точка отсчёта) | момент | *I've lived here since 2020.* — Я живу здесь с 2020 года. *since Monday / since I was a child / since then* |
 | **ago** | тому назад | от настоящего | *I met him two years ago.* — Я познакомился с ним два года назад. |
 | **in** | через (будущее); в течение | период | *I'll be back in ten minutes.* — Вернусь через десять минут. *She did it in an hour.* — Она сделала это за час. |
@@ -3612,7 +3612,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **while** | пока (+ клауза) | период | *while I was waiting* |
 | **over** | на протяжении | период | *over the years / over the weekend* |
 | **throughout** | на протяжении всего | | *throughout the year* |
-| **all day / all night / the whole day** | весь день | | *I waited all day.* |
+| **all day / all night / the whole day** | весь день | | *I waited all day.* — Я прождал весь день. |
 | **for ages / for years** | сто лет | | *I haven't seen you for ages.* — Сто лет тебя не видел. |
 
 ### For и since {level=B1}
@@ -3621,7 +3621,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - **Since** + начальная точка: *since 9 o'clock, since Tuesday, since last year, since the war.*
 - Время с **Present Perfect (Continuous)** для продолжающегося: *I've known her **for** ten years.* *I've known her **since** 2015.*
 - Past Simple с *for* — закончившийся период: *I lived there for five years* (больше не живу).
-- *Since* + Past Simple в придаточном: *It's been three years since I saw him.* — Прошло три года с тех пор, как я его видел. *It's three years since I last saw him.*
+- *Since* + Past Simple в придаточном: *It's been three years since I saw him.* — Прошло три года с тех пор, как я его видел. *It's three years since I last saw him.* — Прошло три года с тех пор, как я видел его в последний раз.
 
 **«For» в будущем и намерении:** *I'm going to Paris for a week.* — Я еду в Париж на неделю. *I'll be away for a month.* — Меня не будет месяц.
 
@@ -3635,7 +3635,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | Пример | *during the lesson* | *while I was reading* |
 | | *He fell asleep during the film.* — Он заснул во время фильма. | *He fell asleep while we were watching the film.* — Он заснул, пока мы смотрели фильм. |
 
-**For** — сколько длилось; **during** — когда произошло: *I slept for two hours during the afternoon.* — Я проспал два часа в течение дня.
+**For** — сколько длилось; **during** — когда произошло: *I slept for two hours during the afternoon.* — Днём я проспал два часа.
 
 ### In, on, at (время) {level=A2}
 
@@ -3650,10 +3650,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### By, until, before {level=B1}
 
-- **by** — не позже: *Send it by Friday.* (может быть раньше).
-- **until / till** — продолжается до: *I'll wait until Friday.* (ждёт всю неделю).
-- **before** — до: *before six; before I left.*
-- *By the time* + придаточное: *By the time I arrived, it was over.*
+- **by** — не позже: *Send it by Friday.* — Отправь к пятнице. (может быть раньше).
+- **until / till** — продолжается до: *I'll wait until Friday.* — Я подожду до пятницы. (ждёт всю неделю).
+- **before** — до: *before six; before I left.* — до шести; до того как я ушёл
+- *By the time* + придаточное: *By the time I arrived, it was over.* — Когда я приехал, всё уже кончилось.
 - *Until* + отрицание: *He didn't come until noon.* — Он пришёл только в полдень.
 
 ### Last / next / this / the other day {level=A2}
@@ -3703,21 +3703,21 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 | Предлог | Значение | Пример и перевод |
 |---|---|---|
-| **to** | к, в (цель) | *Go to the shop.* *I'm going to London.* |
+| **to** | к, в (цель) | *Go to the shop.* — Сходи в магазин. *I'm going to London.* — Я еду в Лондон. |
 | **into** | внутрь | *She walked into the room.* — Она вошла в комнату. |
 | **out of** | из | *He got out of the car.* — Он вышел из машины. |
 | **onto** | на (поверхность) | *The cat jumped onto the table.* — Кошка прыгнула на стол. |
-| **off** | с (поверхности) | *He fell off the bike.* |
-| **from** | из, от | *I come from Russia.* *a train from Paris* |
-| **towards** | в сторону | *He walked towards me.* |
-| **through** | через (внутри) | *We drove through the tunnel.* |
-| **across** | поперёк, через (поверхность) | *She walked across the street.* *a bridge across the river* |
-| **over** | через, над | *He jumped over the fence.* *a plane over the city* |
-| **along** | вдоль | *We walked along the beach.* |
+| **off** | с (поверхности) | *He fell off the bike.* — Он упал с велосипеда. |
+| **from** | из, от | *I come from Russia.* — Я из России. *a train from Paris* |
+| **towards** | в сторону | *He walked towards me.* — Он шёл ко мне. |
+| **through** | через (внутри) | *We drove through the tunnel.* — Мы проехали через туннель. |
+| **across** | поперёк, через (поверхность) | *She walked across the street.* — Она перешла улицу. *a bridge across the river* |
+| **over** | через, над | *He jumped over the fence.* — Он перепрыгнул через забор. *a plane over the city* |
+| **along** | вдоль | *We walked along the beach.* — Мы гуляли вдоль пляжа. |
 | **past** | мимо | *Go past the bank.* — Проезжайте мимо банка. |
-| **around / round** | вокруг | *We sat around the table.* |
+| **around / round** | вокруг | *We sat around the table.* — Мы сидели вокруг стола. |
 | **up / down** | вверх / вниз | *up the stairs, down the road* |
-| **away from** | прочь от | *Keep away from the edge.* |
+| **away from** | прочь от | *Keep away from the edge.* — Держись подальше от края. |
 | **home** (наречие) | домой | *I went home.* (без *to*) |
 | **there / here** | туда / сюда | *Go there.* (без *to*) |
 
@@ -3728,7 +3728,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **above** | выше (не касаясь) | *The picture is above the sofa.* — Картина над диваном. |
 | **over** | над, поверх | *a bridge over the river; put a blanket over her* |
 | **under** | под | *under the table; under the bridge* |
-| **below** | ниже (уровня) | *below sea level; Their flat is below ours.* |
+| **below** | ниже (уровня) | *below sea level; Their flat is below ours.* — ниже уровня моря; Их квартира под нашей. |
 | **beneath** | под (книжно) | *beneath the surface* |
 | **underneath** | прямо под | *underneath the bed* |
 | **on top of** | на вершине | *on top of the hill* |
@@ -3751,11 +3751,11 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Between и among {level=B1}
 
-*Between* — два предмета или чётко разграниченные: *between London and Paris; between the houses.* *Among* — не отдельные, группа: *among friends; among the trees.* *Between* допустим и для нескольких чётко названных: *negotiations between the three countries.*
+*Between* — два предмета или чётко разграниченные: *between London and Paris; between the houses.* *Among* — не отдельные, группа: *among friends; among the trees.* *Between* допустим и для нескольких чётко названных: *negotiations between the three countries.* — переговоры между тремя странами
 
 ### Beside и besides {level=B1}
 
-*Beside* = рядом: *beside me*. *Besides* = кроме того, помимо: *Besides, it's late. Who came besides Tom?* *Except* = исключая: *Everyone came except Tom.* *But* = кроме (после *all, everyone, nothing, nobody*): *nothing but the truth.*
+*Beside* = рядом: *beside me*. *Besides* = кроме того, помимо: *Besides, it's late. Who came besides Tom?* *Except* = исключая: *Everyone came except Tom.* *But* = кроме (после *all, everyone, nothing, nobody*): *nothing but the truth.* — ничего кроме правды
 
 ### [UK] и [US]: различия в предлогах {level=B2}
 
@@ -3777,7 +3777,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | *a quarter to six* | *a quarter of six / till six* | без пятнадцати шесть |
 | *to meet someone* | *to meet with someone* | встретиться с |
 | *check something* | *check on / check out something* | проверить |
-| *visit someone* | *visit with someone* | навестить |
+| *visit someone* | *visit someone*; *visit with someone* — поболтать | навестить |
 | *protest against* | *protest* (прямое дополнение) | протестовать против |
 
 ### Устойчивые сочетания места {level=B1}
@@ -3809,33 +3809,33 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 | Сочетание | Перевод | Пример |
 |---|---|---|
-| **depend on** | зависеть от | *It depends on the weather.* |
-| **rely on** | полагаться на | *You can rely on me.* |
-| **believe in** | верить в | *I believe in you.* (но *believe someone* — верить кому-то) |
-| **listen to** | слушать | *Listen to me.* |
-| **look at** | смотреть на | *Look at this!* |
-| **look for** | искать | *I'm looking for my keys.* |
-| **wait for** | ждать | *Wait for me.* |
+| **depend on** | зависеть от | *It depends on the weather.* — Это зависит от погоды. |
+| **rely on** | полагаться на | *You can rely on me.* — Ты можешь на меня положиться. |
+| **believe in** | верить в | *I believe in you.* — Я в тебя верю. (но *believe someone* — верить кому-то) |
+| **listen to** | слушать | *Listen to me.* — Послушай меня. |
+| **look at** | смотреть на | *Look at this!* — Посмотри на это! |
+| **look for** | искать | *I'm looking for my keys.* — Я ищу ключи. |
+| **wait for** | ждать | *Wait for me.* — Подожди меня. |
 | **ask for** | просить (что-то) | *ask for help; ask for the bill* |
 | **ask** (без предлога) | спросить | *ask a question; ask him* |
-| **pay for** | платить за | *I'll pay for dinner.* (но *pay the bill / pay him*) |
-| **think of / about** | думать о | *What do you think of it?* — Что ты об этом думаешь? *I'm thinking about moving.* |
+| **pay for** | платить за | *I'll pay for dinner.* — Я заплачу за ужин. (но *pay the bill / pay him*) |
+| **think of / about** | думать о | *What do you think of it?* — Что ты об этом думаешь? *I'm thinking about moving.* — Я думаю о переезде. |
 | **talk to / with** | разговаривать с | *talk to a friend* |
 | **speak to / with** | говорить с | *speak to the manager* |
-| **laugh at** | смеяться над | *Don't laugh at him.* |
-| **smile at** | улыбаться | *She smiled at me.* |
+| **laugh at** | смеяться над | *Don't laugh at him.* — Не смейся над ним. |
+| **smile at** | улыбаться | *She smiled at me.* — Она мне улыбнулась. |
 | **shout at / to** | кричать на / крикнуть | *shout at someone (злость)*; *shout to someone (чтобы услышал)* |
-| **belong to** | принадлежать | *This belongs to me.* |
+| **belong to** | принадлежать | *This belongs to me.* — Это принадлежит мне. |
 | **apply for / to** | подавать заявку на / обращаться в | *apply for a job; apply to a university* |
-| **agree with / to / on** | соглашаться с (человеком) / на (предложение) / по (вопросу) | *I agree with you. We agreed on the price. She agreed to help.* |
+| **agree with / to / on** | соглашаться с (человеком) / на (предложение) / по (вопросу) | *I agree with you.* — Я с тобой согласен. *He agreed to the plan.* — Он согласился на этот план. *We agreed on the price.* — Мы договорились о цене. |
 | **arrive at / in** | прибывать в | *arrive at the station; arrive in London* |
 | **suffer from** | страдать от | *suffer from a cold* |
 | **die of / from** | умирать от | *die of cancer; die from an injury* |
 | **complain about / of** | жаловаться на | *complain about the noise* |
-| **worry about** | беспокоиться о | *Don't worry about it.* |
-| **care about / for** | заботиться о / любить | *I care about you. I don't care for fish.* |
+| **worry about** | беспокоиться о | *Don't worry about it.* — Не беспокойся об этом. |
+| **care about / for** | быть небезразличным / ухаживать; любить | *I care about you.* — Ты мне небезразличен. *She cares for her mother.* — Она ухаживает за матерью. *I don't care for fish.* — Я не люблю рыбу. |
 | **succeed in** | преуспеть в | *succeed in business* |
-| **insist on** | настаивать на | *He insisted on paying.* |
+| **insist on** | настаивать на | *He insisted on paying.* — Он настоял на том, чтобы заплатить. |
 | **consist of** | состоять из | *consist of three parts* |
 | **spend on** | тратить на | *spend money on food* |
 | **prevent … from** | мешать | *prevent him from leaving* |
@@ -3845,7 +3845,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **apologise (to … ) for** | извиняться за | *apologise for being late* |
 | **remind … of / about** | напоминать о | *remind me of home; remind me about the meeting* |
 | **translate … into** | переводить на | *translate into English* |
-| **object to** | возражать против | *I object to being treated like that.* |
+| **object to** | возражать против | *I object to being treated like that.* — Я против того, чтобы со мной так обращались. |
 
 ### Глаголы без предлога {level=B1}
 
@@ -3893,7 +3893,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **late for** | опоздавший | *late for school* |
 | **ready for** | готов к | *ready for the exam* |
 | **made of / from / by / in** | сделан из / из (преобразование) / кем / где | *made of wood; made from grapes; made by Tom; made in Japan* |
-| **kind / nice / generous / rude / stupid / silly / clever of** (+ человек) | *It was kind of you to help.* — Любезно с вашей стороны было помочь. |
+| **kind / nice / generous / rude / stupid / silly / clever of** (+ человек) | любезно, грубо, глупо… с чьей-то стороны | *It was kind of you to help.* — Любезно с вашей стороны было помочь. |
 
 ### Существительное + предлог {level=B1}
 
@@ -3921,7 +3921,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **chance / opportunity of / to** | *a chance of winning; a chance to win* |
 | **cure for** | *a cure for cancer* |
 | **advantage of / disadvantage of** | *the advantages of living here* |
-| **in charge of / in favour of / on behalf of / in terms of / in addition to / at the expense of / with regard to / as a result of / because of / due to / thanks to / instead of / apart from / according to / in spite of / regardless of** | составные предлоги: *according to the news; because of the rain; thanks to you; instead of coffee; apart from this.* |
+| **in charge of / in favour of / on behalf of / in terms of / in addition to / at the expense of / with regard to / as a result of / because of / due to / thanks to / instead of / apart from / according to / in spite of / regardless of** | составные предлоги: *according to the news; because of the rain; thanks to you; instead of coffee; apart from this.* — согласно новостям; из-за дождя; благодаря тебе; вместо кофе; кроме этого |
 
 ### Выражения с предлогом {level=B1}
 
@@ -3929,7 +3929,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Предлог в конце {level=B2}
 
-В английском допустим, а в разговорной речи предпочтителен, предлог в конце вопроса и придаточного: *What are you looking at? Who is she talking to? That's what I'm afraid of. The people I work with.* Предложное сочетание не разрывается: *~~At what are you looking?~~* (устаревшее и неестественное в разговоре).
+В английском допустим, а в разговорной речи предпочтителен, предлог в конце вопроса и придаточного: *What are you looking at? Who is she talking to? That's what I'm afraid of. The people I work with.* Предлог в начале (*At what are you looking?*) грамматически возможен, но в разговоре звучит неестественно.
 
 ### Типичные ошибки
 
@@ -3957,37 +3957,37 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 | Слово | Регистр | Пример и перевод |
 |---|---|---|
-| **and** | нейтр. | *I like tea and coffee.* |
-| **also** | нейтр. | *She is also a pilot.* |
-| **too / as well** | разг. | *I'll come too.* |
+| **and** | нейтр. | *I like tea and coffee.* — Я люблю чай и кофе. |
+| **also** | нейтр. | *She is also a pilot.* — Она к тому же лётчица. |
+| **too / as well** | разг. | *I'll come too.* — Я тоже приду. |
 | **besides** | разг. | *It's late; besides, I'm tired.* — Поздно, к тому же я устал. |
-| **in addition (to)** | формальн. | *In addition, we offer free delivery.* |
+| **in addition (to)** | формальн. | *In addition, we offer free delivery.* — Кроме того, мы предлагаем бесплатную доставку. |
 | **moreover / furthermore** | формальн. | *Moreover, the plan is cheap.* — Более того, план недорог. |
-| **what's more** | разг. | *It's fast, and what's more, it's cheap.* |
+| **what's more** | разг. | *It's fast, and what's more, it's cheap.* — Это быстро и, более того, дёшево. |
 | **on top of that** | разг. | *On top of that, he lost his job.* — Вдобавок он потерял работу. |
-| **not only … but also** | | *Not only is it cheap, but it's also fast.* |
-| **as well as** | | *She speaks French as well as Spanish.* |
-| **plus** | разг. | *It's good, plus it's cheap.* |
+| **not only … but also** | | *Not only is it cheap, but it's also fast.* — Это не только дёшево, но и быстро. |
+| **as well as** | | *She speaks French as well as Spanish.* — Она говорит не только по-испански, но и по-французски. |
+| **plus** | разг. | *It's good, plus it's cheap.* — Это хорошо, плюс недорого. |
 
 ### Противопоставление {level=B1}
 
 | Слово | Тип | Пример и перевод |
 |---|---|---|
-| **but** | нейтр. | *I like it, but it's expensive.* |
+| **but** | нейтр. | *I like it, but it's expensive.* — Мне нравится, но это дорого. |
 | **however** | формальн. | *The plan is good; however, it's expensive.* — Однако дорого. |
 | **although / though / even though** | придаточное | *Although it rained, we went.* — Хотя шёл дождь, мы пошли. *Even though she was tired…* |
 | **though** | в конце, разг. | *It's expensive. I like it, though.* — Но мне нравится. |
 | **while / whereas** | противопоставление | *He likes tea, whereas she likes coffee.* — Он любит чай, а она кофе. |
-| **despite / in spite of** + сущ. / V-ing | | *Despite the rain, we went.* *In spite of being tired…* |
+| **despite / in spite of** + сущ. / V-ing | | *Despite the rain, we went.* — Несмотря на дождь, мы пошли. *In spite of being tired…* |
 | **despite the fact that / in spite of the fact that** | | *Despite the fact that it rained…* |
 | **nevertheless / nonetheless** | формальн. | *It was hard; nevertheless, we succeeded.* — Тем не менее. |
-| **on the other hand** | | *On the one hand it's cheap; on the other hand it's slow.* |
-| **yet** | | *simple yet effective* |
+| **on the other hand** | | *On the one hand it's cheap; on the other hand it's slow.* — С одной стороны, это дёшево, с другой — медленно. |
+| **yet** | | *simple yet effective* — просто, но эффективно |
 | **still** | | *It was raining. Still, we went.* — Всё же. |
-| **even so / all the same / just the same** | | *Even so, I'd go.* |
-| **instead / instead of** | | *I'll have tea instead.* *Instead of coffee…* |
+| **even so / all the same / just the same** | | *Even so, I'd go.* — Даже так я бы пошёл. |
+| **instead / instead of** | | *I'll have tea instead.* — Я лучше выпью чаю. *Instead of coffee…* |
 | **on the contrary** | | *It's not easy. On the contrary, it's very hard.* — Напротив. |
-| **otherwise / or else** | | *Hurry, otherwise you'll be late.* |
+| **otherwise / or else** | | *Hurry, otherwise you'll be late.* — Поспеши, иначе опоздаешь. |
 | **rather** | | *rather than* |
 
 **Although и despite.** *Although* + клауза; *despite / in spite of* + существительное или *-ing*. *~~Despite it rained~~* → *Despite the rain / Although it rained.* *Though* — разговорный вариант *although* и может стоять в конце.
@@ -3996,16 +3996,16 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 | Слово | Использование | Пример и перевод |
 |---|---|---|
-| **because** | + клауза | *I stayed because I was tired.* |
+| **because** | + клауза | *I stayed because I was tired.* — Я остался, потому что устал. |
 | **because of** | + сущ. | *because of the rain* |
 | **since / as** | + клауза (причина известна) | *Since you're here, help me.* — Раз ты здесь, помоги. |
-| **for** | формальн., после запятой | *He was tired, for he had worked all day.* |
-| **due to / owing to / thanks to / on account of** | + сущ. | *The train was late due to snow.* |
+| **for** | формальн., после запятой | *He was tired, for he had worked all day.* — Он устал, ибо весь день работал. |
+| **due to / owing to / thanks to / on account of** | + сущ. | *The train was late due to snow.* — Поезд опоздал из-за снега. |
 | **so** | следствие | *It was late, so I went home.* — Было поздно, поэтому я пошёл домой. |
-| **therefore / thus / hence / consequently / as a result / accordingly** | формальн. | *The road was closed; therefore, we went round.* |
+| **therefore / thus / hence / consequently / as a result / accordingly** | формальн. | *The road was closed; therefore, we went round.* — Дорога была закрыта, поэтому мы поехали в объезд. |
 | **that's why** | разг. | *That's why I'm here.* — Вот почему я здесь. |
-| **so … that / such … that** | | *so tired that he fell asleep* |
-| **in order to / so as to / so that** | цель | *I left early to avoid the traffic.* |
+| **so … that / such … that** | | *so tired that he fell asleep* — так устал, что заснул |
+| **in order to / so as to / so that** | цель | *I left early to avoid the traffic.* — Я выехал рано, чтобы не попасть в пробку. |
 
 ### Последовательность, уточнение, обобщение {level=B1}
 
@@ -4046,19 +4046,19 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **so** | итак, значит | *So, what's next?* — Итак, что дальше? |
 | **anyway** | в любом случае; ладно | *Anyway, let's go.* — Ладно, пошли. |
 | **actually** | вообще-то | *Actually, I'm busy.* — Вообще-то я занят. |
-| **basically** | в общем | *Basically, it's simple.* |
-| **I mean** | то есть | *I mean, it's fine, but…* |
-| **you know** | знаешь | *It was, you know, weird.* |
-| **right** | хорошо | *Right, let's start.* |
-| **okay** | ладно | *Okay, I get it.* |
-| **look** | слушай | *Look, I'm sorry.* |
-| **to be honest / frankly** | по правде | *To be honest, I didn't like it.* |
+| **basically** | в общем | *Basically, it's simple.* — В общем, это просто. |
+| **I mean** | то есть | *I mean, it's fine, but…* — То есть это нормально, но… |
+| **you know** | знаешь | *It was, you know, weird.* — Это было, знаешь, странно. |
+| **right** | хорошо | *Right, let's start.* — Так, начинаем. |
+| **okay** | ладно | *Okay, I get it.* — Ладно, понял. |
+| **look** | слушай | *Look, I'm sorry.* — Слушай, извини. |
+| **to be honest / frankly** | по правде | *To be honest, I didn't like it.* — Честно говоря, мне не понравилось. |
 | **sort of / kind of** | вроде; в некотором роде | *It's kind of weird.* — Это странновато. |
 | **like** | как бы; вроде | *It's, like, really big.* [разг.] |
 | **I guess** | полагаю | [US] |
 | **I suppose** | полагаю | [UK] |
 | **after all** | в конце концов | *After all, he's a child.* — Он ведь ребёнок. |
-| **mind you** [UK] | впрочем | *Mind you, it was cheap.* |
+| **mind you** [UK] | впрочем | *Mind you, it was cheap.* — Впрочем, это было дёшево. |
 
 ### Типичные ошибки
 
@@ -4069,9 +4069,8 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *~~At the end, I decided…~~* → *In the end, I decided…* (итог); *at the end of the film* (конец).
 - *~~In my mind~~* → *In my opinion.*
 - *~~As a conclusion~~* → *In conclusion.*
-- *~~Also, ...~~* в начале письменного предложения допустимо, но *In addition* — формальнее.
-- *~~So that's why.~~* — тавтология.
-- *~~Moreover, but~~* — нельзя сочетать.
+- *Also* в начале письменного предложения допустимо, но *In addition* формальнее.
+- *Moreover* и *but* рядом не ставят: первое добавляет довод, второе противопоставляет.
 
 ## 38. Пары, которые путают: близкие слова и сочетания {#пары}
 
@@ -4105,7 +4104,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Maybe, perhaps, possibly {level=B1}
 
-*Maybe* (разг.) и *perhaps* (нейтрально, чуть формальнее) — «может быть»: *Maybe he's right.* *Perhaps we should go.* *Possibly* — вероятность по обстоятельствам: *I can possibly help.* — Я, возможно, смогу помочь. *May be* (два слова) — глагол: *It may be true.* *Probably* — вероятнее, чем *maybe*: *He'll probably come.*
+*Maybe* (разг.) и *perhaps* (нейтрально, чуть формальнее) — «может быть»: *Maybe he's right.* — Может быть, он прав. *Perhaps we should go.* — Возможно, нам пора. *Possibly* — «возможно, пожалуй»: *It's possibly the best film of the year.* — Это, пожалуй, лучший фильм года. *May be* (два слова) — глагол: *It may be true.* — Возможно, это правда. *Probably* — вероятнее, чем *maybe*: *He'll probably come.* — Он, вероятно, придёт.
 
 ### Other, another, the other, others, the others {level=B1}
 
@@ -4113,19 +4112,19 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 |---|---|---|
 | **another** (an + other) | ещё один / другой (из неопределённых) | *Can I have another cup?* — Можно ещё чашку? |
 | **other** | другие (мн.) + сущ. | *other people, other things* |
-| **the other** | второй (из двух), оставшийся | *One is red, the other is blue.* |
-| **others** | другие (без сущ.) | *Some like it, others don't.* |
-| **the others** | остальные | *Two came; the others stayed.* |
+| **the other** | второй (из двух), оставшийся | *One is red, the other is blue.* — Один красный, другой синий. |
+| **others** | другие (без сущ.) | *Some like it, others don't.* — Одним нравится, другим нет. |
+| **the others** | остальные | *Two came; the others stayed.* — Двое пришли, остальные остались. |
 | **every other** | через один | *every other day* |
 
 ### Like, as, such as {level=B1}
 
-- **Like** + существительное — «как, подобно» (сравнение): *She sings like a bird.* — Она поёт как птица. *It looks like rain.*
+- **Like** + существительное — «как, подобно» (сравнение): *She sings like a bird.* — Она поёт как птица. *It looks like rain.* — Похоже, будет дождь.
 - **As** — «в качестве, как (роль)», «так же, как»: *She works as a nurse.* — Она работает медсестрой. *As I said, …* — Как я говорил. *As a child, I lived in Rome.* — В детстве…
 - **Such as / like** — «такие как»: *fruit such as apples and pears.*
 - **Like** (разг., [US]) как союз: *It's like I said.* — допустимо в [US] разг.
 - **What … like?** — Какой? *What's the weather like?* — Какая погода? *What is she like?* — Что она за человек? (≠ *How is she?* — как её дела).
-- **Be like / look like / feel like**: *It looks like a snake.* *I feel like a coffee.* — Хочется кофе. *I feel like going out.*
+- **Be like / look like / feel like**: *It looks like a snake.* — Это похоже на змею. *I feel like a coffee.* — Хочется кофе. *I feel like going out.* — Мне хочется куда-нибудь сходить.
 
 ### Else, other {level=B1}
 
@@ -4139,19 +4138,19 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 | Слово | Значение | Пример и перевод |
 |---|---|---|
-| **finally** | наконец, последний пункт списка | *Finally, he arrived.* *Finally, add the salt.* |
+| **finally** | наконец, последний пункт списка | *Finally, he arrived.* — Наконец он приехал. *Finally, add the salt.* — В конце добавьте соль. |
 | **at last** | наконец-то (долгожданное) | *At last! The bus is here.* — Наконец-то! |
-| **in the end** | в итоге | *In the end, we stayed home.* |
+| **in the end** | в итоге | *In the end, we stayed home.* — В итоге мы остались дома. |
 | **eventually** | в конце концов (после долгого) | *Eventually, he understood.* — Eventually ≠ «в случае, если» (ложный друг: рус. *эвентуально*). |
 | **at the end of** | в конце (чего-то) | *at the end of the film* |
 
 ### Lately, recently, latest, last, late {level=B1}
 
-- *Lately* — в последнее время (с Present Perfect): *I've been tired lately.*
-- *Recently* — недавно: *I recently saw him.* / *I've seen him recently.*
-- *The latest* — самый новый: *the latest news.*
-- *Last* — последний; прошлый: *the last bus; last year.*
-- *Late* — поздно / покойный: *the late Mr Smith.*
+- *Lately* — в последнее время (с Present Perfect): *I've been tired lately.* — В последнее время я чувствую усталость.
+- *Recently* — недавно: *I recently saw him.* — Я недавно его видел. / *I've seen him recently.*
+- *The latest* — самый новый: *the latest news.* — последние новости
+- *Last* — последний; прошлый: *the last bus; last year.* — последний автобус; в прошлом году
+- *Late* — поздно / покойный: *the late Mr Smith.* — покойный мистер Смит
 - *Lately* ≠ *late.*
 
 ### Actual, current, real, present {level=B1}
@@ -4172,8 +4171,8 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **electrical** | относящийся к электричеству: *electrical engineer* |
 | **classic** | образцовый: *a classic example* |
 | **classical** | классический (жанр): *classical music* |
-| **continual** | периодический | *continual interruptions* |
-| **continuous** | непрерывный | *continuous noise* |
+| **continual** | то и дело повторяющийся: *continual interruptions* |
+| **continuous** | непрерывный: *continuous noise* |
 
 ### Hope, wish, expect, wait {level=B1}
 
@@ -4185,7 +4184,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *~~I will do it eventually~~* (если нужно «в случае чего») → *if necessary.*
 - *~~She is sympathetic to me~~* — в значении «симпатичная» → *She is nice / likeable.* (*sympathetic* — сочувствующий).
 - *~~Lately I saw him.~~* → *Recently I saw him.* / *I've seen him lately.*
-- *~~What does she look like?~~* — правильно (внешность); *What is she like?* (характер). *How does she look?* — как она выглядит сейчас (самочувствие / настроение).
+- Три похожих вопроса: *What does she look like?* — какая у неё внешность; *What is she like?* — какой у неё характер; *How does she look?* — как она выглядит сейчас (самочувствие, настроение).
 
 ## 39. Each, every, all, whole, any, some {#each-every}
 
@@ -4198,13 +4197,13 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | Значение | каждый по отдельности | каждый без исключений | все вместе |
 | Число | ед. | ед. | мн. / неисчисл. |
 | Количество | из двух и более | из трёх и более | любое |
-| Пример | *Each child has a book.* | *Every child has a book.* | *All the children have books.* |
+| Пример | *Each child has a book.* — У каждого ребёнка есть книга. | *Every child has a book.* — У каждого ребёнка есть книга. | *All the children have books.* — У всех детей есть книги. |
 | С *of* | *each of the children* | — (*every one of them*) | *all of the children / all the children* |
 | Одиночное | *Each of them has…* | *Every one of them has…* | *All of them have…* |
 
 **Every** подчёркивает «все без исключения»; **each** — «по отдельности»; в большинстве случаев они взаимозаменяемы.
 
-*Every* + период: *every day, every week, every two hours, every few days, every other day, every now and then.* *Each* может стоять после существительного: *They each have a book.*
+*Every* + период: *every day, every week, every two hours, every few days, every other day, every now and then.* *Each* может стоять после существительного: *They each have a book.* — У каждого из них есть книга.
 
 ### Whole, all, entire {level=B1}
 
@@ -4212,10 +4211,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *The whole of London* = *all of London*.
 - *All the day* — устаревшее.
 - *The whole cake / all the cake* — весь торт.
-- *Whole* перед существительным с артиклем: *the whole story, a whole week.*
-- *Entire* — полный (формально): *the entire population.*
+- *Whole* перед существительным с артиклем: *the whole story, a whole week.* — вся история, целая неделя
+- *Entire* — полный (формально): *the entire population.* — всё население
 - *Whole numbers* — целые числа; *as a whole* — в целом.
-- *Всё* — *everything / all*: *Everything is ready. That's all. All I want is peace.*
+- *Всё* — *everything / all*: *Everything is ready. That's all. All I want is peace.* — Всё готово. Это всё. Всё, чего я хочу, — это покой.
 
 ### Anyone, someone, everyone; anybody, somebody, everybody {level=B1}
 
@@ -4223,7 +4222,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Whichever, whatever, whoever, wherever, however {level=B2}
 
-*You can have whichever you like.* — Бери какой хочешь. *Whatever you do, don't panic.* *Whoever called, tell them I'm out.* *Wherever you go, I'll follow.* *However you look at it…* — Как бы ты ни смотрел на это…
+*You can have whichever you like.* — Бери какой хочешь. *Whatever you do, don't panic.* — Что бы ты ни делал, не паникуй. *Whoever called, tell them I'm out.* — Кто бы ни звонил, скажи, что меня нет. *Wherever you go, I'll follow.* — Куда бы ты ни пошёл, я пойду за тобой. *However you look at it…* — Как бы ты ни смотрел на это…
 
 ### Типичные ошибки
 
@@ -4253,7 +4252,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Awkward {level=B2}
 
-*Неловкий, неудобный, неуклюжий*: *an awkward silence* — неловкое молчание; *an awkward question* — неудобный вопрос; *an awkward position* — неудобная поза; *an awkward moment*; *to feel awkward* — чувствовать себя неловко; *awkward to carry* — неудобный для переноски. *Не «трудный» вообще и не «неуклюжий» в простом смысле.*
+*Неловкий, неудобный, неуклюжий*: *an awkward silence* — неловкое молчание; *an awkward question* — неудобный вопрос; *an awkward position* — неудобная поза; *an awkward moment*; *to feel awkward* — чувствовать себя неловко; *awkward to carry* — неудобный для переноски.
 
 ### Cosy / cozy {level=B2}
 
@@ -4264,8 +4263,8 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | Значение | Пример и перевод |
 |---|---|
 | **значить (глагол)** | *What does this mean?* — Что это значит? *I mean it.* — Я говорю серьёзно. |
-| **иметь в виду** | *I didn't mean to hurt you.* — Я не хотел тебя обидеть. *What do you mean?* |
-| **злой, скупой [прилаг.]** | *Don't be mean!* — Не будь вредным! [US] злой; [UK] скупой: *He's mean with money.* |
+| **иметь в виду** | *I didn't mean to hurt you.* — Я не хотел тебя обидеть. *What do you mean?* — Что ты имеешь в виду? |
+| **злой, скупой [прилаг.]** | *Don't be mean!* — Не будь вредным! [US] злой; [UK] скупой: *He's mean with money.* — Он прижимистый. |
 | **средний** | *the mean temperature; the arithmetic mean* |
 | **means** | средство: *a means of transport* |
 | **by all means** | конечно, пожалуйста |
@@ -4273,11 +4272,11 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Deal {level=B2}
 
-*A great deal of* — много. *Deal with* — иметь дело; справляться. *It's a deal!* — Договорились! *Big deal!* — Подумаешь! (иронично). *What's the deal?* — В чём дело? *Deal* (карты) — сдавать. *Fair deal, raw deal.* *Wheeler-dealer.*
+*A great deal of* — много. *Deal with* — иметь дело; справляться. *It's a deal!* — Договорились! *Big deal!* — Подумаешь! (иронично). *What's the deal?* — В чём дело? *Deal* (карты) — сдавать. *A fair deal* — честная сделка; *a raw deal* — несправедливое обращение; *a wheeler-dealer* — делец, махинатор.
 
 ### Handle {level=B2}
 
-*Управлять, справляться, обращаться, трогать*: *I can handle it.* — Я справлюсь. *Handle with care.* — Осторожно, хрупкое. *He can't handle stress.* *The shop handles imports.* *a door handle* — дверная ручка.
+*Управлять, справляться, обращаться, трогать*: *I can handle it.* — Я справлюсь. *Handle with care.* — Осторожно, хрупкое. *He can't handle stress.* — Он не справляется со стрессом. *The shop handles imports.* *a door handle* — дверная ручка.
 
 ### Issue {level=B2}
 
@@ -4286,7 +4285,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **вопрос, проблема** | *a social issue; the main issue; raise an issue* |
 | **выпуск (журнала)** | *the May issue* |
 | **выдавать** | *issue a visa / a passport* |
-| **выходить** | *issue a statement* |
+| **выступить с (заявлением)** | *issue a statement* |
 | **проблемы (эвфемизм)** | *He has issues.* [US разг.] — У него проблемы с головой / с психикой. |
 | **at issue** | предмет обсуждения |
 
@@ -4304,11 +4303,11 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Accountability, responsibility, liability {level=C1}
 
-*Responsibility* — ответственность (моральная, должностная); *accountability* — подотчётность; *liability* — юридическая ответственность, обязательство; *blame* — вина; *guilt* — вина (чувство / юридическая); *fault* — вина (причина ошибки): *It's not my fault.*
+*Responsibility* — ответственность (моральная, должностная); *accountability* — подотчётность; *liability* — юридическая ответственность, обязательство; *blame* — вина; *guilt* — вина (чувство / юридическая); *fault* — вина (причина ошибки): *It's not my fault.* — Это не моя вина.
 
 ### Closure, empower, mindset {level=C1}
 
-- **Closure** — завершённость, «закрытие гештальта»: *I need closure.* Также закрытие предприятия.
+- **Closure** — завершённость, «закрытие гештальта»: *I need closure.* — Мне нужно поставить точку. Также закрытие предприятия.
 - **Empower** — наделять полномочиями, вдохновлять: *empower women.* *Empowerment.*
 - **Mindset** — склад ума, установка: *a growth mindset.*
 - **Cutting-edge, state-of-the-art** — передовой.
@@ -4320,7 +4319,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 ### Decent, proper, appropriate, suitable {level=B2}
 
 - **decent** — приличный, порядочный: *a decent job; decent people; Are you decent?* (одет ли).
-- **proper** — подходящий, настоящий: *a proper meal; the proper way.*
+- **proper** — подходящий, настоящий: *a proper meal; the proper way.* — нормальная еда; правильный способ
 - **appropriate** — уместный.
 - **suitable** — подходящий.
 - **adequate** — достаточный.
@@ -4328,23 +4327,23 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Pretend, claim, allege, intend, mean to {level=B2}
 
-*Pretend* — притворяться: *He pretended to be ill.* *Claim* — утверждать; требовать: *claim benefits; claim to be an expert.* *Intend* — намереваться. *Pretend* не значит «претендовать» (*claim, aspire to*).
+*Pretend* — притворяться: *He pretended to be ill.* — Он притворился больным. *Claim* — утверждать; требовать: *claim benefits; claim to be an expert.* *Intend* — намереваться. *Pretend* не значит «претендовать» (*claim, aspire to*).
 
 ### Familiar, acquainted, used {level=B2}
 
-*Familiar with* — знаком с (предметом); *familiar to* — знаком (кому): *The name is familiar to me.* *Acquainted with* — знаком (формально, о людях).
+*Familiar with* — знаком с (предметом); *familiar to* — знаком (кому): *The name is familiar to me.* — Это имя мне знакомо. *Acquainted with* — знаком (формально, о людях).
 
 ### Competent, qualified, skilled, experienced {level=B2}
 
-*Competent* — компетентный; *skilled* — квалифицированный; *experienced* — опытный; *qualified* — имеющий квалификацию; *proficient* — свободно владеющий; *fluent* — бегло.
+*Competent* — компетентный; *skilled* — квалифицированный; *experienced* — опытный; *qualified* — имеющий квалификацию; *proficient* — свободно владеющий; *fluent* — бегло говорящий.
 
 ### Realise, understand, notice, recognise {level=B2}
 
-*Realise* — осознать (внезапно): *I realised I was wrong.* — Я понял, что ошибался. *Understand* — понимать. *Recognise* — узнать (кого-то знакомого): *I didn't recognise him.*
+*Realise* — осознать (внезапно): *I realised I was wrong.* — Я понял, что ошибался. *Understand* — понимать. *Recognise* — узнать (кого-то знакомого): *I didn't recognise him.* — Я его не узнал.
 
 ### Trip, travel, journey, voyage, tour, excursion, commute {level=B2}
 
-- **trip** — поездка (туда и обратно): *a business trip; a day trip.*
+- **trip** — поездка (туда и обратно): *a business trip; a day trip.* — командировка; поездка на день
 - **journey** — путь (процесс): *a long journey.*
 - **travel** — путешествовать (глагол); *travel* — путешествия (неисчисл.): *Travel is fun.* *~~a travel~~*.
 - **voyage** — морское путешествие.
@@ -4369,13 +4368,13 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Типичные ошибки
 
-- *~~It was a fair weather.~~* → *fine weather.*
-- *~~He is a mean person~~* [UK] — скупой / злой; уточните контекст.
+- *~~It was a fair weather.~~* → *It was fair / fine weather.* (*weather* неисчисляемое)
+- *He is mean* в [UK] — и «скупой», и «злой»: смысл подскажет контекст.
 - *~~I'm engaged with my work.~~* → *I'm busy with my work.*
-- *~~He is sympathetic.~~* — сочувствующий, не «симпатичный».
-- *~~Intelligent~~* — умный; *intellectual* — интеллектуал; *intelligentsia*.
+- *He is sympathetic* — «он сочувствует», а не «он симпатичный».
+- *Intelligent* — умный; *intellectual* — интеллектуальный, интеллектуал; *the intelligentsia* — интеллигенция.
 - *~~Travel~~* как исчисляемое: *~~a travel~~* → *a trip / a journey.*
-- *~~It's your fault~~* и *you're guilty* — не равнозначны.
+- *It's your fault* — «это из-за тебя»; *you're guilty* — «ты виновен» (в преступлении, проступке).
 
 ## 41. Коллокации: какие слова сочетаются {#коллокации}
 
@@ -4441,13 +4440,11 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | ~~to be in a big hurry~~ | to be in a great hurry |
 | ~~to say a joke~~ | to tell a joke |
 | ~~to take a cold~~ | to catch a cold |
-| ~~to make a trip~~ | to take / go on a trip |
-| ~~to do an exam~~ | to take / sit an exam |
 | ~~to pass a vacation~~ | to spend a holiday |
-| ~~to give an exam~~ | to take an exam (давать = *set / give* — преподаватель) |
+| ~~to give an exam~~ (сдавать) | to take / sit an exam (*give / set an exam* — о преподавателе) |
 | ~~to hear music~~ | to listen to music |
 | ~~light / easy wind~~ | light breeze |
-| ~~to make fun~~ | to make fun of / to have fun |
+| ~~to make fun~~ (веселиться) | to have fun (*make fun of* — насмехаться над) |
 | ~~a big number of people~~ | a large number of people |
 | ~~in the same time~~ | at the same time |
 | ~~by the way of~~ | by way of |
@@ -4486,22 +4483,25 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **conductor** | кондуктор; дирижёр | | *the conductor of the orchestra* — дирижёр оркестра |
 | **complexion** | цвет лица | комплекция → *build, physique* | *a fair complexion* — светлая кожа |
 | **term** | срок; семестр; термин | | *the autumn term* — осенний семестр |
-| **terrific** | замечательный; ужасный | террифик | *a terrific idea* — потрясающая идея |
+| **terrific** | замечательный | ужасный → *terrible, terrifying* | *a terrific idea* — потрясающая идея |
 | **fatal** | смертельный; роковой | фатальный | *a fatal accident* — смертельная авария |
-| **mark** | отметка, метка | марка → *brand, stamp (postage), make* | *a good mark* [UK] / *grade* [US] |
+| **mark** | отметка, метка | марка → *brand, stamp (postage), make* | *a good mark* [UK] / *grade* [US] — хорошая оценка |
 | **eventually** | в конце концов | эвентуально → *possibly, if necessary* | *Eventually he agreed.* — В итоге он согласился. |
 | **evidently** | очевидно | | *evidently* = *obviously* (но иногда *apparently*) |
 | **moment** | момент (время); важность | | *a moment of silence; of great moment* |
 | **motion** | движение | | *in motion* |
 | **personal** | личный | персонал → *staff, personnel* | *personal belongings; a staff member* |
-| **ambition** | стремление | амбиция → *pride; self-esteem; vanity* | положительное «амбиция» |
+| **ambition** | стремление | амбиция → *pride; self-esteem; vanity* | *She has great ambition.* — У неё большие стремления. |
 | **cabinet** | шкаф; кабинет министров | кабинет → *study, office* | *a filing cabinet; the Cabinet* |
 
-### Парные ловушки: слова, похожие на английские слова {level=B1}
+### Парные ловушки: похожие английские слова {level=B1}
 
 | Слово | Значение | Похоже на |
 |---|---|---|
-| **sensible / sensitive** | разумный / чувствительный | «сенсибельный» |
+| **sensible / sensitive** | разумный / чувствительный | друг на друга |
+| **personal / personnel** | личный / персонал | друг на друга |
+| **receipt / recipe** | чек / рецепт блюда | *recipe* — «рецепт»; рецепт врача — *a prescription* |
+| **principal / principle** | главный, директор школы / принцип | друг на друга |
 
 ### Как работать с ложными друзьями
 
@@ -4556,7 +4556,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | *get off* | leave | alight | сойти |
 | *check* | verify | confirm | проверить |
 | *OK* | agreed | approved | хорошо |
-| *die / pass away* | pass away | decease | умереть |
+| *die* | die / pass away | be deceased | умереть |
 
 Фразовые глаголы обычно разговорны, латинские слова — формальны (см. [раздел 21](#фразовые-устройство)).
 
@@ -4597,7 +4597,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | Нейтральный | *Hello. Good morning. Nice to meet you.* | *Goodbye. See you later.* |
 | Разговорный | *Hi. Hey. Alright? [UK] What's up? Howdy [US]* | *Bye. See you. Take care. Cheers [UK]. Later [US].* |
 
-*How do you do?* — формальное приветствие при знакомстве (ответ тот же: *How do you do?*), не вопрос о делах. *Alright?* [UK разг.] — «как дела?», ответ — *Alright*. *How are you? — Fine, thanks. And you?* — нейтрально. *What's up? — Not much.* [US].
+*How do you do?* — формальное приветствие при знакомстве (ответ тот же: *How do you do?*), не вопрос о делах. *Alright?* [UK разг.] — «как дела?», ответ — *Alright*. *How are you? — Fine, thanks. And you?* — нейтрально. *What's up? — Not much.* — Как дела? — Да ничего особенного. [US].
 
 ### Табу и эвфемизмы {level=B2}
 
@@ -4615,7 +4615,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | pregnant | expecting | беременная |
 | drunk | tipsy, merry | пьяный |
 | blind | visually impaired | слепой |
-| disabled | differently abled / person with a disability | с инвалидностью |
+| disabled | person with a disability | с инвалидностью |
 | garbage man | sanitation worker | мусорщик |
 
 ### Политкорректность и инклюзивность {level=B2}
@@ -4649,24 +4649,24 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | Идиома | Значение | Пример и перевод |
 |---|---|---|
 | *once in a blue moon* | очень редко | *We meet once in a blue moon.* — Мы видимся раз в сто лет. |
-| *at the eleventh hour* | в последний момент | *They signed at the eleventh hour.* |
+| *at the eleventh hour* | в последний момент | *They signed at the eleventh hour.* — Они подписали в последний момент. |
 | *in the nick of time* | в самый последний момент | *He arrived in the nick of time.* — Он успел в самый последний момент. |
-| *around the clock* | круглосуточно | *They work around the clock.* |
+| *around the clock* | круглосуточно | *They work around the clock.* — Они работают круглосуточно. |
 | *call it a day* | закончить на сегодня | *Let's call it a day.* — На сегодня хватит. |
 
 **Деньги**
 
-| Идиома | Значение |
-|---|---|
-| *cost an arm and a leg* | стоить целое состояние: *It cost an arm and a leg.* — Это стоило кучу денег. |
-| *make ends meet* | сводить концы с концами | *They struggle to make ends meet.* |
+| Идиома | Значение | Пример и перевод |
+|---|---|---|
+| *cost an arm and a leg* | стоить целое состояние | *It cost an arm and a leg.* — Это стоило кучу денег. |
+| *make ends meet* | сводить концы с концами | *They struggle to make ends meet.* — Они еле сводят концы с концами. |
 | *be broke* | быть без гроша | *I'm broke.* — У меня ни гроша. |
 
 **Эмоции и состояния**
 
-| Идиома | Значение |
-|---|---|
-| *over the moon* | на седьмом небе | *I'm over the moon.* |
+| Идиома | Значение | Пример и перевод |
+|---|---|---|
+| *over the moon* | на седьмом небе | *I'm over the moon.* — Я на седьмом небе. |
 | *under the weather* | неважно себя чувствовать | *I'm a bit under the weather.* — Мне нездоровится. |
 
 **Работа и успех**
@@ -4712,7 +4712,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | *it goes without saying* | само собой разумеется |
 | *call a spade a spade* | называть вещи своими именами |
 | *chew the fat* | болтать |
-| *pull someone's leg* | разыгрывать | *I'm just pulling your leg.* — Я просто шучу. |
+| *pull someone's leg* | разыгрывать: *I'm just pulling your leg.* — Я просто шучу. |
 | *you're telling me!* | и не говори! |
 
 **Прочие**
@@ -4743,7 +4743,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | *take it with a pinch of salt* | относиться с недоверием |
 | *the whole nine yards* | по полной программе |
 | *not my cup of tea* | не моё |
-| *piece of mind* → *peace of mind* | душевное спокойствие |
+| *peace of mind* | душевное спокойствие (не *piece*) |
 | *cry over spilt milk* | сожалеть о случившемся |
 | *go the whole hog* | сделать всё до конца |
 | *butter someone up* | подлизываться |
@@ -4760,8 +4760,8 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 |---|---|
 | *Actions speak louder than words.* | Дела говорят громче слов. |
 | *A bird in the hand is worth two in the bush.* | Лучше синица в руке, чем журавль в небе. |
-| *All that glitters is not gold.* | Не всё то золото, что блестит. |
-| *Don't judge a book by its cover.* | Встречают по одёжке (не суди по обложке). |
+| *All that glitters is not gold.* — Не всё то золото, что блестит. | Не всё то золото, что блестит. |
+| *Don't judge a book by its cover.* | Не суди о книге по обложке. |
 | *Don't put all your eggs in one basket.* | Не клади все яйца в одну корзину. |
 | *Every cloud has a silver lining.* | Нет худа без добра. |
 | *Practice makes perfect.* | Повторение — мать учения. |
@@ -4769,7 +4769,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | *Two heads are better than one.* | Ум хорошо, а два лучше. |
 | *When in Rome, do as the Romans do.* | В чужой монастырь со своим уставом не ходят. |
 | *You can't have your cake and eat it too.* | Нельзя и рыбку съесть, и на мель не сесть. |
-| *Better safe than sorry.* | Береженого Бог бережёт. |
+| *Better safe than sorry.* | Бережёного Бог бережёт. |
 | *Too many cooks spoil the broth.* | У семи нянек дитя без глазу. |
 | *Rome wasn't built in a day.* | Москва не сразу строилась. |
 | *Out of sight, out of mind.* | С глаз долой — из сердца вон. |
@@ -4780,17 +4780,17 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | *Easy come, easy go.* | Легко пришло — легко ушло. |
 | *Look before you leap.* | Семь раз отмерь, один раз отрежь. |
 | *Better late than never.* | Лучше поздно, чем никогда. |
-| *Beggars can't be choosers.* | Дарёному коню в зубы не смотрят. |
-| *First come, first served.* | Кто первый пришёл, тот первый обслужен. |
+| *Beggars can't be choosers.* | Выбирать не приходится (ср. «на безрыбье и рак рыба»). |
+| *First come, first served.* | Кто первый пришёл, того первым и обслужат. |
 | *It's no use crying over spilt milk.* | Слезами горю не поможешь. |
 
 ### Как использовать идиомы
 
 1. **Не переводите идиому дословно** и не ищите русскую «такую же»: *It's raining cats and dogs* ≠ *идёт дождь из кошек и собак*; ближе всего «льёт как из ведра».
-2. **Идиому не меняют:** *~~a drop in the sea~~* → *a drop in the ocean*; *~~break a leg~~* — пожелание удачи актёру (*Break a leg!*), не угроза.
+2. **Идиому не меняют:** *~~a drop in the sea~~* → *a drop in the ocean*; *Break a leg!* — пожелание удачи актёру («ни пуха ни пера»), а не угроза.
 3. **Идиомы привязаны к регистру:** *kick the bucket* — разговорно, грубовато; в письме — *pass away.*
 4. **Не злоупотребляйте:** идиомы в каждом предложении звучат неестественно. В деловой речи разумно ограничиваться устоявшимися (*touch base, on the same page*).
-5. **Региональность:** *a storm in a teacup* — [UK]; *tempest in a teapot* — [US]; *dog's dinner, bob's your uncle* — [UK]; *a whole new ball game, out of left field* — [US]; *fair dinkum, no worries* — [AU].
+5. **Региональность:** *a storm in a teacup* — [UK]; *tempest in a teapot* — [US]; *dog's dinner, Bob's your uncle* — [UK]; *a whole new ball game, out of left field* — [US]; *fair dinkum, no worries* — [AU].
 
 ## 45. Словообразование: суффиксы, приставки и конверсия {#словообразование}
 
@@ -4876,7 +4876,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **self-** | само- | *self-service, self-control* |
 | **well-/ ill-** | хорошо / плохо | *well-known, ill-advised* |
 
-*Un-* и *dis-* — самые продуктивные отрицательные. Для прилагательных на *-ble* и *-ful* обычно *un-* (*unable, unhelpful*); на *p* и *b* — *im-* (*impossible, imbalance*); на *l* — *il-* (*illegal*); на *r* — *ir-* (*irregular*).
+*Un-* и *dis-* — самые продуктивные отрицательные. Для прилагательных на *-ble* и *-ful* обычно *un-* (*unbelievable, unhelpful*), но *incredible, invisible*; на *p* и *b* — *im-* (*impossible, imbalance*); на *l* — *il-* (*illegal*); на *r* — *ir-* (*irregular*).
 
 ### Конверсия: одно слово — разные части речи {level=B2}
 
@@ -4911,7 +4911,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **Через дефис** | *mother-in-law, well-known, part-time, up-to-date, check-in* |
 | **Раздельное** | *post office, ice cream, living room, bus stop, coffee table* |
 
-Правил нет, проверяйте по словарю. Ударение в составных существительных на первом элементе: *BLACKbird* (дрозд) и *black BIRD* (чёрная птица). Если два слова пишутся раздельно, а ударение на первом — это составное существительное: *a TRAFFIC jam.* Для прилагательных: *a well-KNOWN actor*, *the actor is well KNOWN.* Расширенные: *a five-year-old child* (с дефисами и в единственном числе).
+Правил нет, проверяйте по словарю. Ударение в составных существительных на первом элементе: *BLACKbird* (дрозд) и *black BIRD* (чёрная птица). Если два слова пишутся раздельно, а ударение на первом — это составное существительное: *a TRAFFIC jam.* Для прилагательных: *a WELL-known actor*, но *the actor is well KNOWN.* Расширенные: *a five-year-old child* (с дефисами и в единственном числе).
 
 ### Сокращения и телескопные слова {level=B2}
 
@@ -4919,11 +4919,11 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Типичные ошибки
 
-- *~~unable to~~* — правильно; *~~inable~~* — нет.
-- *~~impatient~~* — верно; *~~unpatient~~* — нет.
+- *~~inable~~* → *unable*, но существительное — *inability.*
+- *~~unpatient~~* → *impatient.*
 - *~~informations~~* — нельзя ([раздел 26](#исчисляемые)).
 - *~~He is an economic person~~* → *economical.*
-- *~~She is a childish woman~~* — осуждение; *childlike* — комплимент.
+- *Childish* — «инфантильный», осуждение; *childlike* — «по-детски непосредственный», скорее комплимент.
 - Избыточные приставки: *~~reuse again~~* → *reuse*; *~~return back~~* → *return*; *~~repeat again~~* → *repeat.*
 - *~~Sunnyday~~* → *a sunny day.*
 
@@ -5035,7 +5035,14 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **/ɑː/** | *car, father, start* | долгий «а» | в [US] с «р» |
 | **/ɒ/** | *hot, dog* | короткое «о» | [UK]; в [US] /ɑː/ |
 | **/ʊ/** | *book, put* | короткое «у» | *full* /fʊl/ |
+| **/uː/** | *food, blue, two* | долгий «у» | *fool* /fuːl/ ≠ *full* |
+| **/ʌ/** | *cup, love, much* | короткий «а» | *cut* ≠ *cat* |
+| **/e/** | *bed, head, many* | «э», как в «эти» | *bed* ≠ *bad* |
+| **/ɔː/** | *law, saw, more* | долгий «о» | в [US] часто ближе к «а» |
+| **/ɜː/** | *bird, her, work* | долгий, близко к «ё» в «Гёте» | в [US] с «р» |
 | **/ə/** | *about, teacher, banana* | неопределённый (шва) | самый частый звук |
+| **/eɪ/, /aɪ/, /ɔɪ/** | *day; my; boy* | «эй», «ай», «ой» | дифтонги |
+| **/aʊ/, /əʊ/** | *now; go* | «ау», «оу» | в [US] /oʊ/ |
 | **/ɪə/** | *here, near* | «иэ» | в [US] /ɪr/ |
 | **/eə/** | *there, care* | «еэ» | в [US] /er/ |
 | **/ʊə/** | *pure, tour* | «уэ» | часто /ɔː/ |
@@ -5059,13 +5066,13 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 **Звонкие согласные в конце слова** — важная ошибка: *bed* /bed/ ≠ *bet* /bet/, *bag* ≠ *back*. Различие звонкого и глухого проявляется в долготе предыдущей гласной: *bad* /bæːd/ (долгая) vs *bat* /bæt/.
 
-**/w/ и /v/:** *wine / vine, west / vest, while / vile.* **/θ/ и /s/:** *think / sink, thank / sank, three / free.* **/ð/ и /z/:** *breathe / breeze.* **/ŋ/:** *sing* — один звук, без «г»: *singer* /ˈsɪŋə/ (без /g/), но *finger* /ˈfɪŋgə/.
+**/w/ и /v/:** *wine / vine, west / vest, while / vile.* **/θ/ и /s/:** *think / sink, thank / sank.* **/θ/ и /f/:** *three / free.* **/ð/ и /z/:** *breathe / breeze.* **/ŋ/:** *sing* — один звук, без «г»: *singer* /ˈsɪŋə/ (без /g/), но *finger* /ˈfɪŋgə/.
 
 ### Ударение {level=B1}
 
 - **Слово:** в английском ударение свободное и меняет смысл: *'present* (сущ.) / *pre'sent* (глагол). Нет универсальных правил, но есть закономерности.
 - **Двусложные существительные и прилагательные** — на первом слоге (*'table, 'happy*); глаголы — на втором (*be'gin, re'fer, de'cide*).
-- **Суффиксы, притягивающие ударение:** *-tion, -sion, -ic, -ity, -ical, -ial, -ious, -eous, -ify, -ology* (на слог перед суффиксом): *e'ducation, eco'nomic, a'bility, bi'ology, 'photograph — pho'tography — photo'graphic.*
+- **Суффиксы, притягивающие ударение:** *-tion, -sion, -ic, -ity, -ical, -ial, -ious, -eous, -ify, -ology* (на слог перед суффиксом): *edu'cation, eco'nomic, a'bility, bi'ology, 'photograph — pho'tography — photo'graphic.*
 - **Составные существительные** — на первом элементе: *'blackboard, 'bus stop, 'toothbrush.*
 - **Фразовые глаголы** — на частице: *'give 'up* ([раздел 21](#фразовые-устройство)).
 - **Ударение в предложении:** ударны смысловые слова (существительные, глаголы, прилагательные, наречия, отрицания, вопросительные слова), безударны служебные (артикли, предлоги, местоимения, вспомогательные глаголы).
@@ -5094,7 +5101,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | | звонких и гласных | /d/ | *played, lived, called* |
 | | /t d/ | /ɪd/ | *wanted, needed, decided* |
 
-Окончание *-ed* в прилагательных читается /ɪd/: *a naked man, a wicked witch, a beloved wife, learned (учёный), aged (пожилой), blessed.* Но *learned* (глагол) — /lɜːnd/ или /lɜːnt/.
+В некоторых прилагательных *-ed* читается /ɪd/ независимо от предыдущего звука: *a naked man, a wicked witch, a beloved wife, learned (учёный), aged (пожилой), blessed.* Но *learned* (глагол) — /lɜːnd/ или /lɜːnt/.
 
 ### Чтение: гласные в открытом и закрытом слоге {level=A2}
 
@@ -5183,7 +5190,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ## 48. Связная речь и редукции {#связная-речь}
 
-В живой речи слова сливаются, звуки выпадают и изменяются. Если читать только с экрана, на слух понимать трудно: *What do you want to do?* звучит как «Водъя-вонна ду?» /wɒdʒə ˈwɒnə duː/.
+В живой речи слова сливаются, звуки выпадают и изменяются. Если читать только с экрана, на слух понимать трудно: *What do you want to do?* звучит как «Уоджа-уонна ду?» /wɒdʒə ˈwɒnə duː/.
 
 ### Слитное произношение {level=B2}
 
@@ -5194,8 +5201,8 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **Intrusive /r/** [UK] | между гласными вставляется /r/ | *law and order* → /lɔː r ən ɔːdə/ |
 | **Вставка /j/ и /w/** | между гласными | *I agree* /aɪ jəˈgriː/; *go away* /gəʊ wəˈweɪ/ |
 | **Ассимиляция** | звук меняется под влиянием соседнего | *don't you* → /ˈdəʊntʃuː/; *did you* → /ˈdɪdʒuː/; *would you* → /ˈwʊdʒuː/; *what you* → /ˈwɒtʃuː/ |
-| **Глоттальная смычка** [UK] | /t/ между гласными или перед согласным: *water* → /wɔːʔə/; *bottle* → /bɒʔl/; *butter* | кокни и разговорный [UK] |
-| **Слабые формы** | *to /tə/, for /fə/, of /əv/, and /ən/, can /kən/, have /əv/, her /ə/* | *cup of tea* → «капвти» |
+| **Глоттальная смычка** [UK] | /t/ между гласными или в конце слога заменяется перехватом в горле (кокни и разговорный [UK]) | *water* → /ˈwɔːʔə/; *bottle* → /ˈbɒʔl/ |
+| **Слабые формы** | служебные слова теряют полную гласную: *to* /tə/, *for* /fə/, *of* /əv/, *and* /ən/, *can* /kən/, *have* /əv/, *her* /ə/ | *cup of tea* → «капэти» |
 
 ### Разговорные сокращения (написание в чатах, песнях, субтитрах) {level=B2}
 
@@ -5205,7 +5212,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **wanna** | want to | хочу |
 | **gotta** | got to / have got to | должен |
 | **gimme** | give me | дай мне |
-| **lemme** | let me | дай мне |
+| **lemme** | let me | дай я, позволь мне |
 | **kinda** | kind of | вроде, немного |
 | **sorta** | sort of | вроде |
 | **dunno** | don't know | не знаю |
@@ -5222,8 +5229,8 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **lotta** | lot of | много |
 | **innit** | isn't it | [UK разг.] да? (кокни и молодёжный) |
 | **y'all** | you all | [US юг] все вы |
-| **yous / youse** | you (мн.) | [UK Ирландия, Шотландия] |
-| **ma'am** | madam | [US] |
+| **yous / youse** | you (мн.) | вы (мн.) [Ирландия, Шотландия, север Англии] |
+| **ma'am** | madam | мэм, вежливое обращение [US] |
 
 Эти формы — отражение произношения. В письменной деловой речи не используются (кроме неформальных сообщений и прямой речи персонажей).
 
@@ -5235,17 +5242,17 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | «вотсап» | *What's up?* |
 | «джитьет» | *Did you eat?* |
 | «вайдонтча» | *Why don't you?* |
-| «кэнтъя» | *Can't you?* |
+| «кэнча» | *Can't you?* |
 | «аимануна» | *I'm going to* / *I'm gonna* |
-| «апылов» | *a couple of* |
+| «экаплэ» | *a couple of* |
 | «хауабаут» | *How about…* |
 | «ватдуйюуонт» | *What do you want?* |
 | «дейдидн» | *They didn't* |
 | «джуноу» | *Do you know?* |
-| «зэтсс» | *That's it* |
+| «зэтсит» | *That's it* |
 | «пикитап» | *pick it up* |
 | «лукэт» | *look at it* |
-| «аэнкью» | *thank you* |
+| «сэнкью» | *thank you* |
 
 ### Тренировка
 
@@ -5297,18 +5304,18 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Приставки и суффиксы без удвоения {level=A2}
 
-*Dis- + appear → disappear (одна *p*); mis + spell → misspell (две *s*); un + natural → unnatural (две *n*); in + numerable → innumerable; over + rule → overrule; il + legal → illegal; ir + regular → irregular; im + mature → immature; in + active → inactive.*
+Приставка просто прибавляется к корню, буквы не добавляются и не теряются: *dis + appear → disappear* (одна *s*, две *p*); *mis + spell → misspell* (две *s*); *un + natural → unnatural* (две *n*); *in + numerable → innumerable*; *over + rule → overrule*; *il + legal → illegal*; *ir + regular → irregular*; *im + mature → immature*; *in + active → inactive.*
 
 ### Приставка и корень: слитно или через дефис {level=B2}
 
-*Re-enter, co-operate [UK; *cooperate* [US]], anti-social, pre-war, ex-wife, self-esteem, half-hearted, mid-1990s, all-around [US] / all-round [UK], well-known.*
+*Re-enter, pre-war, ex-wife, self-esteem, half-hearted, mid-1990s, well-known*; *co-operate* [UK] / *cooperate* [US и всё чаще UK]; *anti-social* [UK] / *antisocial* [US]; *all-round* [UK] / *all-around* [US].
 
 ### Заглавные буквы {level=A2}
 
 | Заглавные | Строчные |
 |---|---|
-| *I*, начало предложения | *I'm, i.e.* (в тексте) |
-| Имена, фамилии | прилагательные от названий: *English, French* — **заглавные** |
+| *I* (в том числе в *I'm, I've*), начало предложения | сокращения *i.e., e.g.* |
+| Имена, фамилии; прилагательные от названий: *English, French* | обычные прилагательные: *big, modern* |
 | Дни недели и месяцы: *Monday, March* | времена года: *spring, summer* |
 | Страны, города, языки, национальности | стороны света: *north, south* (но *the North, the Middle East* — как регион) |
 | Названия книг, фильмов (главные слова): *The Lord of the Rings* | предлоги и союзы в названиях: *a, an, the, and, of, in, on* (маленькая, если не в начале) |
@@ -5322,16 +5329,16 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | Знак | Использование | Пример |
 |---|---|---|
 | **Точка** . | конец утверждения | *I left.* |
-| **Запятая** , | перечисление; обращение; придаточное; вводные слова | *apples, pears, and plums; Tom, come here; However, I stayed.* |
+| **Запятая** , | перечисление; обращение; придаточное; вводные слова | *apples, pears, and plums; Tom, come here; However, I stayed.* — яблоки, груши и сливы; Том, иди сюда; Однако я остался. |
 | **Oxford (serial) comma** | запятая перед *and* в списке из трёх и более | *red, white, and blue* — [US] обычно с запятой, [UK] чаще без: *red, white and blue*. |
-| **Точка с запятой** ; | связь самостоятельных предложений; сложный список | *It rained; we stayed home.* |
-| **Двоеточие** : | перед списком, пояснением, цитатой | *You need three things: time, money, and patience.* |
-| **Тире** — / – | вставка, резкая пауза; диапазон | *My brother — the one in Paris — called.* *2010–2020* |
+| **Точка с запятой** ; | связь самостоятельных предложений; сложный список | *It rained; we stayed home.* — Шёл дождь; мы остались дома. |
+| **Двоеточие** : | перед списком, пояснением, цитатой | *You need three things: time, money, and patience.* — Нужны три вещи: время, деньги и терпение. |
+| **Тире** — / – | вставка, резкая пауза; диапазон | *My brother — the one in Paris — called.* — Звонил мой брат — тот, что в Париже. *2010–2020* |
 | **Дефис** - | составные слова, перенос | *well-known, mother-in-law* |
 | **Апостроф** ' | сокращение; принадлежность | *don't, it's; Tom's car; the boys' room* |
 | **Кавычки** " " / ' ' | прямая речь, цитата, название статьи | [US] двойные (" "), точка и запятая внутри: *"I'm tired," she said.* [UK] одинарные (' '), знак вне кавычек, если не часть цитаты: *'I'm tired', she said.* |
-| **Вопросительный знак** ? | вопрос | *Are you coming?* |
-| **Скобки** ( ) | пояснение | *Tom (my brother) called.* |
+| **Вопросительный знак** ? | вопрос | *Are you coming?* — Ты идёшь? |
+| **Скобки** ( ) | пояснение | *Tom (my brother) called.* — Звонил Том (мой брат). |
 | **Многоточие** … | пропуск, пауза | *I don't know…* |
 
 ### Запятая в английском и в русском {level=B1}
@@ -5347,7 +5354,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 - **Принадлежность:** *the dog's tail* (одна собака), *the dogs' tails* (несколько), *James's book / James' book*, *children's toys* (мн. не на *s* — *'s*).
 - **Сокращения:** *it's* = *it is / it has*; *who's* = *who is*; *they're* = *they are*.
-- **Не нужен** во множественном: *~~CD's~~* → *CDs*, *~~1990's~~* → *1990s*, *~~tomato's~~* → *tomatoes* («греческий апостроф»).
+- **Не нужен** во множественном: *~~CD's~~* → *CDs*, *~~1990's~~* → *1990s*, *~~tomato's~~* → *tomatoes* (в [UK] это в шутку зовут *greengrocer's apostrophe* — «апостроф зеленщика»).
 - *Its* (принадлежность) — без апострофа; *whose, hers, ours, yours, theirs* — без апострофа.
 
 ### Числа в тексте {level=B1}
@@ -5375,7 +5382,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **February** | *r* после *b* |
 | **library** | *r* после *b* |
 | **psychology** | *ps-* |
-| **colleague** | *-ague* |
+| **colleague** | два *l*, *-eague* |
 | **argument** | нет *e* |
 | **independent / dependent** | *-ent* |
 | **resistance** | *-ance* |
@@ -5392,8 +5399,8 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *~~its / it's~~* — путаница.
 - Строчная *i*: *~~i am~~* → *I am.*
 - *~~alot~~* → *a lot* (два слова).
-- *~~alright~~* допустимо в [US] разг., но формально *all right.*
-- *~~Mr. / Mrs.~~* — [US] с точкой, [UK] без: *Mr Smith.* *Dr, St, Ltd* без точки [UK].
+- *Alright* встречается в неформальной переписке; в формальном тексте — *all right.*
+- *Mr. / Mrs.* с точкой пишут в [US], без точки — в [UK]: *Mr Smith.* *Dr, St, Ltd* без точки [UK].
 
 ## 50. Омофоны и слова, которые путают при письме {#омофоны}
 
@@ -5408,16 +5415,16 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | Слова | Различие | Пример и перевод |
 |---|---|---|
 | **their / there / they're** | их / там, (*there is*) / они есть | *Their house is there.* — Их дом там. *They're late.* — Они опаздывают. |
-| **its / it's** | принадлежность / *it is / it has* | *The dog wagged its tail.* *It's raining.* |
-| **your / you're** | твой / ты есть | *Is that your book?* *You're right.* |
-| **whose / who's** | чей / кто есть | *Whose book is this?* *Who's there?* |
-| **to / too / two** | к; также, слишком; два | *I went to the shop too. It's too late. Two dogs.* |
-| **than / then** | чем / тогда, потом | *She's taller than me. Then he left.* |
-| **affect / effect** | влиять (глагол) / результат (сущ.) | *Smoking affects health.* *the effect of smoking* |
-| **accept / except** | принимать / кроме | *I accept your offer.* *everyone except Tom* |
-| **loose / lose** | свободный / терять | *a loose button; I don't want to lose.* |
+| **its / it's** | принадлежность / *it is / it has* | *The dog wagged its tail.* — Собака виляла хвостом. *It's raining.* — Идёт дождь. |
+| **your / you're** | твой / ты есть | *Is that your book?* — Это твоя книга? *You're right.* — Ты прав. |
+| **whose / who's** | чей / кто есть | *Whose book is this?* — Чья это книга? *Who's there?* |
+| **to / too / two** | к; также, слишком; два | *I went to the shop too. It's too late. Two dogs.* — Я тоже ходил в магазин. Слишком поздно. Две собаки. |
+| **than / then** | чем / тогда, потом | *She's taller than me. Then he left.* — Она выше меня. Потом он ушёл. |
+| **affect / effect** | влиять (глагол) / результат (сущ.) | *Smoking affects health.* — Курение влияет на здоровье. *the effect of smoking* |
+| **accept / except** | принимать / кроме | *I accept your offer.* — Я принимаю ваше предложение. *everyone except Tom* |
+| **loose / lose** | свободный / терять | *a loose button; I don't want to lose.* — болтающаяся пуговица; я не хочу проиграть |
 | **principal / principle** | директор, главный / принцип | *the school principal; a matter of principle* |
-| **advice / advise** | совет (сущ.) / советовать | *Take my advice. I advise you to go.* |
+| **advice / advise** | совет (сущ.) / советовать | *Take my advice. I advise you to go.* — Послушай моего совета. Советую тебе пойти. |
 | **practice / practise** | практика (сущ.) [UK]; тренироваться [UK] | [US] *practice* для обоих |
 | **licence / license** | лицензия (сущ.) [UK] / выдавать лицензию | [US] *license* оба |
 | **breath / breathe** | дыхание / дышать | /breθ/ / /briːð/ |
@@ -5510,7 +5517,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Исчисляемые и неисчисляемые с числительными {level=A2}
 
-*Three books, two coffees, five cups of tea.* Неисчисляемые не имеют числа: *two pieces of advice.* Существительное в определении — ед. число: *a five-year plan, a ten-minute walk, a two-week holiday* ([раздел 26](#исчисляемые)). Согласование глагола: *Fifty pounds is a lot.* *Three-quarters of the cake has gone / Three-quarters of the students have left.*
+*Three books, two coffees, five cups of tea.* Неисчисляемые не имеют числа: *two pieces of advice.* Существительное в определении — ед. число: *a five-year plan, a ten-minute walk, a two-week holiday* ([раздел 26](#исчисляемые)). Согласование глагола: *Fifty pounds is a lot.* — Пятьдесят фунтов — это много. *Three-quarters of the cake has gone / Three-quarters of the students have left.* — Три четверти торта съедено. / Три четверти студентов ушли.
 
 ### Приблизительные числа и единицы {level=A2}
 
@@ -5577,12 +5584,12 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 ### Использование {level=A2}
 
 - **Даты:** *the fifth of May* / *May the fifth* [UK], *May 5th* [US], *5 May*. Читается: *the fifth of May; May fifth.* Подробнее — [раздел 53](#время-даты-меры).
-- **Порядок:** *the first time, the second floor* [UK: *first floor* = второй этаж по-русски; [US] *first floor* = первый этаж], *the third largest city, the 21st century.*
+- **Порядок:** *the first time, the second floor* [UK: *first floor* = второй этаж по-русски; [US] *first floor* = первый этаж], *the third largest city, the 21st century.* — третий по величине город, двадцать первый век
 - **Монархи, папы:** *Elizabeth II* — *Elizabeth the Second*; *Henry VIII* — *Henry the Eighth*.
-- **Годовщины:** *the fiftieth anniversary.*
+- **Годовщины:** *the fiftieth anniversary.* — пятидесятая годовщина
 - **Наречия:** *first, secondly, thirdly, lastly; first of all.*
 - **Артикль:** *the* + порядковое: *the first, the second.* Без *the* в перечислении: *First, we…; Second, …; At first…*
-- **Нумерация без порядкового:** *Chapter 3 / Room 12 / Page 10 / Flight 7* — читается кардинально: *chapter three, room twelve.*
+- **Нумерация без порядкового:** *Chapter 3 / Room 12 / Page 10 / Flight 7* — читается количественным числительным: *chapter three, room twelve.*
 
 ### Века и десятилетия: the 19th century, the 1800s {#века level=B1}
 
@@ -5628,14 +5635,14 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | 1/12 | *one twelfth* |
 | 22/7 | *twenty-two over seven* (сложные) |
 
-Дробь = числитель (кардинальное) + знаменатель (порядковое во мн. числе, если числитель > 1). Дробь как определение: *a half-hour break; a quarter-pound burger.* Глагол — по существительному: *Two-thirds of the money was stolen. Two-thirds of the people were against it.*
+Дробь = числитель (количественное) + знаменатель (порядковое во мн. числе, если числитель > 1). Дробь как определение: *a half-hour break; a quarter-pound burger.* Глагол — по существительному: *Two-thirds of the money was stolen. Two-thirds of the people were against it.* — Две трети денег украли. Две трети людей были против.
 
 **Half:** *half an hour / a half hour [US]; half the price; half of it; half past three; one and a half hours; halve (глагол).*
-**Quarter:** *a quarter of an hour; a quarter past; a quarter to; quarterly.*
+**Quarter:** *a quarter of an hour; a quarter past; a quarter to; quarterly* (ежеквартально).
 
 ### Десятичные дроби и проценты {level=B1}
 
-*0.25* — *zero point two five* / *point two five*. *0.5* — *point five*; *3.5* — *three point five*. Запятая в разрядах — [UK/US]: *1,000.50* (в русском и европейском — запятая в дробях). *Percent* [US] / *per cent* [UK]: *50% — fifty percent.* *Percentage* — доля. *A percentage point.*
+*0.25* — *zero point two five* / *point two five*. *0.5* — *point five*; *3.5* — *three point five*. Запятая в разрядах — [UK/US]: *1,000.50* (в русском и европейском — запятая в дробях). *Percent* [US] / *per cent* [UK]: *50% — fifty percent.* *Percentage* — доля. *A percentage point.* — процентный пункт
 
 ### Кратные и повторение {level=B1}
 
@@ -5665,12 +5672,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 ### Типичные ошибки
 
 - *~~the five of May~~* → *the fifth of May.*
-- *~~two times~~* допустимо, но *twice* естественнее.
+- *Two times* допустимо, но *twice* естественнее.
 - *~~a half of an hour~~* → *half an hour.*
 - *~~the 20th of century~~* → *the twentieth century.*
-- *~~third floor~~* [UK] vs [US]: проверяйте.
 - *~~at first of May~~* → *on the first of May.*
-- *~~Five hundredth~~* → *five hundredth.*
 - *~~Twenty one~~* (без дефиса) → *twenty-one.*
 - *~~The two third of~~* → *Two-thirds of.*
 
@@ -5690,9 +5695,9 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | 6:45 | *quarter to seven* | *quarter of seven / quarter till seven* |
 | 6:50 | *ten to seven* | *ten of seven* |
 
-*At six o'clock*, *at half past six*, *at noon*. **A.m.** (*ante meridiem*) — до полудня: *6 a.m.*; **p.m.** (*post meridiem*) — после: *6 p.m.* 24-часовой формат (*18:00 — eighteen hundred hours*) — в армии, расписаниях, в [UK] письменно. **О'clock** — только для круглого часа. *In the morning / afternoon / evening, at night.* *It's six* — Сейчас шесть. *It's about six / just after six / nearly six.*
+*At six o'clock*, *at half past six*, *at noon*. **A.m.** (*ante meridiem*) — до полудня: *6 a.m.*; **p.m.** (*post meridiem*) — после: *6 p.m.* 24-часовой формат (*18:00 — eighteen hundred hours*) — в армии, расписаниях, в [UK] письменно. **О'clock** — только для круглого часа. *In the morning / afternoon / evening, at night.* *It's six* — Сейчас шесть. *It's about six / just after six / nearly six.* — Сейчас около шести / начало седьмого / почти шесть.
 
-**Вопросы:** *What time is it? / What's the time? / Have you got the time? / Do you have the time?* *At what time does it start? / What time does it start?* *It starts at eight.* *Time* без артикля: *What time…* , *the time* — конкретное: *What's the time?*
+**Вопросы:** *What time is it? / What's the time? / Have you got the time? / Do you have the time?* — Который час? *At what time does it start? / What time does it start?* *It starts at eight.* *Time* без артикля: *What time…* , *the time* — конкретное: *What's the time?*
 
 ### Дни, месяцы, даты {level=A1}
 
@@ -5717,7 +5722,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Время суток и сроки {level=A2}
 
-*At dawn / sunrise, in the morning, at noon, in the afternoon, in the evening, at sunset / dusk, at night, at midnight.* *Tonight, tomorrow morning, yesterday evening, last night.* *This morning, this afternoon, this evening.* **Last night** — вчера вечером или ночью; **yesterday night** — не говорят. *Tonight* — сегодня вечером / ночью. *Overnight.* *Round the clock; 24/7 (twenty-four seven).*
+*At dawn / sunrise, in the morning, at noon, in the afternoon, in the evening, at sunset / dusk, at night, at midnight.* *Tonight, tomorrow morning, yesterday evening, last night.* *This morning, this afternoon, this evening.* **Last night** — вчера вечером или ночью; **yesterday night** — не говорят. *Tonight* — сегодня вечером / ночью. *Overnight.* *Round the clock; 24/7 (twenty-four seven).* — круглосуточно; 24/7
 
 ### Деньги {level=A2}
 
@@ -5733,7 +5738,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | Оплата | *pay by card, contactless* | *pay by credit card* |
 | Кошелёк | *purse* (женский) / *wallet* | *purse* (сумка!) / *wallet* |
 
-*How much is it? How much does it cost? It costs £5. It's £5. That'll be £5.* *Keep the change.* *Could I have the bill, please?* *Is service included?* *Can I pay by card?* *Cash only.* *Exact change.*
+*How much is it? How much does it cost? It costs £5. It's £5. That'll be £5.* — Сколько это стоит? Это стоит 5 фунтов. С вас 5 фунтов. *Keep the change.* — Сдачи не надо. *Could I have the bill, please?* — Можно счёт, пожалуйста? *Is service included?* — Обслуживание включено? *Can I pay by card?* — Можно картой? *Cash only.* — Только наличные. *Exact change.* — Без сдачи.
 
 ### Меры: метрические и имперские {level=A2}
 
@@ -5750,7 +5755,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Телефон и адреса {level=A2}
 
-- **Телефон:** *Hello, this is Anna speaking.* *Who's calling?* *Hold on / hold the line.* *Can I leave a message?* *I'll call you back.* *Wrong number.* *The line is busy / engaged* [UK].
+- **Телефон:** *Hello, this is Anna speaking.* — Алло, это Анна. *Who's calling?* — Кто говорит? *Hold on / hold the line.* — Не кладите трубку. *Can I leave a message?* — Можно оставить сообщение? *I'll call you back.* — Я перезвоню. *Wrong number.* — Не туда попали. *The line is busy / engaged* [UK].
 - **Адрес:** *14 Baker Street, London NW1 6XE* [UK]; *1600 Pennsylvania Avenue NW, Washington, DC 20500* [US]. Порядок: номер дома, улица, город, индекс (в [UK] индекс — *postcode*; в [US] — *ZIP code*).
 - **Электронная почта:** *anna dot smith at example dot com*; *@* — *at*; *.* — *dot*; *_* — *underscore*; *-* — *dash / hyphen*; */* — *slash*; *#* — *hash* [UK] / *pound sign* [US] / *number sign*.
 
@@ -5761,13 +5766,13 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 ### Типичные ошибки
 
 - *~~At 10 hours~~* → *at 10 o'clock / at 10.*
-- *~~Half six~~* [UK разг.]: *half six* = 6:30; русскоязычные путают с *«половина шестого»* (5:30). Правило: *half past six* = 6:30; *половина седьмого* (по-русски) = 6:30. В английском всё прямо.
+- *Half six* [UK, разг.] — это 6:30 (*half past six*), «половина седьмого», а не «половина шестого».
 - *~~Now is 5 o'clock.~~* → *It's 5 o'clock.*
 - *~~At the Monday.~~* → *On Monday.*
 - *~~It's 25 degrees Celsius's.~~* → *It's 25 degrees Celsius.*
-- *~~3.4.2025~~* без объяснения [UK/US] — неоднозначно.
+- *3/4/2025* без пояснения неоднозначно: 3 апреля в [UK], 4 марта в [US].
 - *~~Pound sterlings~~* → *pounds sterling.*
-- *~~The first floor~~* [UK] vs [US] — проверяйте.
+- *The first floor* — второй этаж в [UK] и первый в [US].
 
 # Часть 6. Региональные варианты и живая речь {.part}
 
@@ -5805,7 +5810,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | *boot* | *trunk* | багажник |
 | *bonnet* | *hood* | капот |
 | *windscreen* | *windshield* | лобовое стекло |
-| *motorway* | *highway / freeway* | шоссе |
+| *motorway* | *freeway / highway* | автомагистраль |
 | *roundabout* | *traffic circle / rotary* | круговое движение |
 | *zebra crossing* | *crosswalk* | пешеходный переход |
 | *flyover* | *overpass* | эстакада |
@@ -5846,7 +5851,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | *mobile (phone)* | *cell (phone)* | мобильный |
 | *ring / phone* | *call* | позвонить |
 | *rubber* | *eraser* | ластик |
-| *rubber* [US разг.] | | презерватив (осторожно) |
+| *condom* | *rubber* [разг.] | презерватив (осторожно со словом *rubber*) |
 | *maths* | *math* | математика |
 | *form (school)* | *grade* | класс |
 | *headteacher / head* | *principal* | директор школы |
@@ -5877,18 +5882,17 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | *cotton wool* | *cotton balls* | вата |
 | *dinner / tea* | *dinner / supper* | ужин (по-разному) |
 | *tea* | *dinner / supper* | вечерняя еда [UK северный] |
-| *lunch / dinner* | | полдень [UK северный: *dinner*] |
+| *lunch*; на севере *dinner* | *lunch* | обед в середине дня |
 | *skip* | *dumpster* | контейнер для мусора |
 | *spanner* | *wrench* | гаечный ключ |
 | *drawing pin* | *thumbtack* | кнопка |
 | *sellotape* | *Scotch tape* | скотч |
 | *bin bag* | *trash bag* | мешок для мусора |
 | *kerb* | *curb* | бордюр |
-| *tap* | *faucet* | кран |
-| *plug* | *outlet* | розетка |
+| *socket* | *outlet* | розетка (*plug* — вилка) |
 | *wardrobe* | *closet* | шкаф |
 | *cupboard* | *cabinet* | шкаф |
-| *Father Christmas* | *Santa Claus* | Дед Мороз |
+| *Father Christmas* | *Santa Claus* | Санта-Клаус |
 | *gear stick* | *stick shift* | рычаг передач |
 | *indicator* | *turn signal* | поворотник |
 | *number plate* | *license plate* | номерной знак |
@@ -5915,12 +5919,12 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **dinner** | обед (иногда) | ужин |
 | **tea** | чай / вечерняя еда | чай |
 | **table (a motion)** | вынести на обсуждение | отложить |
-| **to knock up** | разбудить стуком | оплодотворить [разг.] |
+| **to knock up** | разбудить стуком | обрюхатить [разг., грубо] |
 | **pissed** | пьяный | злой |
 | **torch** | фонарик | факел |
 | **bum** | зад | бродяга |
-| **ketchup / tomato sauce** | tomato sauce | ketchup |
-| **bill** | счёт | банкнота |
+| **tomato sauce** | кетчуп | томатный соус (для пасты) |
+| **bill** | счёт | банкнота; счёт за услуги (в ресторане — *check*) |
 | **bathroom** | ванная | туалет |
 | **toilet** | туалет (допустимо) | унитаз / грубо |
 | **pavement** | тротуар | мостовая / дорожное покрытие |
@@ -5936,7 +5940,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - **Благодарность:** [UK] *Cheers, ta, thanks a lot, lovely, that's very kind*; [US] *Thanks, thank you so much, appreciate it.*
 - **Ответ на благодарность:** [UK] *No problem, not at all, you're welcome*; [US] *You're welcome, no problem, sure, anytime, you bet.*
 - **Извинения:** [UK] *Sorry* (по любому поводу); [US] *Excuse me, I'm sorry.*
-- **Телефон:** [UK] *Is that Anna?*; [US] *Is this Anna?*
+- **Телефон:** [UK] *Is that Anna?* — Это Анна?; [US] *Is this Anna?* — Это Анна?
 
 ### Что выбрать изучающему
 
@@ -6011,10 +6015,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 - Смешение: *colour* и *organize* без системы.
 - *~~practise~~* в сущ. [UK] → *practice.*
-- *~~licence~~* (глагол).
+- *~~to licence~~* → *to license* (глагол везде с *s*).
 - *~~program~~* [UK] в значении «передача» → *programme.* (в компьютерном смысле [UK] тоже *program*).
 - Диктанты: [US] *center* vs [UK] *centre* — проверяйте условия экзамена.
-- *~~learnt~~* в тексте [US] — допустимо, но воспринимается как британизм.
+- *Learnt* в тексте [US] воспринимается как британизм; там пишут *learned*.
 
 ## 56. Другие варианты: Австралия и Новая Зеландия, Канада, Ирландия, Шотландия, Индия {#другие-варианты}
 
@@ -6027,7 +6031,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | Особенность | Примеры |
 |---|---|
 | **Произношение** | гласные сдвинуты: *day* → /daɪ/ (ближе к «дай»), *mate* → /maɪt/, *no* → /nəʊ/; *r* не произносится в конце слога (как в [UK]); восходящая интонация в конце утверждений (*uptalk*). Новозеландский: *fish* → «фуш», *six* → «сукс», *bed* → «бид» (сдвиг /e/ → /ɪ/) |
-| **Сокращения (с -ie, -o, -y)** | *arvo* (afternoon, после полудня), *brekkie* (breakfast), *barbie* (BBQ), *servo* (service station, заправка), *bottle-o* (магазин алкоголя), *sunnies* (sunglasses), *ute* (utility vehicle, пикап), *tradie* (tradesperson), *footy* (football), *Aussie* (australian), *Kiwi* (New Zealander), *chrissie* (Christmas), *mozzie* (mosquito), *selfie*, *smoko* (перекур), *journo* |
+| **Сокращения (с -ie, -o, -y)** | *arvo* (afternoon, после полудня), *brekkie* (breakfast), *barbie* (BBQ), *servo* (service station, заправка), *bottle-o* (магазин алкоголя), *sunnies* (sunglasses), *ute* (utility vehicle, пикап), *tradie* (tradesperson), *footy* (football), *Aussie* (Australian), *Kiwi* (New Zealander), *chrissie* (Christmas), *mozzie* (mosquito), *selfie*, *smoko* (перекур), *journo* |
 | **Приветствия и междометия** | *G'day!* (good day), *How ya goin'?* — как дела?, *mate* — приятель, *cheers, ta* — спасибо, *no worries* — не за что / ничего страшного, *she'll be right* — всё будет хорошо, *fair dinkum* — по-честному, *crikey!* — ого!, *strewth*, *bonza*, *ripper* — отлично, *good on ya* — молодец |
 | **Лексика** | *thongs* (шлёпанцы; в [US] *flip-flops*; в [US] *thong* — трусики), *togs* (купальник, NZ), *esky* (переносной холодильник, *chilly bin* NZ), *doona* (одеяло), *footpath* (тротуар), *bush* (дикая местность), *outback* (глубинка), *dunny* (туалет), *stubby* (бутылка пива), *tinnie* (банка пива), *arvo*, *cobber* (друг, устар.), *bogan* (деревенщина, неотёсанный), *drongo* (дурак), *larrikin* (озорник), *dag* (чудак), *no dramas*, *heaps* (много), *reckon* (полагать), *bloke* (мужик), *sheila* (женщина, устар.), *mate*, *yobbo* |
 | **Грамматика** | *yeah, nah* (да, нет → «в общем, нет»); *no worries*; *I reckon*; тенденция к усечению |
@@ -6040,7 +6044,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | Область | [US]-черты | [UK]-черты | Собственное |
 |---|---|---|---|
 | **Орфография** | *-ize* (*organize*), *-yze* (*analyze*), *tire, curb, aluminum, jewelry* | *-our* (*colour, honour, neighbour*), *-re* (*centre, theatre*), *cheque, grey, storey, programme* (иногда *program*) | *defence / defense* — обе |
-| **Лексика** | *truck, gas, apartment, elevator, trunk, sneakers* | *tap, serviette* (салфетка), *colour* | *toque* (шерстяная шапка), *loonie* ($1), *toonie* ($2), *double-double* (кофе с двумя сливками и двумя сахарами), *hydro* (электричество), *washroom* (туалет), *chesterfield* (диван), *poutine* (блюдо), *eh?* (ведь?), *Tim Hortons / Timmies*, *two-four* (24 пива), *mickey* (бутылка), *timbit*, *keener* (усердный ученик), *serviette* |
+| **Лексика** | *truck, gas, apartment, elevator, trunk, sneakers* | *tap, serviette* (салфетка), *colour* | *toque* (шерстяная шапка), *loonie* ($1), *toonie* ($2), *double-double* (кофе с двумя сливками и двумя сахарами), *hydro* (электричество), *washroom* (туалет), *chesterfield* (диван), *poutine* (блюдо), *eh?* (ведь?), *Tim Hortons / Timmies*, *two-four* (24 пива), *mickey* (бутылка), *timbit*, *keener* (усердный ученик) |
 | **Произношение** | *r* произносится; *flapping t*, *cot–caught merger* | | *Canadian raising*: *about* → /əˈbɐʊt/ (ближе к «абоут»); *sorry* → /ˈsɒri/ (как «сори», а не «сэри»); *process, project* — [UK]-подобное; *z* зовут *zed* (как в [UK]), в [US] *zee* |
 | **Грамматика** | *gotten* и *got*; *Present Perfect* как в [US] | *shall* реже | *eh* в конце; *Do you want to come with?* (с *with* без объекта) — Манитоба |
 | **Билингвизм** | | | Французский — второй официальный язык: *bilingual* надписи (*Stop / Arrêt*), *Québec, Montréal*, *dépanneur* (магазин в Квебеке) |
@@ -6051,10 +6055,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 | Особенность | Пример и перевод |
 |---|---|
-| **After + V-ing** (недавно законченное) | *I'm after finishing it.* — Я только что закончил. *She's after leaving.* |
-| **Множественное *you*** | *yous / youse / ye* — вы (мн.): *Are yous coming?* |
-| **Конструкции «cleft»** | *It's myself that's tired.* — Это я устал. *It's raining he says.* |
-| **Лексика** | *craic / crack* (веселье, разговор): *What's the craic?* — Как дела? / Что нового? *grand* (хорошо, нормально): *It's grand.* *eejit* (дурак), *gobshite* (грубое), *messages* (покупки, продукты), *press* (шкаф), *runners* (кроссовки), *jacks* (туалет), *yoke* (штука, вещь), *banjaxed* (сломан), *gas* (смешно), *fierce* (очень: *fierce cold*), *giving out* (ругать), *mad* (замечательный), *wee* (маленький), *gaff* (дом, разг.), *Taoiseach* (премьер), *Garda / Gardaí* (полиция), *Dáil* (парламент), *Slainte!* (За здоровье!) |
+| **After + V-ing** (недавно законченное) | *I'm after finishing it.* — Я только что закончил. *She's after leaving.* — Она только что ушла. |
+| **Множественное *you*** | *yous / youse / ye* — вы (мн.): *Are yous coming?* — Вы идёте? |
+| **Конструкции «cleft»** | *It's myself that's tired.* — Это я устал. *It's raining he says.* — Дождь, говорит, идёт. |
+| **Лексика** | *craic / crack* (веселье, разговор): *What's the craic?* — Как дела? / Что нового? *grand* (хорошо, нормально): *It's grand.* *eejit* (дурак), *gobshite* (грубое), *messages* (покупки, продукты), *press* (шкаф), *runners* (кроссовки), *jacks* (туалет), *yoke* (штука, вещь), *banjaxed* (сломан), *gas* (смешно), *fierce* (очень: *fierce cold*), *giving out* (ругать), *mad* (замечательный), *wee* (маленький), *gaff* (дом, разг.), *Taoiseach* (премьер), *Garda / Gardaí* (полиция), *Dáil* (парламент), *Sláinte!* (За здоровье!) |
 | **Произношение** | *th* → /t/ или /d/: *three* → /triː/, *think* → /tɪŋk/; *r* произносится; гласные: *thirty-three* → «тётти три»; *-ing* → /ɪŋ/ |
 | **Интонация** | восходящая, «певучая» |
 | **Yes / no** | нет прямых «yes/no»: *Are you coming? — I am.* / *I'm not.* — повтор вспомогательного |
@@ -6081,7 +6085,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **Грамматика: *itself*** | *The result came today itself.* — Результат пришёл сегодня же. |
 | **Present Continuous с глаголами состояния** | *I am knowing him.* *She is having two children.* (допустимо в IndE) |
 | **Присоединение *isn't it?* ко всему** | *You are coming, isn't it?* — универсальная разделительная частица |
-| **Лексика** | *prepone* (перенести на более раннее время, антоним *postpone*), *do the needful* (сделать что надо), *kindly revert* (пожалуйста, ответьте), *out of station* (вне города), *time pass* (развлечение), *cousin brother / sister* (двоюродный), *tiffin* (ланч), *lakh* (100 000), *crore* (10 000 000), *mugging* (зубрёжка), *batch-mate* (одногруппник), *good name* (имя, ФИО), *passing out* (окончить), *flat* (квартира), *colony*, *dacoit* (разбойник), *godown* (склад), *bungalow*, *pyjamas*, *chai*, *chutney*, *dhoti*, *guru*, *karma*, *loot*, *pundit*, *jungle*, *shampoo* — слова из хинди |
+| **Лексика** | *prepone* (перенести на более раннее время, антоним *postpone*), *do the needful* (сделать что надо), *kindly revert* (пожалуйста, ответьте), *out of station* (вне города), *time pass* (развлечение), *cousin brother / sister* (двоюродный), *tiffin* (ланч), *lakh* (100 000), *crore* (10 000 000), *mugging* (зубрёжка), *batch-mate* (одногруппник), *good name* (имя, ФИО), *passing out* (окончить), *flat* (квартира), *colony*, *dacoit* (разбойник), *godown* (склад), *bungalow*, *pyjamas*, *chai*, *chutney*, *dhoti*, *guru*, *karma*, *loot*, *pundit*, *jungle*, *shampoo* — часть этих слов давно вошла в общий английский из языков Индии |
 | **Числа** | *lakh* = 100,000; *crore* = 10,000,000: *5 lakh rupees; 2 crore people.* Запятые: *1,00,000* |
 | **Вежливость** | *Sir / Madam* к вышестоящим; *ji* (почтительная приставка) |
 | **Формальность** | предпочтение книжных слов: *revert, intimate, rest assured, thanking you* |
@@ -6099,7 +6103,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 1. **Не копируйте**, но **узнавайте**: рабочие встречи, сериалы и путешествия часто сталкивают с ними.
 2. **Опирайтесь на международный стандарт:** для письма, экзаменов, презентаций — нейтральный [UK] или [US].
 3. **Не имитируйте акцент** без необходимости: естественный акцент нормален; важна разборчивость.
-4. **Переспрашивайте вежливо:** *Sorry, could you say that again? / Could you speak a bit more slowly?*
+4. **Переспрашивайте вежливо:** *Sorry, could you say that again? / Could you speak a bit more slowly?* — Простите, можете повторить? / Можно чуть помедленнее?
 5. **Обращайте внимание на контекст:** *no worries / no problem / she'll be right* одинаково дружелюбны; *aye, grand, lekker* — маркеры места.
 6. **Слова из других вариантов** (*arvo, craic, lakh*) используйте только если уверены; иначе — нейтральный эквивалент.
 
@@ -6113,51 +6117,51 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Знакомство и приветствия {level=A1}
 
-| Ситуация | Формулы |
-|---|---|
-| **Приветствие** | *Hello. / Hi. / Hey. [разг.] / Good morning / afternoon / evening. [нейтр.] / Alright? [UK разг.] / Howdy. [US юг] / G'day. [AU]* |
-| **«Как дела?»** | *How are you? / How's it going? / How are things? / What's up? [US разг.] / You alright? [UK разг.]* — ответ: *Fine, thanks. And you? / Not bad. / Can't complain. [UK] / Good, you?* |
-| **Знакомство** | *Nice to meet you. / Pleased to meet you. [формальн.] / How do you do? [формальн.] / I'm Anna. / My name's Anna. / This is my colleague, Tom.* |
-| **Представить** | *Let me introduce… / I'd like you to meet… / Have you met…?* |
-| **Откуда вы?** | *Where are you from? / Where do you come from? — I'm from Russia / I come from Moscow.* |
-| **Прощание** | *Goodbye. / Bye. / See you (later). / See you soon. / Take care. / Have a nice day. [US] / Cheers. [UK] / Talk to you later. / Catch you later. [разг.] / Good night.* |
-| **Пожелания** | *Have a good weekend! — You too.* *Enjoy your meal! — Thanks, you too.* *Safe travels.* |
+| Ситуация | Формулы | Перевод |
+|---|---|---|
+| **Приветствие** | *Hello. / Hi. / Hey. [разг.] / Good morning / afternoon / evening. [нейтр.] / Alright? [UK разг.] / Howdy. [US юг] / G'day. [AU]* | Привет. / Доброе утро, день, вечер. / Как жизнь? / Здорово. |
+| **«Как дела?»** | *How are you? / How's it going? / How are things? / What's up? [US разг.] / You alright? [UK разг.]* — ответ: *Fine, thanks. And you? / Not bad. / Can't complain. [UK] / Good, you?* | Как дела? — Хорошо, спасибо. А у вас? / Неплохо. / Не жалуюсь. |
+| **Знакомство** | *Nice to meet you. / Pleased to meet you. [формальн.] / How do you do? [формальн.] / I'm Anna. / My name's Anna. / This is my colleague, Tom.* | Приятно познакомиться. / Я Анна. / Меня зовут Анна. / Это мой коллега Том. |
+| **Представить** | *Let me introduce… / I'd like you to meet… / Have you met…?* | Позвольте представить… / Познакомьтесь с… / Вы знакомы с…? |
+| **Откуда вы?** | *Where are you from? / Where do you come from? — I'm from Russia / I come from Moscow.* | Откуда вы? — Я из России. / Я из Москвы. |
+| **Прощание** | *Goodbye. / Bye. / See you (later). / See you soon. / Take care. / Have a nice day. [US] / Cheers. [UK] / Talk to you later. / Catch you later. [разг.] / Good night.* | До свидания. / Пока. / До скорого. / Береги себя. / Хорошего дня. / Поговорим позже. / Спокойной ночи. |
+| **Пожелания** | *Have a good weekend! — You too.* *Enjoy your meal! — Thanks, you too.* *Safe travels.* | Хороших выходных! — И вам. / Приятного аппетита! — Спасибо, и вам. / Счастливого пути. |
 
 ### Просьбы, извинения, благодарности {level=A2}
 
-| Ситуация | Формулы |
-|---|---|
-| **Просьба** | *Could you… please? / Would you mind… ? / Can I have…? / Do you mind if I…?* ([раздел 13](#вежливость-просьбы)) |
-| **Обратить внимание** | *Excuse me, … / Sorry to bother you, … / Sorry, could I just…?* |
-| **Извинение** | *Sorry. / I'm sorry about that. / I apologise. [формальн.] / My bad. [US разг.] / Sorry for the mix-up.* |
-| **Ответ на извинение** | *That's OK. / Don't worry. / No problem. / It's fine. / Never mind.* |
-| **Благодарность** | *Thanks. / Thank you. / Thanks a lot. / Many thanks. / Cheers. [UK] / Much appreciated.* |
-| **Ответ** | *You're welcome. / No problem. / My pleasure. / Not at all. / Don't mention it. / Anytime.* |
-| **Переспросить** | *Sorry? / Pardon? [UK] / Excuse me? [US] / Could you say that again? / Could you speak more slowly?* |
-| **Не понял** | *I didn't catch that. / I don't follow. / What do you mean? / Could you explain?* |
-| **Не знаю** | *I have no idea. / I'm not sure. / I couldn't say. / Beats me. [разг.]* |
+| Ситуация | Формулы | Перевод |
+|---|---|---|
+| **Просьба** | *Could you… please? / Would you mind… ? / Can I have…? / Do you mind if I…?* ([раздел 13](#вежливость-просьбы)) | Не могли бы вы…? / Вас не затруднит…? / Можно мне…? / Вы не против, если я…? |
+| **Обратить внимание** | *Excuse me, … / Sorry to bother you, … / Sorry, could I just…?* | Извините, … / Простите за беспокойство, … / Извините, можно я только…? |
+| **Извинение** | *Sorry. / I'm sorry about that. / I apologise. [формальн.] / My bad. [US разг.] / Sorry for the mix-up.* | Извините. / Мне жаль, что так вышло. / Приношу извинения. / Мой косяк. / Простите за путаницу. |
+| **Ответ на извинение** | *That's OK. / Don't worry. / No problem. / It's fine. / Never mind.* | Ничего. / Не беспокойтесь. / Без проблем. / Всё в порядке. / Неважно. |
+| **Благодарность** | *Thanks. / Thank you. / Thanks a lot. / Many thanks. / Cheers. [UK] / Much appreciated.* | Спасибо. / Большое спасибо. / Очень признателен. |
+| **Ответ** | *You're welcome. / No problem. / My pleasure. / Not at all. / Don't mention it. / Anytime.* | Пожалуйста. / Не за что. / Рад помочь. / Обращайтесь. |
+| **Переспросить** | *Sorry? / Pardon? [UK] / Excuse me? [US] / Could you say that again? / Could you speak more slowly?* | Простите? / Повторите, пожалуйста. / Можно помедленнее? |
+| **Не понял** | *I didn't catch that. / I don't follow. / What do you mean? / Could you explain?* | Я не расслышал. / Я не совсем понял. / Что вы имеете в виду? / Не могли бы вы объяснить? |
+| **Не знаю** | *I have no idea. / I'm not sure. / I couldn't say. / Beats me. [разг.]* | Понятия не имею. / Не уверен. / Не могу сказать. / Без понятия. |
 
 ### Согласие, отказ, предложение {level=A2}
 
-| Ситуация | Формулы |
-|---|---|
-| **Принять** | *Yes, please. / I'd love to. / Sure. / Sounds good. / That would be great. / Why not?* |
-| **Отказаться** | *No, thank you. / I'm afraid I can't. / I'd love to, but… / Not for me, thanks. / Maybe another time.* |
-| **Предложить** | *Would you like…? / Shall we…? / How about…? / Why don't we…? / Let's… / I could…* |
-| **Договориться** | *Let's meet at six. / Does that work for you? / Sounds good. / See you then.* |
-| **Согласовать** | *That's fine by me. / I don't mind. / It's up to you. / Whatever works.* |
+| Ситуация | Формулы | Перевод |
+|---|---|---|
+| **Принять** | *Yes, please. / I'd love to. / Sure. / Sounds good. / That would be great. / Why not?* | Да, пожалуйста. / С удовольствием. / Конечно. / Звучит хорошо. / Было бы здорово. / Почему бы и нет? |
+| **Отказаться** | *No, thank you. / I'm afraid I can't. / I'd love to, but… / Not for me, thanks. / Maybe another time.* | Нет, спасибо. / Боюсь, не могу. / Я бы с радостью, но… / Мне не нужно, спасибо. / Может, в другой раз. |
+| **Предложить** | *Would you like…? / Shall we…? / How about…? / Why don't we…? / Let's… / I could…* | Хотите…? / Давайте…? / Как насчёт…? / Почему бы нам не…? / Давай… / Я мог бы… |
+| **Договориться** | *Let's meet at six. / Does that work for you? / Sounds good. / See you then.* | Давай встретимся в шесть. / Тебе подходит? / Отлично. / Тогда до встречи. |
+| **Согласовать** | *That's fine by me. / I don't mind. / It's up to you. / Whatever works.* | Меня устраивает. / Мне всё равно. / Решай сам. / Как удобно. |
 
 ### Кафе, ресторан, магазин {level=A2}
 
-| Ситуация | Формулы |
-|---|---|
-| **Заказать** | *Could I have a coffee, please? / I'll have the soup. / I'd like… / Can I get… [US]* |
-| **Вопросы официанту** | *What do you recommend? / Is it spicy? / Does it contain nuts? / Is there any meat in it?* |
-| **Для здесь / с собой** | *For here or to go? [US] / Eat in or takeaway? [UK]* |
-| **Счёт** | *Could we have the bill? [UK] / Check, please. [US] / Is service included? / Can I pay by card?* |
-| **В магазине** | *I'm just looking, thanks. / Do you have this in a larger size? / Can I try this on? / How much is this? / Do you take cards?* |
-| **Возврат** | *I'd like to return this. / Can I get a refund? / I have the receipt.* |
-| **Касса** | *Would you like a bag? / Do you have a loyalty card? / Cash or card? / Paying by card or cash?* |
+| Ситуация | Формулы | Перевод |
+|---|---|---|
+| **Заказать** | *Could I have a coffee, please? / I'll have the soup. / I'd like… / Can I get… [US]* | Можно мне кофе? / Я буду суп. / Мне, пожалуйста… / Можно… |
+| **Вопросы официанту** | *What do you recommend? / Is it spicy? / Does it contain nuts? / Is there any meat in it?* | Что посоветуете? / Это острое? / Там есть орехи? / Там есть мясо? |
+| **Для здесь / с собой** | *For here or to go? [US] / Eat in or takeaway? [UK]* | Здесь или с собой? |
+| **Счёт** | *Could we have the bill? [UK] / Check, please. [US] / Is service included? / Can I pay by card?* | Можно счёт? / Обслуживание включено? / Можно картой? |
+| **В магазине** | *I'm just looking, thanks. / Do you have this in a larger size? / Can I try this on? / How much is this? / Do you take cards?* | Я просто смотрю, спасибо. / Есть размер побольше? / Можно примерить? / Сколько это стоит? / Карты принимаете? |
+| **Возврат** | *I'd like to return this. / Can I get a refund? / I have the receipt.* | Я хочу это вернуть. / Можно вернуть деньги? / У меня есть чек. |
+| **Касса** | *Would you like a bag? / Do you have a loyalty card? / Cash or card? / Paying by card or cash?* | Вам нужен пакет? / Есть карта магазина? / Наличными или картой? |
 
 ### Еда и чаевые: Великобритания и США {level=B1}
 
@@ -6177,7 +6181,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 **В пабе** [UK] официанта обычно нет: заказывают и платят у стойки (*at the bar*), иногда называя номер столика.
 
-**Чаевые.** В США чаевые (*tip*) — обязательная часть зарплаты официанта: 15–20 % от суммы до налога. В Великобритании оставляют 10–12,5 %, но часто их уже добавили в счёт: *A discretionary service charge of 12.5% has been added.* — Добровольный сбор за обслуживание 12,5 % уже включён. Если обслуживание не понравилось, его можно попросить убрать.
+**Чаевые.** В США чаевые (*tip*) фактически обязательны, это основная часть дохода официанта: 15–20 % от суммы до налога. В Великобритании оставляют 10–12,5 %, но часто их уже добавили в счёт: *A discretionary service charge of 12.5% has been added.* — Добровольный сбор за обслуживание 12,5 % уже включён. Если обслуживание не понравилось, его можно попросить убрать.
 
 - *Is service included?* — Обслуживание включено?
 - *Can we split the bill?* [UK] / *Can we split the check?* [US] — Можно разделить счёт?
@@ -6199,50 +6203,50 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Транспорт, дорога, путешествия {level=A2}
 
-| Ситуация | Формулы |
-|---|---|
-| **Дорога** | *Excuse me, how do I get to…? / Is it far? / Which way is…? / Is this the right way to…? / Go straight, then turn left.* |
-| **Билеты** | *A single to London, please. / A return, please. [UK] / One-way or round-trip? [US]* |
-| **Метро и автобус** | *Does this bus go to…? / Which platform for…? / What time is the next train? / Mind the gap! [UK]* |
-| **Аэропорт** | *Check-in / security / boarding gate / delayed / cancelled / baggage claim / customs* |
-| **Гостиница** | *I have a reservation. / I'd like to check in / out. / Is breakfast included? / Could I have a late checkout?* |
-| **Такси** | *To the airport, please. / How much will it be? / Could you stop here?* |
-| **Жалоба** | *I'm sorry, but there seems to be a problem. / Excuse me, this isn't what I ordered. / I'd like to speak to the manager.* |
+| Ситуация | Формулы | Перевод |
+|---|---|---|
+| **Дорога** | *Excuse me, how do I get to…? / Is it far? / Which way is…? / Is this the right way to…? / Go straight, then turn left.* | Извините, как пройти к…? / Это далеко? / В какой стороне…? / Я правильно иду к…? / Идите прямо, потом налево. |
+| **Билеты** | *A single to London, please. / A return, please. [UK] / One-way or round-trip? [US]* | Один билет до Лондона, пожалуйста. / Туда и обратно, пожалуйста. / В один конец или туда-обратно? |
+| **Метро и автобус** | *Does this bus go to…? / Which platform for…? / What time is the next train? / Mind the gap! [UK]* | Этот автобус идёт до…? / С какой платформы…? / Когда следующий поезд? / Осторожно, зазор между поездом и платформой! |
+| **Аэропорт** | *Check-in / security / boarding gate / delayed / cancelled / baggage claim / customs* | Регистрация / досмотр / выход на посадку / задержан / отменён / выдача багажа / таможня |
+| **Гостиница** | *I have a reservation. / I'd like to check in / out. / Is breakfast included? / Could I have a late checkout?* | У меня забронирован номер. / Я хочу заселиться, выехать. / Завтрак включён? / Можно выехать попозже? |
+| **Такси** | *To the airport, please. / How much will it be? / Could you stop here?* | В аэропорт, пожалуйста. / Сколько это будет стоить? / Остановите здесь, пожалуйста. |
+| **Жалоба** | *I'm sorry, but there seems to be a problem. / Excuse me, this isn't what I ordered. / I'd like to speak to the manager.* | Простите, кажется, возникла проблема. / Извините, я заказывал другое. / Я хочу поговорить с управляющим. |
 
 ### Телефон и сообщения {level=A2}
 
-| Ситуация | Формулы |
-|---|---|
-| **Звонок** | *Hello, this is Anna. / Could I speak to Mr Brown? / Is that Tom? [UK] / Is this Tom? [US]* |
-| **Ответ** | *Speaking. / Who's calling? / Hold on, please. / I'll put you through. / He's not available. Can I take a message?* |
-| **Оставить сообщение** | *Could you tell him I called? / Please ask him to call me back.* |
-| **Плохая связь** | *The line is bad. / You're breaking up. / I can't hear you. / Could you repeat that?* |
-| **Завершить** | *Thanks for calling. / I'll let you go. / Talk to you soon.* |
-| **Сообщения** | *On my way. / Running late. / Be there in 5. / Let me know. / Sounds good! / No worries.* |
-| **По буквам** | *Could you spell that, please?* Названия букв и алфавит *Alfa, Bravo, Charlie* — в [разделе 47](#по-буквам). |
+| Ситуация | Формулы | Перевод |
+|---|---|---|
+| **Звонок** | *Hello, this is Anna. / Could I speak to Mr Brown? / Is that Tom? [UK] / Is this Tom? [US]* | Алло, это Анна. / Можно мистера Брауна? / Это Том? |
+| **Ответ** | *Speaking. / Who's calling? / Hold on, please. / I'll put you through. / He's not available. Can I take a message?* | Слушаю, это я. / Кто говорит? / Подождите, пожалуйста. / Соединяю. / Его сейчас нет. Что-нибудь передать? |
+| **Оставить сообщение** | *Could you tell him I called? / Please ask him to call me back.* | Передайте, пожалуйста, что я звонил. / Попросите его перезвонить мне. |
+| **Плохая связь** | *The line is bad. / You're breaking up. / I can't hear you. / Could you repeat that?* | Плохая связь. / Вы пропадаете. / Я вас не слышу. / Повторите, пожалуйста. |
+| **Завершить** | *Thanks for calling. / I'll let you go. / Talk to you soon.* | Спасибо за звонок. / Не буду вас задерживать. / До скорого. |
+| **Сообщения** | *On my way. / Running late. / Be there in 5. / Let me know. / Sounds good! / No worries.* | Уже еду. / Опаздываю. / Буду через 5 минут. / Дай знать. / Отлично! / Ничего страшного. |
+| **По буквам** | *Could you spell that, please?* Названия букв и алфавит *Alfa, Bravo, Charlie* — в [разделе 47](#по-буквам). | Продиктуйте, пожалуйста, по буквам. |
 
 ### Работа и деловое общение {level=B1}
 
-| Ситуация | Формулы |
-|---|---|
-| **Собрание** | *Let's get started. / Shall we begin? / The agenda is… / Does anyone have anything to add? / Let's move on. / To sum up…* |
-| **Мнение** | *In my opinion… / As I see it… / I'd suggest… / I agree with… / I'm afraid I disagree.* |
-| **Перебить вежливо** | *Sorry to interrupt, but… / Can I just add something? / If I could just say…* |
-| **Попросить повторить** | *Could you clarify that? / Could you say a bit more?* |
-| **Сроки** | *by Friday / by the end of the day / ASAP / EOD / in a couple of days / by the end of the week* |
-| **Письмо** | *Hi Anna, / Thanks for your email. / Please find attached… / I look forward to hearing from you. / Best regards,* |
-| **Дедлайн сдвигается** | *We're running behind. / It's going to slip. / We need to push it back.* |
-| **Проблема** | *We have a problem. / There's an issue. / It's not working.* |
-| **Договорённость** | *Let's touch base next week. / Let's catch up. / I'll get back to you. / I'll look into it.* |
+| Ситуация | Формулы | Перевод |
+|---|---|---|
+| **Собрание** | *Let's get started. / Shall we begin? / The agenda is… / Does anyone have anything to add? / Let's move on. / To sum up…* | Давайте начнём. / Начинаем? / В повестке… / Кто-нибудь хочет добавить? / Идём дальше. / Подводя итог… |
+| **Мнение** | *In my opinion… / As I see it… / I'd suggest… / I agree with… / I'm afraid I disagree.* | По моему мнению… / Как я это вижу… / Я бы предложил… / Я согласен с… / Боюсь, я не согласен. |
+| **Перебить вежливо** | *Sorry to interrupt, but… / Can I just add something? / If I could just say…* | Простите, что перебиваю, но… / Можно я добавлю? / Позвольте сказать… |
+| **Попросить повторить** | *Could you clarify that? / Could you say a bit more?* | Не могли бы вы уточнить? / Расскажите чуть подробнее. |
+| **Сроки** | *by Friday / by the end of the day / ASAP / EOD / in a couple of days / by the end of the week* | к пятнице / к концу дня / как можно скорее / до конца рабочего дня / через пару дней / к концу недели |
+| **Письмо** | *Hi Anna, / Thanks for your email. / Please find attached… / I look forward to hearing from you. / Best regards,* | Привет, Анна! / Спасибо за письмо. / Прилагаю… / Жду вашего ответа. / С уважением, |
+| **Дедлайн сдвигается** | *We're running behind. / It's going to slip. / We need to push it back.* | Мы отстаём от графика. / Сроки сдвинутся. / Нам нужно это перенести. |
+| **Проблема** | *We have a problem. / There's an issue. / It's not working.* | У нас проблема. / Есть сложность. / Не работает. |
+| **Договорённость** | *Let's touch base next week. / Let's catch up. / I'll get back to you. / I'll look into it.* | Созвонимся на следующей неделе. / Давай обсудим новости. / Я вернусь к вам с ответом. / Я разберусь. |
 
 ### Здоровье и экстренные случаи {level=B1}
 
-| Ситуация | Формулы |
-|---|---|
-| **Самочувствие** | *I don't feel well. / I've got a headache / a sore throat / a cold / a temperature [UK] / a fever [US].* |
-| **У врача** | *I need to see a doctor. / I have an appointment. / It hurts here. / I'm allergic to… / I take… (medication).* |
-| **Аптека** | *Do you have anything for a cough? / Do I need a prescription?* |
-| **Экстренный** | *Help! / Call an ambulance! / Call the police! / There's been an accident. / I've lost my passport.* Номера: [UK] *999* (или *112*), [US] *911*, [AU] *000*, общеевропейский *112* |
+| Ситуация | Формулы | Перевод |
+|---|---|---|
+| **Самочувствие** | *I don't feel well. / I've got a headache / a sore throat / a cold / a temperature [UK] / a fever [US].* | Мне нехорошо. / У меня болит голова, горло, простуда, температура. |
+| **У врача** | *I need to see a doctor. / I have an appointment. / It hurts here. / I'm allergic to… / I take… (medication).* | Мне нужен врач. / Я записан на приём. / Болит здесь. / У меня аллергия на… / Я принимаю… (лекарство). |
+| **Аптека** | *Do you have anything for a cough? / Do I need a prescription?* | Есть что-нибудь от кашля? / Нужен ли рецепт? |
+| **Экстренный** | *Help! / Call an ambulance! / Call the police! / There's been an accident. / I've lost my passport.* Номера: [UK] *999* (или *112*), [US] *911*, [AU] *000*, общеевропейский *112* | Помогите! / Вызовите скорую! / Вызовите полицию! / Произошла авария. / Я потерял паспорт. |
 
 ### Жильё и аренда {level=B1}
 
@@ -6298,10 +6302,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 ### Типичные ошибки
 
 - *~~Give me a coffee.~~* → *Could I have a coffee?*
-- *~~How are you? — Good, and you?~~* — допустимо; формально *Fine, thank you; and you?*
+- *How are you? — Good, and you?* — обычный разговорный ответ; формальнее *Fine, thank you. And you?*
 - *~~I'm agree.~~* → *I agree.*
-- *~~What is your name?~~* — допустимо; в разговоре чаще *What's your name?* / *And you are…?*
-- *~~How old are you?~~* — допустимо для детей; для взрослых считается неделикатным.
+- *What is your name?* звучит как анкета; в разговоре чаще *What's your name?* или *I'm Anna. And you are…?*
+- *How old are you?* спрашивают у детей; взрослому такой вопрос считается неделикатным.
 - Прямое «*No*» без смягчения: *I'm afraid not. / Not really. / I'd rather not.*
 - *~~Sorry, I don't speak English good.~~* → *Sorry, my English isn't very good.*
 
@@ -6320,7 +6324,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | Выражение | Сила | Пример и перевод |
 |---|---|---|
 | **Yes. / Yeah. / Yep. / Yup.** | нейтрально → разг. | *Are you coming? — Yeah.* — Ты придёшь? — Да. |
-| **Sure. / Of course. / Certainly. / Absolutely. / Definitely.** | сильное | *Can you help? — Sure.* / *Absolutely.* |
+| **Sure. / Of course. / Certainly. / Absolutely. / Definitely.** | сильное | *Can you help? — Sure.* — Поможешь? — Конечно. / *Absolutely.* |
 | **Exactly. / Precisely. / Right. / That's right. / Quite.** | подтверждение | *It's too expensive. — Exactly.* — Именно. *Quite* [UK] — «совершенно верно» |
 | **I agree. / I totally agree. / I couldn't agree more.** | сильное | *I couldn't agree more.* — Полностью согласен. |
 | **Fair enough. / Fair point.** | признать | *Fair enough.* — Ладно / Справедливо. |
@@ -6331,30 +6335,30 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 | Выражение | Сила | Пример и перевод |
 |---|---|---|
-| **No. / Nope. / Nah. [разг.]** | прямое | *Nah, I don't think so.* |
+| **No. / Nope. / Nah. [разг.]** | прямое | *Nah, I don't think so.* — Да нет, не думаю. |
 | **I'm afraid I disagree.** | вежливое | *I'm afraid I disagree.* — Боюсь, я не согласен. |
 | **I see your point, but…** | смягчение | *I see your point, but I think…* — Понимаю вас, но, по-моему… |
 | **Not really. / Not exactly. / Not quite.** | | *Is it difficult? — Not really.* — Не очень. |
-| **Of course not. / No way. / Absolutely not.** | сильное | *Are you serious? — No way!* |
+| **Of course not. / No way. / Absolutely not.** | сильное | *Are you serious? — No way!* — Ты серьёзно? — Ни за что! |
 
 ### Удивление, интерес, эмоции {level=B1}
 
 | Выражение | Значение | Пример и перевод |
 |---|---|---|
 | **Really? / Seriously? / Are you serious?** | неужели | *I got the job. — Really?* — Я получил работу. — Правда? |
-| **No way! / You're kidding! / You're joking!** | да ну! | *I won the lottery. — No way!* |
+| **No way! / You're kidding! / You're joking!** | да ну! | *I won the lottery. — No way!* — Я выиграл в лотерею. — Да ладно! |
 
 ### Мнение и неуверенность {level=B1}
 
 | Выражение | Пример |
 |---|---|
-| **I think / I believe / I reckon [UK/AU] / I guess [US] / I suppose [UK]** | *I think it's a good idea.* |
-| **In my opinion / From my point of view / As far as I'm concerned / Personally…** | *Personally, I prefer tea.* |
-| **To be honest / Honestly / Frankly / To tell the truth** | *To be honest, I didn't like it.* |
+| **I think / I believe / I reckon [UK/AU] / I guess [US] / I suppose [UK]** | *I think it's a good idea.* — По-моему, это хорошая идея. |
+| **In my opinion / From my point of view / As far as I'm concerned / Personally…** | *Personally, I prefer tea.* — Лично я предпочитаю чай. |
+| **To be honest / Honestly / Frankly / To tell the truth** | *To be honest, I didn't like it.* — Честно говоря, мне не понравилось. |
 | **Sort of / Kind of / More or less / Roughly** | *It's sort of expensive.* — Довольно дорого. |
-| **Maybe / Perhaps / Possibly / Probably** | *Maybe tomorrow.* |
+| **Maybe / Perhaps / Possibly / Probably** | *Maybe tomorrow.* — Может быть, завтра. |
 | **I'm not sure / I'm not certain / I doubt it / I wonder** | *I doubt it.* — Сомневаюсь. |
-| **It depends / It all depends / That depends** | *Do you like it? — It depends.* |
+| **It depends / It all depends / That depends** | *Do you like it? — It depends.* — Тебе нравится? — Смотря когда. |
 | **I don't mind / I don't care / Either is fine / Whatever** | *I don't mind.* — Мне всё равно (подойдёт). *Whatever* — пренебрежительно. |
 | **It's up to you / Your call / Suit yourself** | *Suit yourself.* — Как хочешь (немного резко). |
 
@@ -6362,15 +6366,15 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 | Слово | Функция | Пример |
 |---|---|---|
-| **Well…** | начало ответа, пауза, неуверенность | *Well, I'm not sure.* |
-| **So…** | переход | *So, what do you think?* |
-| **You know** | поддержание контакта | *It was, you know, difficult.* |
-| **I mean** | уточнение | *I mean, it's not bad.* |
-| **Like** [разг.] | вроде, как бы | *It was, like, really big.* |
-| **Right?** | тоже ведь так | *It's fine, right?* |
-| **Actually** | вообще-то | *Actually, I disagree.* |
+| **Well…** | начало ответа, пауза, неуверенность | *Well, I'm not sure.* — Ну, я не уверен. |
+| **So…** | переход | *So, what do you think?* — Итак, что скажешь? |
+| **You know** | поддержание контакта | *It was, you know, difficult.* — Это было, знаешь, трудно. |
+| **I mean** | уточнение | *I mean, it's not bad.* — То есть это неплохо. |
+| **Like** [разг.] | вроде, как бы | *It was, like, really big.* — Оно было, типа, реально большое. |
+| **Right?** | тоже ведь так | *It's fine, right?* — Нормально же, да? |
+| **Actually** | вообще-то | *Actually, I disagree.* — Вообще-то я не согласен. |
 | **Literally** | буквально (часто как усиление) | *I'm literally dying.* [разг.] |
-| **Okay / OK / All right / Alright** | ладно | *OK, let's go.* |
+| **Okay / OK / All right / Alright** | ладно | *OK, let's go.* — Ладно, пошли. |
 
 ### Реакции в диалоге (backchannels) {level=B1}
 
@@ -6428,11 +6432,11 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Типичные ошибки
 
-- Прямой перевод русских реакций: *~~Really?~~* ≠ «серьёзно» с недоверием; *Really?* — часто просто интерес.
-- *~~Yes, yes, yes~~* — звучит нетерпеливо. Лучше *Right, right* или *I see.*
-- *~~How do you do?~~* — не вопрос.
+- *Really?* — чаще не недоверие, а просто интерес: «Да? Правда?»
+- *Yes, yes, yes* звучит нетерпеливо. Лучше *Right, right* или *I see.*
+- *How do you do?* — приветствие, а не вопрос о делах.
 - Использование *like* и *literally* в формальной речи.
-- *~~Of course!~~* на просьбу помочь — может звучать как «разумеется, это очевидно»; предпочитайте *Sure / Happy to.*
+- *Of course* в ответ на вопрос может звучать как «разумеется, это очевидно»; предпочитайте *Sure / Happy to.*
 
 ::: {.colloquial-section}
 
@@ -6678,7 +6682,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | Я согласен | *Deal!* | *I agree.* | *I am happy to accept your proposal.* |
 | Позвони(те) мне | *Give me a ring.* [UK] | *Call me when you can.* | *Please contact me on this number.* |
 | Не работает | *It's dead.* | *It doesn't work.* | *The device is faulty.* |
-| Извини(те) за опоздание | *Sorry I'm late!* | *I'm sorry for being late.* | *Please accept our apologies for the delay.* |
+| Извини(те) за опоздание | *Sorry I'm late!* | *I'm sorry for being late.* | *Please accept my apologies for the delay.* |
 | Он ушёл с работы | *He quit.* | *He left his job.* | *He has resigned from his position.* |
 
 Отличается дистанция между людьми, а не смысл. Дословно: *hang on* — «повиси», *rip-off* — «обдираловка», *bear with me* — «потерпите меня».
@@ -6779,7 +6783,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | Дождь | *It's pouring.* / *It's chucking it down.* [UK, разг.] — Льёт как из ведра. *It's drizzling.* — Моросит. *It's spitting.* [UK] — Накрапывает. |
 | Ветер, туман, снег | *It's blowing a gale.* — Ветер страшный. *It's foggy / misty.* — Туман / дымка. *It's snowing heavily.* — Валит снег. |
 | Прогноз | *What's the forecast for tomorrow?* — Какой прогноз на завтра? *It's supposed to clear up later.* — Обещают, что потом прояснится. |
-| Температура | *It's minus five.* — Минус пять. *It's in the thirties.* — Около тридцати (выше тридцати). В США — по Фаренгейту: *It's 75 out.* [US] — На улице 75 (около 24 °C). |
+| Температура | *It's minus five.* — Минус пять. *It's in the thirties.* — За тридцать (от 30 до 39). В США — по Фаренгейту: *It's 75 out.* [US] — На улице 75 (около 24 °C). |
 
 **It's raining cats and dogs** известно всем учащимся, но в живой речи звучит старомодно. Чаще: *It's pouring (down).* — Льёт.
 
@@ -6845,7 +6849,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 - *Is it far from here?* — Это далеко отсюда?
 - *Can I walk there?* — Туда можно дойти пешком?
 
-**Объяснить.** Указания дают в повелительном наклонении — это не грубо: *Go straight on, take the second left.*
+**Объяснить.** Указания дают в повелительном наклонении — это не грубо: *Go straight on, take the second left.* — Идите прямо, второй поворот налево.
 
 | Что сказать | По-английски | Комментарий |
 |---|---|---|
@@ -6855,7 +6859,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | На перекрёстке | *at the junction* [UK] / *at the intersection* [US] | *at the crossroads* [UK] — на перекрёстке двух дорог. |
 | На круговом движении | *at the roundabout* [UK] / *at the traffic circle, rotary* [US] | *Take the second exit at the roundabout.* — На круге второй съезд. |
 | Через два квартала | *two blocks down* [US] | В Великобритании кварталами не считают: *It's the second street on the left.* — Вторая улица налево. |
-| На углу | *on the corner of Main Street and 5th* [US] / *on the corner of Hill Road* [UK] | |
+| На углу | *on the corner of Main Street and 5th* [US] / *on the corner of Hill Road and Park Lane* [UK] | |
 | По левую руку | *on your left* | *You'll see the bank on your left.* — Банк будет слева. |
 | Вы не промахнётесь | *You can't miss it.* | Вы его точно увидите. |
 
@@ -6884,7 +6888,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | *the Underground, the Tube* [UK] / *the subway* [US] | метро | *Let's take the Tube.* — Поехали на метро. В Великобритании *subway* — подземный переход! |
 | *platform* [UK] / *track* [US] | платформа, путь | *The train leaves from platform 4.* — Поезд отходит с четвёртой платформы. |
 | *single / return* [UK], *one-way / round-trip* [US] | билет в одну сторону / туда и обратно | *A return to Oxford, please.* — Туда и обратно до Оксфорда, пожалуйста. |
-| *travelcard, Oyster card* [UK] / *MetroCard, transit pass* [US] | проездной, транспортная карта | *Top up your Oyster.* — Пополни карту. |
+| *travelcard, Oyster card* [UK] / *transit card, transit pass* [US] | проездной, транспортная карта | *Top up your Oyster.* — Пополни карту. |
 | *to tap in / tap out* | приложить карту на входе / выходе | *Don't forget to tap out.* — Не забудь приложить карту на выходе. |
 | *to change* [UK] / *to transfer* [US] | делать пересадку | *Change at Victoria.* — Пересадка на «Виктории». |
 | *the next stop* | следующая остановка | *Is this my stop?* — Мне здесь выходить? |
@@ -6978,36 +6982,36 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 | Слово | Значение | Пример и перевод |
 |---|---|---|
-| **cool** | классно | *That's cool!* |
-| **awesome** | круто | *Awesome!* |
-| **lit** | зажигательный | *The party was lit.* |
-| **dope** | круто | *dope shoes* |
+| **cool** | классно | *That's cool!* — Классно! |
+| **awesome** | круто | *Awesome!* — Круто! |
+| **lit** | зажигательный | *The party was lit.* — Вечеринка была огонь. |
+| **dope** | круто | *dope shoes* — крутые кроссовки |
 | **sick** [US] | отлично | *That trick was sick.* — Этот трюк был крутой. |
-| **wicked** [UK/Boston] | отлично | *wicked party* |
-| **legit** | настоящий, нормальный | *Is this legit?* |
-| **basic** | банальный | *a basic person* |
-| **extra** | чересчур | *You're being extra.* |
-| **sus** | подозрительный | *That's sus.* |
-| **slay** | блестяще | *You slay!* |
+| **wicked** [UK/Boston] | отлично | *wicked party* — отличная вечеринка |
+| **legit** | настоящий, нормальный | *Is this legit?* — Это не обман? |
+| **basic** | банальный | *a basic person* — банальный человек, как все |
+| **extra** | чересчур | *You're being extra.* — Ты перегибаешь. |
+| **sus** | подозрительный | *That's sus.* — Это подозрительно. |
+| **slay** | блестяще | *You slay!* — Ты бесподобна! |
 | **vibe** | настроение, атмосфера | *good vibes; vibe check* |
-| **flex** | хвастаться | *Don't flex.* |
+| **flex** | хвастаться | *Don't flex.* — Не выпендривайся. |
 | **ghost** | пропасть, не отвечать | *He ghosted me.* — Он пропал. |
-| **hang out** | проводить время | *Let's hang out.* |
+| **hang out** | проводить время | *Let's hang out.* — Давай потусуемся. |
 | **chill** | расслабиться | *Let's chill.* *chill out* |
-| **crash** | заночевать / отключиться | *Can I crash at yours?* |
-| **bail** | уйти, отказаться | *He bailed on me.* |
-| **dude / bro / man** [US] | чувак | *Hey, dude.* |
-| **mate / pal / buddy / chap / bloke [UK]** | приятель | *Alright, mate?* |
-| **buck / bucks** [US] | доллар(ы) | *ten bucks* |
-| **quid** [UK] | фунт(ы) | *twenty quid* |
-| **hella** [US Калифорния] | очень | *hella good* |
-| **mad** [US NY / UK молодёжь] | очень | *mad respect* |
-| **proper** [UK] | настоящий | *a proper cup of tea* |
-| **loads** [UK] | много | *loads of fun* |
-| **knackered** [UK] | замученный | *I'm knackered.* |
-| **gutted** [UK] | очень расстроенный | *I'm gutted.* |
+| **crash** | заночевать / отключиться | *Can I crash at yours?* — Можно у тебя переночевать? |
+| **bail** | уйти, отказаться | *He bailed on me.* — Он меня кинул. |
+| **dude / bro / man** [US] | чувак | *Hey, dude.* — Привет, чувак. |
+| **mate / pal / buddy / chap / bloke [UK]** | приятель | *Alright, mate?* — Как жизнь, приятель? |
+| **buck / bucks** [US] | доллар(ы) | *ten bucks* — десять баксов |
+| **quid** [UK] | фунт(ы) | *twenty quid* — двадцать фунтов |
+| **hella** [US Калифорния] | очень | *hella good* — обалденно хорошо |
+| **mad** [US NY / UK молодёжь] | очень | *mad respect* — огромное уважение |
+| **proper** [UK] | настоящий | *a proper cup of tea* — нормальная чашка чая |
+| **loads** [UK] | много | *loads of fun* — куча веселья |
+| **knackered** [UK] | замученный | *I'm knackered.* — Я вымотан. |
+| **gutted** [UK] | очень расстроенный | *I'm gutted.* — Я ужасно расстроен. |
 | **bloody** [UK] | чёртов | *bloody hell* |
-| **fancy** [UK] | хотеть | *Do you fancy a pint?* |
+| **fancy** [UK] | хотеть | *Do you fancy a pint?* — Хочешь пива? |
 
 ### Интернет-сокращения и чат {level=B1}
 
@@ -7034,10 +7038,10 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **dm** | direct message | личное сообщение |
 | **afk** | away from keyboard | отошёл |
 | **nvm** | never mind | забудь |
-| **smh** | shaking my head | не одобряю |
+| **smh** | shaking my head | качаю головой (неодобрение) |
 | **fomo** | fear of missing out | страх упустить |
 | **yolo** | you only live once | живём один раз |
-| **ftw** | for the win | за победу |
+| **ftw** | for the win | рулит, лучше всех |
 | **jk** | just kidding | шучу |
 | **ikr** | I know, right? | вот именно |
 | **wfh** | work from home | работа из дома |
@@ -7049,14 +7053,19 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 
 ### Деловой жаргон (corporate speak) {level=C1}
 
-*Touch base, circle back, low-hanging fruit, bandwidth, synergy, deep dive, move the needle, take it offline, on the same page, ballpark figure, win-win, reach out, loop in, deliverable, stakeholder, pain point, game-changer, leverage, scalable, pivot, onboarding, bottleneck, buy-in, cutting edge, ping, ideate, circle back, heads-up, deck (презентация), pipeline, KPI, ROI, OKR.* Часто вызывает насмешки, но необходим для понимания совещаний.
+Часто вызывает насмешки, но нужен, чтобы понимать совещания.
+
+- **Общение:** *touch base* — быстро созвониться, списаться; *circle back* — вернуться к вопросу позже; *reach out* — обратиться; *loop in* — подключить к переписке; *ping* — написать, напомнить; *take it offline* — обсудить отдельно; *a heads-up* — предупреждение заранее; *on the same page* — понимать одинаково.
+- **Работа и сроки:** *bandwidth* — свободное время, ресурсы; *deliverable* — результат, который нужно сдать; *bottleneck* — узкое место; *pipeline* — то, что в работе; *deep dive* — подробный разбор; *a deck* — презентация; *onboarding* — введение в должность; *ideate* — придумывать идеи.
+- **Стратегия:** *low-hanging fruit* — лёгкая добыча, быстрый результат; *move the needle* — дать заметный эффект; *ballpark figure* — примерная цифра; *win-win* — выгодно всем; *stakeholder* — заинтересованная сторона; *pain point* — больное место клиента; *game-changer* — то, что меняет всё; *leverage* — использовать, задействовать; *scalable* — масштабируемый; *pivot* — сменить направление; *buy-in* — поддержка, согласие; *cutting edge* — передовой; *synergy* — синергия.
+- **Показатели:** *KPI* — ключевой показатель; *ROI* — окупаемость вложений; *OKR* — цели и ключевые результаты.
 
 ### Устаревшее и региональное {level=B2}
 
 - **Устаревшее:** *groovy, rad, gnarly, tubular, bodacious, far out, spiffy, swell, hip, the bee's knees, 23 skidoo.*
 - **Кокни рифмованный сленг [UK]:** *apples and pears* = *stairs*, *dog and bone* = *phone*, *plates of meat* = *feet*, *butcher's* = *butcher's hook* = *look* (*have a butcher's*), *trouble and strife* = *wife*, *barnet (fair)* = *hair*, *porkies* = *pork pies* = *lies*, *rabbit* = *rabbit and pork* = *talk*, *Adam and Eve* = *believe*. Не обязательно знать, но встречается.
 - **[AU]:** *no worries, arvo, ute.* ([раздел 56](#другие-варианты))
-- **[US] молодёжный:** *no cap* (правда), *cap* (ложь), *bet* (договорились), *vibe*, *rizz* (обаяние), *mid* (посредственный), *bussin'* (очень вкусный), *delulu*, *slay*, *periodt*, *understood the assignment*.
+- **[US] молодёжный:** *no cap* (правда), *cap* (ложь), *bet* (договорились), *vibe*, *rizz* (обаяние), *mid* (посредственный), *bussin'* (очень вкусный), *delulu* (живущий иллюзиями), *slay* (блистать), *periodt* (и точка), *understood the assignment* (справился на отлично).
 
 ### Как пользоваться сленгом
 
@@ -7076,7 +7085,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 ## 66. Ругательства и их смягчённые варианты {#ругательства}
 
 ::: {.warn}
-⚠ В разделе приведена бранная и грубая лексика, потому что её нужно понимать в фильмах, играх, соцсетях и на улице. Вариантов смягчения здесь больше, чем самих слов: носителям важен **контекст**, а не только слово. Неносителю безопаснее не использовать сильные ругательства сам: реакция может быть неожиданно резкой, особенно на работе, в [US] в публичных местах и в присутствии детей.
+⚠ В разделе приведена бранная и грубая лексика, потому что её нужно понимать в фильмах, играх, соцсетях и на улице. Вариантов смягчения здесь больше, чем самих слов: носителям важен **контекст**, а не только слово. Неносителю безопаснее самому не использовать сильные ругательства: реакция может быть неожиданно резкой, особенно на работе, в [US] в публичных местах и в присутствии детей.
 :::
 
 ### Уровни {level=B2}
@@ -7096,27 +7105,27 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **damn / damned** | проклятье; усилитель | *Damn it!* — Чёрт! *a damn good idea* — чертовски хорошая идея | мягкое |
 | **hell** | ад; усилитель | *What the hell?* — Что за чёрт? *Go to hell.* — Иди к чёрту. | слабое |
 | **crap** | дрянь | *That's crap.* — Это дрянь. | слабое |
-| **shit** | дерьмо | *Oh shit!* *That's bullshit.* | [US] обычно сильнее, чем [UK] |
-| **piss off** | отвали | *Piss off!* | [UK] |
+| **shit** | дерьмо | *Oh shit!* *That's bullshit.* — Это чушь собачья. | [US] обычно сильнее, чем [UK] |
+| **piss off** | отвали | *Piss off!* — Отвали! | [UK] |
 | **bloody** | усилитель | *bloody hell, bloody awful, not bloody likely* | [UK], [AU] слабое; в [US] кажется странным |
 | **bugger** | чёрт | *Bugger!* — Чёрт! | [UK], [AU], слабое |
-| **bollocks** | чушь | *That's bollocks.* | [UK], средней силы |
+| **bollocks** | чушь | *That's bollocks.* — Это чушь. | [UK], средней силы |
 | **arse** [UK] / **ass** [US] | зад | *Kick your ass; pain in the arse* | [UK] слабое; [US] *ass* средней силы |
-| **bastard** | ублюдок | *You bastard!* | [UK], [AU] иногда добродушно (*lucky bastard*) |
-| **bitch** | сука | | сильно |
-| **dick / prick** | груб. о человеке | *Don't be a dick.* | средней силы |
-| **asshole / arsehole** | козёл | | средней силы |
+| **bastard** | ублюдок | *You bastard!* — Ах ты ублюдок! | [UK], [AU] иногда добродушно (*lucky bastard*) |
+| **bitch** | сука | *Son of a bitch!* — Сукин сын! | средней силы; о женщине — сильное оскорбление |
+| **dick / prick** | груб. о человеке | *Don't be a dick.* — Не будь козлом. | средней силы |
+| **asshole / arsehole** | козёл | *He's a complete arsehole.* — Он полный козёл. | средней силы |
 | **fuck / fucking** | универсальное | см. ниже | сильное |
-| **motherfucker** | | | очень сильное |
-| **cunt** | | | [US] самое сильное; [UK] / [AU] иногда фамильярное, но осторожно |
-| **wanker** [UK] | придурок | *You wanker!* | [UK], средней силы |
-| **twat** [UK] | придурок | | [UK], средней силы |
-| **git** [UK] | гад | | [UK], слабое |
-| **sod** [UK] | | *Sod off!* | [UK], слабое |
+| **motherfucker** | ублюдок, мразь | *You motherfucker!* — Ах ты мразь! | очень сильное |
+| **cunt** | п\*\*\*а; о человеке — мразь | *He's a cunt.* — Он мразь. | [US] самое сильное; [UK] / [AU] иногда фамильярное, но осторожно |
+| **wanker** [UK] | придурок | *You wanker!* — Придурок! | [UK], средней силы |
+| **twat** [UK] | придурок | *What a twat!* — Ну и придурок! | [UK], средней силы |
+| **git** [UK] | гад | *You lucky git!* — Везёт же тебе, гаду! | [UK], слабое |
+| **sod** [UK] | гад; чёрт с… | *Sod off!* — Отвали! | [UK], слабое |
 | **sucks** | хреновый | *This sucks.* — Это отстой. | [US] разг., слабое |
 | **screw / screw up** | облажаться | *I screwed up.* — Я облажался. | слабое |
-| **jerk** | придурок | | слабое |
-| **idiot / moron / dumbass** | | | оскорбление |
+| **jerk** | придурок | *Don't be a jerk.* — Не будь придурком. | слабое |
+| **idiot / moron / dumbass** | идиот / кретин / тупица | *Are you a moron?* — Ты что, кретин? | оскорбление |
 
 ### Fuck: универсальное слово {level=B2}
 
@@ -7133,7 +7142,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | *Fuck!* | *Fudge! / Frick! / Fork! / Freaking* | *Oh my goodness!* |
 | *Fucking* (усилит.) | *freaking / flipping / effing* | *very / really* |
 
-Эвфемизмы — часто результат звуковой замены (*fudge, frick, flip, freaking, effing*) и звучат уместно в семье, школе, на ТВ. *Eff* (*the F-word*) — буква. *F-bomb, the F-word, the C-word, the N-word* — упоминание без произнесения.
+Эвфемизмы — часто результат звуковой замены (*fudge, frick, flip, freaking, effing*) и звучат уместно в семье, школе, на ТВ. *Eff* — название буквы *F* вместо самого слова. *F-bomb, the F-word, the C-word, the N-word* — упоминание без произнесения.
 
 ### Контекст важнее слова {level=B2}
 
@@ -7153,12 +7162,12 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 2. **Не используйте сильные слова сами**, пока не освоитесь с контекстом: неудачное ругательство звучит смешно или грубо.
 3. **Используйте мягкие эвфемизмы** при желании выразить эмоцию: *Oh dear. Damn. Shoot. Ugh.*
 4. **Не копируйте реплики из фильмов**: персонажи говорят иначе, чем в жизни.
-5. **В письменной речи**: *f\*\*k* звёздочки — стандартное сокращение; в деловой переписке нет.
+5. **В письменной речи** буквы заменяют звёздочками (*f\*\*k*), но в деловой переписке не пишут и так.
 6. **На собеседовании, в письмах, в презентациях — только нейтральный язык.**
 
 ### Типичные ошибки русскоязычных
 
-- Дословный перенос русской ругани (*~~your mother~~*) — нелепо и непонятно.
+- Дословный перевод русской ругани звучит нелепо и непонятно.
 - Использование *bloody* в [US] или *fanny* в [UK] без понимания значений.
 - Использование слова *fuck* как усилителя там, где нужно нейтральное *very*: *~~fucking good~~* на встрече — недопустимо.
 - Путаница *pissed* (злой [US], пьян [UK]).
@@ -7498,7 +7507,7 @@ Perfect Continuous и Future Continuous в пассиве почти не исп
 | **Пора** | *it's time* | [раздел&nbsp;9](#wish) |
 | **Прийти** | *come; arrive* | [раздел&nbsp;19](#похожие-глаголы-1) |
 | **Просто** | *just; it's just that* — *It's just that I'm tired.* — Просто я устал. | — |
-| **Пусть** | *let* — *Let him in.* — Пусть войдёт. | [раздел&nbsp;19](#похожие-глаголы-1) |
+| **Пусть** | *let* — *Let him come in.* — Пусть войдёт. | [раздел&nbsp;19](#похожие-глаголы-1) |
 | **Раз** (поскольку) | *since; as* | [раздел&nbsp;37](#связующие) |
 
 ### С–Я {#указатель-с-я}
